@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "a6b6b8ad1b9f98fd",
+  "buildId": "dbbe0ece52dce271",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.28-r61-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r62-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13294725,
-      "sha256": "45aaad563855d78426eaac9d4211e388a623227ebfedee39933a540d289f7489"
+      "bytes": 13409101,
+      "sha256": "8ef4d037e4e4ebf37e82e39610a23bb01bdba81756ecdbf1f6266b6b9a2324a9"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "c4664d7153f7c7eaf1b4c2c4ce227c9589d7e9a3cca494cd6eed27f059292648"
+      "sha256": "1fbef9dcd67c1e8d29ee6745695b108d4c66bd34c65de59b390282a8ef98e71a"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "118e27bb20d41adfa9085b8c6fc0902f5c691e24620889ca5f188c208e44fb5f"
+      "sha256": "41d7e2ebe588930cd2a3843155540415171f28506f7c35529a36fb280d18efd7"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1104912,
-      "sha256": "260d369e3abc55012f188e206135b896e4e37abe750cbedb2e55086bfbefc5cb"
+      "bytes": 1209400,
+      "sha256": "9484b5edb32997e08c6f470e89f3893bb0fe0a26f8ca5bddb476561b1bed9fa2"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 752744,
-      "sha256": "1836c4798b2e97af3451c7f817843ca9c443db2450d80ef00b8d0af1269d3f26"
+      "bytes": 842666,
+      "sha256": "8d2360b0e64e757e04e2be774277baa2868cff2b8e9749d7a18728a45c92aeb2"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -4634,7 +4634,212 @@
       "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
       "bytes": 221494,
       "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+      "bytes": 322377,
+      "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+      "bytes": 312706,
+      "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+      "bytes": 502296,
+      "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+      "bytes": 610982,
+      "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+      "bytes": 151194,
+      "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+      "bytes": 439274,
+      "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+      "bytes": 425718,
+      "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+      "bytes": 608559,
+      "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+      "bytes": 499142,
+      "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+      "bytes": 499475,
+      "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+      "bytes": 260813,
+      "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+      "bytes": 379209,
+      "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+      "bytes": 354798,
+      "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+      "bytes": 366683,
+      "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+      "bytes": 170970,
+      "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+      "bytes": 168850,
+      "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+      "bytes": 370407,
+      "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+      "bytes": 259736,
+      "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+      "bytes": 462358,
+      "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+      "bytes": 245578,
+      "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+      "bytes": 285687,
+      "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+      "bytes": 359733,
+      "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+      "bytes": 371433,
+      "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+      "bytes": 340616,
+      "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+      "bytes": 248507,
+      "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+      "bytes": 459769,
+      "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-2.png",
+      "bytes": 373830,
+      "sha256": "8d0d72fc57191c0afcc16e4491cd171352362062f9badea0e0983d0828f4ba9c"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-3.png",
+      "bytes": 348305,
+      "sha256": "9b9fcee0ca7d63cb94087e7924112948e92c8070011ce6addf249cd1ae929802"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-5.png",
+      "bytes": 202716,
+      "sha256": "e9579661ae97588e6c2ef0676d75308dc3e30dcc92d871b6e0f5f1ee6f443262"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-6.png",
+      "bytes": 347353,
+      "sha256": "2f02a02aaadf8a23cc84e29b24ea3fb4db253c54e87e2d029d71b31126322615"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-9.png",
+      "bytes": 479236,
+      "sha256": "1255e8386c7e5a178b586cb36eaeec58b72e5a0c3543d4498108f67454376e88"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-15.png",
+      "bytes": 281173,
+      "sha256": "5844979c38c5fd0a14dfa12fbd80236529a3445da43e0b7465bd946ae71f815e"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-16.png",
+      "bytes": 442431,
+      "sha256": "6eceec40819c325a38e1c1bb68db4c2aa156d1f66978511597aa6a19c0b26f65"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-17.png",
+      "bytes": 499652,
+      "sha256": "f6d1770597aa17996c4387603318e6fb397914e632070904821f886e1d0862ae"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-18.png",
+      "bytes": 344329,
+      "sha256": "8770f768a5063379b26f4be122ea03a5350d04980d5ebd56f06b03e5f84220f7"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-19.png",
+      "bytes": 382824,
+      "sha256": "c1e90661259a0dc2c71081e0dce24e4a368e0450c03e358192e5075dc7b62c49"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-20.png",
+      "bytes": 413392,
+      "sha256": "cad07aa85db39a9ed28a8ef40d4bce7ba5d8b9e75a35147db82dcbf619c73c43"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-21.png",
+      "bytes": 231686,
+      "sha256": "3e1affc2f996ad01e6c3453fcf2165d926679ed5cea74b6221a8da45883bb8a4"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-23.png",
+      "bytes": 389943,
+      "sha256": "f56d0438d3637de480e630e032861dc07721d02f28065e48d0406c1181e458e0"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-24.png",
+      "bytes": 350034,
+      "sha256": "e977bb9e90ae09c45451055d9dd9d03a888022e486cbbe7eb8436c21a0c2aeaf"
+    },
+    {
+      "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
+      "bytes": 386177,
+      "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b"
     }
   ],
-  "totalBytes": 347711303
+  "totalBytes": 362970040
 }

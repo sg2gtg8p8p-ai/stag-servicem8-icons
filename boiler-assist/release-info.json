@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.28-r61-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r62-full-annual-gas-oil",
   "preparedOn": "2026-11-28",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -5649,6 +5649,150 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-heat-2-h12-41-860-20",
+      "gcNumber": "41-860-20",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN228295 A08 November2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-heat-2-h15-41-860-21",
+      "gcNumber": "41-860-21",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN228295 A08 November2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-heat-2-h18-41-860-22",
+      "gcNumber": "41-860-22",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN228295 A08 November2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-heat-2-h24-41-860-23",
+      "gcNumber": "41-860-23",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN228295 A08 November2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-heat-2-h30-41-860-24",
+      "gcNumber": "41-860-24",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN228295 A08 November2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cb24x-47-532-14",
+      "gcNumber": "47-532-14",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "Part1.017292;07/03/D135",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cb24-47-532-15",
+      "gcNumber": "47-532-15",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 25,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "Part1.017292;07/03/D135",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cb28-47-532-16",
+      "gcNumber": "47-532-16",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 25,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "Part1.017292;07/03/D135",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cb28x-47-532-17",
+      "gcNumber": "47-532-17",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "Part1.017292;07/03/D135",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -18858,6 +19002,1643 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-heat-2-h12-41-860-20",
+      "model": "Logic+ Heat 2 H12",
+      "gcNumber": "41-860-20",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 6,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+          "caption": "Use only the exact Natural Gas model column and the stated units, test mode and calorific basis."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 7,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+          "caption": "Match the exact Logic+ Heat2 model, GC number and installed appliance data."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 8,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+          "caption": "Fully pumped heat-only system scope and permanent electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 10,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+          "caption": "Gas-supply conditions, air supply and actual heating-control bypass requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 11,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+          "caption": "Common electrical isolation and plastic condensate drainage requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 13,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+          "caption": "Open-vent arrangement and system balancing: select the actual installed branch."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 14,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+          "caption": "Low-head open-vent and sealed-system arrangements are distinct alternatives."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 15,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+          "caption": "Sealed-system vessel, filling and initial commissioning procedures depend on the actual system design."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 16,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+          "caption": "Aluminium heat-exchanger water treatment and system balancing; choose the applicable original table column."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 28,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+          "caption": "Fill the siphonic trap before operation after maintenance; inspect the actual condensate route."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 29,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+          "caption": "Original alternative condensate routes; the pump drawing does not replace the fitted pump instructions."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 30,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+          "caption": "Gas service cock and control-box access; maintain permanent supply and earth arrangements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 37,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+          "caption": "Operational inlet-pressure and safety checks. For this heat-only boiler use the MAX menu, not the stray hot-tap instruction."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 38,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+          "caption": "Initial lighting, control keys and gas pressure test point; front panel fitted before operation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 39,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+          "caption": "Operating modes differ according to the presence of the outside sensor."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 40,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+          "caption": "Original MAX/MIN menu procedure and exit control."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 41,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+          "caption": "Separate maximum-output gas-rate and control tests from water-system commissioning work."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 42,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+          "caption": "Restart and user handover; service records do not certify an untested installation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 43,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+          "caption": "Annual inspection/cleaning decision, correct sampling points and final gas/combustion checks."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 44,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+          "caption": "Component isolation, conditional water draining and restoration of the base sealing plug."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 45,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+          "caption": "Original front panel and flue-manifold removal/refit sequence."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 46,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+          "caption": "Fan, gas pipe, venturi and injector inspection; restore the original clips and seals."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 47,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+          "caption": "Burner handling and aluminium heat-exchanger cleaning; protect the electrode from water."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 48,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+          "caption": "Own electrode geometry and upright condensate-trap removal, cleaning and water refill."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 65,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+          "caption": "Manufacturer commissioning investigation procedure; the factory air/gas ratio valve is not adjusted."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 66,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+          "caption": "Original commissioning combustion decision chart; both stated criteria apply in their own context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-heat-2-h15-41-860-21",
+      "model": "Logic+ Heat 2 H15",
+      "gcNumber": "41-860-21",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 6,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+          "caption": "Use only the exact Natural Gas model column and the stated units, test mode and calorific basis."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 7,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+          "caption": "Match the exact Logic+ Heat2 model, GC number and installed appliance data."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 8,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+          "caption": "Fully pumped heat-only system scope and permanent electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 10,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+          "caption": "Gas-supply conditions, air supply and actual heating-control bypass requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 11,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+          "caption": "Common electrical isolation and plastic condensate drainage requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 13,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+          "caption": "Open-vent arrangement and system balancing: select the actual installed branch."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 14,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+          "caption": "Low-head open-vent and sealed-system arrangements are distinct alternatives."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 15,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+          "caption": "Sealed-system vessel, filling and initial commissioning procedures depend on the actual system design."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 16,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+          "caption": "Aluminium heat-exchanger water treatment and system balancing; choose the applicable original table column."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 28,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+          "caption": "Fill the siphonic trap before operation after maintenance; inspect the actual condensate route."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 29,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+          "caption": "Original alternative condensate routes; the pump drawing does not replace the fitted pump instructions."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 30,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+          "caption": "Gas service cock and control-box access; maintain permanent supply and earth arrangements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 37,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+          "caption": "Operational inlet-pressure and safety checks. For this heat-only boiler use the MAX menu, not the stray hot-tap instruction."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 38,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+          "caption": "Initial lighting, control keys and gas pressure test point; front panel fitted before operation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 39,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+          "caption": "Operating modes differ according to the presence of the outside sensor."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 40,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+          "caption": "Original MAX/MIN menu procedure and exit control."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 41,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+          "caption": "Separate maximum-output gas-rate and control tests from water-system commissioning work."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 42,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+          "caption": "Restart and user handover; service records do not certify an untested installation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 43,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+          "caption": "Annual inspection/cleaning decision, correct sampling points and final gas/combustion checks."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 44,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+          "caption": "Component isolation, conditional water draining and restoration of the base sealing plug."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 45,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+          "caption": "Original front panel and flue-manifold removal/refit sequence."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 46,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+          "caption": "Fan, gas pipe, venturi and injector inspection; restore the original clips and seals."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 47,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+          "caption": "Burner handling and aluminium heat-exchanger cleaning; protect the electrode from water."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 48,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+          "caption": "Own electrode geometry and upright condensate-trap removal, cleaning and water refill."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 65,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+          "caption": "Manufacturer commissioning investigation procedure; the factory air/gas ratio valve is not adjusted."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 66,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+          "caption": "Original commissioning combustion decision chart; both stated criteria apply in their own context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-heat-2-h18-41-860-22",
+      "model": "Logic+ Heat 2 H18",
+      "gcNumber": "41-860-22",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 6,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+          "caption": "Use only the exact Natural Gas model column and the stated units, test mode and calorific basis."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 7,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+          "caption": "Match the exact Logic+ Heat2 model, GC number and installed appliance data."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 8,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+          "caption": "Fully pumped heat-only system scope and permanent electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 10,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+          "caption": "Gas-supply conditions, air supply and actual heating-control bypass requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 11,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+          "caption": "Common electrical isolation and plastic condensate drainage requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 13,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+          "caption": "Open-vent arrangement and system balancing: select the actual installed branch."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 14,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+          "caption": "Low-head open-vent and sealed-system arrangements are distinct alternatives."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 15,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+          "caption": "Sealed-system vessel, filling and initial commissioning procedures depend on the actual system design."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 16,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+          "caption": "Aluminium heat-exchanger water treatment and system balancing; choose the applicable original table column."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 28,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+          "caption": "Fill the siphonic trap before operation after maintenance; inspect the actual condensate route."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 29,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+          "caption": "Original alternative condensate routes; the pump drawing does not replace the fitted pump instructions."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 30,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+          "caption": "Gas service cock and control-box access; maintain permanent supply and earth arrangements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 37,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+          "caption": "Operational inlet-pressure and safety checks. For this heat-only boiler use the MAX menu, not the stray hot-tap instruction."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 38,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+          "caption": "Initial lighting, control keys and gas pressure test point; front panel fitted before operation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 39,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+          "caption": "Operating modes differ according to the presence of the outside sensor."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 40,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+          "caption": "Original MAX/MIN menu procedure and exit control."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 41,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+          "caption": "Separate maximum-output gas-rate and control tests from water-system commissioning work."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 42,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+          "caption": "Restart and user handover; service records do not certify an untested installation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 43,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+          "caption": "Annual inspection/cleaning decision, correct sampling points and final gas/combustion checks."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 44,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+          "caption": "Component isolation, conditional water draining and restoration of the base sealing plug."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 45,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+          "caption": "Original front panel and flue-manifold removal/refit sequence."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 46,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+          "caption": "Fan, gas pipe, venturi and injector inspection; restore the original clips and seals."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 47,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+          "caption": "Burner handling and aluminium heat-exchanger cleaning; protect the electrode from water."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 48,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+          "caption": "Own electrode geometry and upright condensate-trap removal, cleaning and water refill."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 65,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+          "caption": "Manufacturer commissioning investigation procedure; the factory air/gas ratio valve is not adjusted."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 66,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+          "caption": "Original commissioning combustion decision chart; both stated criteria apply in their own context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-heat-2-h24-41-860-23",
+      "model": "Logic+ Heat 2 H24",
+      "gcNumber": "41-860-23",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 6,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+          "caption": "Use only the exact Natural Gas model column and the stated units, test mode and calorific basis."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 7,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+          "caption": "Match the exact Logic+ Heat2 model, GC number and installed appliance data."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 8,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+          "caption": "Fully pumped heat-only system scope and permanent electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 10,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+          "caption": "Gas-supply conditions, air supply and actual heating-control bypass requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 11,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+          "caption": "Common electrical isolation and plastic condensate drainage requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 13,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+          "caption": "Open-vent arrangement and system balancing: select the actual installed branch."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 14,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+          "caption": "Low-head open-vent and sealed-system arrangements are distinct alternatives."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 15,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+          "caption": "Sealed-system vessel, filling and initial commissioning procedures depend on the actual system design."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 16,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+          "caption": "Aluminium heat-exchanger water treatment and system balancing; choose the applicable original table column."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 28,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+          "caption": "Fill the siphonic trap before operation after maintenance; inspect the actual condensate route."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 29,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+          "caption": "Original alternative condensate routes; the pump drawing does not replace the fitted pump instructions."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 30,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+          "caption": "Gas service cock and control-box access; maintain permanent supply and earth arrangements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 37,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+          "caption": "Operational inlet-pressure and safety checks. For this heat-only boiler use the MAX menu, not the stray hot-tap instruction."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 38,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+          "caption": "Initial lighting, control keys and gas pressure test point; front panel fitted before operation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 39,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+          "caption": "Operating modes differ according to the presence of the outside sensor."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 40,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+          "caption": "Original MAX/MIN menu procedure and exit control."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 41,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+          "caption": "Separate maximum-output gas-rate and control tests from water-system commissioning work."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 42,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+          "caption": "Restart and user handover; service records do not certify an untested installation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 43,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+          "caption": "Annual inspection/cleaning decision, correct sampling points and final gas/combustion checks."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 44,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+          "caption": "Component isolation, conditional water draining and restoration of the base sealing plug."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 45,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+          "caption": "Original front panel and flue-manifold removal/refit sequence."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 46,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+          "caption": "Fan, gas pipe, venturi and injector inspection; restore the original clips and seals."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 47,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+          "caption": "Burner handling and aluminium heat-exchanger cleaning; protect the electrode from water."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 48,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+          "caption": "Own electrode geometry and upright condensate-trap removal, cleaning and water refill."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 65,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+          "caption": "Manufacturer commissioning investigation procedure; the factory air/gas ratio valve is not adjusted."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 66,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+          "caption": "Original commissioning combustion decision chart; both stated criteria apply in their own context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-heat-2-h30-41-860-24",
+      "model": "Logic+ Heat 2 H30",
+      "gcNumber": "41-860-24",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 6,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "b2c408e3233b4890f6764fcc18d865a97c60d623c5ae0fa8c532f9578bfee397",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-6.png",
+          "caption": "Use only the exact Natural Gas model column and the stated units, test mode and calorific basis."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 7,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "03ffd13e44ece2baab13812c9e1cc0a4cae91af9ccc52e03a87855467902a0d8",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-7.png",
+          "caption": "Match the exact Logic+ Heat2 model, GC number and installed appliance data."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 8,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "5ff5dc561a754a0150a4b5f27a17e678ffbe4765c65d5e845c6bd5947e1eec22",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-8.png",
+          "caption": "Fully pumped heat-only system scope and permanent electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 10,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "cbcb23790aa90bb33495d6b8cfb00bcba5c5070b3f65f0ff4f8cd40d18e81cdb",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-10.png",
+          "caption": "Gas-supply conditions, air supply and actual heating-control bypass requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 11,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c7ff17a15a3cc2ca512dfdd7ae45f03c3f9487228e5ddb3e07e82e1d8a22766d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-11.png",
+          "caption": "Common electrical isolation and plastic condensate drainage requirements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 13,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "457742eb74bac651516d952fb5e6b8302430706f77b55264cccf20ae80c9b3ce",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-13.png",
+          "caption": "Open-vent arrangement and system balancing: select the actual installed branch."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 14,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3fb1188b19d3ce42a9143ee88a3c4901a9b99920a209e5f6465fa098752ee226",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-14.png",
+          "caption": "Low-head open-vent and sealed-system arrangements are distinct alternatives."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 15,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "bcb2ac13bca9f6d340e8186456f029f341aa48ea766f432e1428602056133d1a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-15.png",
+          "caption": "Sealed-system vessel, filling and initial commissioning procedures depend on the actual system design."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 16,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d67a6b55c9be604dbe9e01de52fbffbcf7a826d4c3d2e025f761aa4b94d43405",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-16.png",
+          "caption": "Aluminium heat-exchanger water treatment and system balancing; choose the applicable original table column."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 28,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "95149095dc917e23cda30be11f347b2e7f125ef2ed83684b32b832f416f9ff74",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-28.png",
+          "caption": "Fill the siphonic trap before operation after maintenance; inspect the actual condensate route."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 29,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "dd34352e6bc32d9bed4d9f8e96d57271604ca64b1d3953cbe506da0ea74eb00d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-29.png",
+          "caption": "Original alternative condensate routes; the pump drawing does not replace the fitted pump instructions."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 30,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c49e4653c6c38ab8367bbc9fa3826148c3c20bb932dc802ba85fa2d62cc50379",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-30.png",
+          "caption": "Gas service cock and control-box access; maintain permanent supply and earth arrangements."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 37,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "aa95f3dc0e298de6c4096d73129bc714988330343ca52485c41c9bc920c77383",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-37.png",
+          "caption": "Operational inlet-pressure and safety checks. For this heat-only boiler use the MAX menu, not the stray hot-tap instruction."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 38,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "73275f52cafbbbca410c5b95b688ad03c70b56005617058fb0e8b1a277cd355e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-38.png",
+          "caption": "Initial lighting, control keys and gas pressure test point; front panel fitted before operation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 39,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4ee021e966fb6d35cc25d3c7a0d5e480b1779f707d51606fb5a621a5b870772f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-39.png",
+          "caption": "Operating modes differ according to the presence of the outside sensor."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 40,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "d5c8459bcffcb09624a419d6dd6510f8b606ef88ae3152429425371267c14498",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-40.png",
+          "caption": "Original MAX/MIN menu procedure and exit control."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 41,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "60d225586a9d978c9932765456defb5a98f0719dac49d5909ab18b70d3edc01e",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-41.png",
+          "caption": "Separate maximum-output gas-rate and control tests from water-system commissioning work."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 42,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "23a058bb42a74fd27b48f3bbbab900a8d7dd46e47ea3c98036559b281477f7a4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-42.png",
+          "caption": "Restart and user handover; service records do not certify an untested installation."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 43,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "415572bbadd9092b2642d7ea8a826a1fbf843376e5d080a7e5675ea4eed8729c",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-43.png",
+          "caption": "Annual inspection/cleaning decision, correct sampling points and final gas/combustion checks."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 44,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "e1627509231c6c7c55ee8768de68395b59eec384de7a372e965da3994045b13a",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-44.png",
+          "caption": "Component isolation, conditional water draining and restoration of the base sealing plug."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 45,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "6b5ce0aec9c502aac19944eaf29f0ca450cbc0ce9ebcd63585778e6c15d7e44f",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-45.png",
+          "caption": "Original front panel and flue-manifold removal/refit sequence."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 46,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "c9a8fd01b1c5564c7d27ad09fcc437044bb6bf68e6a3428aa9a5afe48be07648",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-46.png",
+          "caption": "Fan, gas pipe, venturi and injector inspection; restore the original clips and seals."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 47,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "3e31d752c9f1c547fd79ff21b753da34ec277973e3c28a34e3edb39b4ea5c944",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-47.png",
+          "caption": "Burner handling and aluminium heat-exchanger cleaning; protect the electrode from water."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 48,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4de604b06b7c4ec87c7657397cac9adbaaa608825f227fe7432e2c3946f7912b",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-48.png",
+          "caption": "Own electrode geometry and upright condensate-trap removal, cleaning and water refill."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 65,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "4dd06911b8875aae18b487fc8352c94acca929aed6f9b9e160c882c2d667fef4",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-65.png",
+          "caption": "Manufacturer commissioning investigation procedure; the factory air/gas ratio valve is not adjusted."
+        },
+        {
+          "documentId": "ideal-logic-plus-heat2-228295-a08-202511",
+          "page": 66,
+          "sourceSHA256": "1f8ba99feb2e2dfcb66aa1e74fc1249ff4047eaa97d2e98f2b678d16f2095cb2",
+          "sha256": "1884c16b193f706cc792aa8ae5ed5bbf7b63b5e903f397776943c376b61ca81d",
+          "asset": "manual-pages/ideal-logic-plus-heat2-228295-a08-202511/page-66.png",
+          "caption": "Original commissioning combustion decision chart; both stated criteria apply in their own context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cb24x-47-532-14",
+      "model": "CB24X",
+      "gcNumber": "47-532-14",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 2,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8d0d72fc57191c0afcc16e4491cd171352362062f9badea0e0983d0828f4ba9c",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-2.png",
+          "caption": "Original CB Natural Gas range and sealed-system context. This is not the later HE CB/SY or Intec range."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 3,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "9b9fcee0ca7d63cb94087e7924112948e92c8070011ce6addf249cd1ae929802",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-3.png",
+          "caption": "Original exact-model technical table. Compare the correct CB24 or CB28 row and units; do not substitute output for input or another fuel."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 5,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e9579661ae97588e6c2ef0676d75308dc3e30dcc92d871b6e0f5f1ee6f443262",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-5.png",
+          "caption": "Original component locations, including drain, relief valve and flue sampling point. Confirm actual fitted parts and connections."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 6,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "2f02a02aaadf8a23cc84e29b24ea3fb4db253c54e87e2d029d71b31126322615",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-6.png",
+          "caption": "Original gas, electrical and air/flue context. No new installation or alteration is approved by this service guide."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 9,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "1255e8386c7e5a178b586cb36eaeec58b72e5a0c3543d4498108f67454376e88",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-9.png",
+          "caption": "Original sealed-system and vessel/filling context. Original precharge and cold-system pressure are different quantities."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 15,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "5844979c38c5fd0a14dfa12fbd80236529a3445da43e0b7465bd946ae71f815e",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-15.png",
+          "caption": "Original filling, pump venting and controls. Restore caps, drain points and temporary filling connections after use."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 16,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "6eceec40819c325a38e1c1bb68db4c2aa156d1f66978511597aa6a19c0b26f65",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-16.png",
+          "caption": "Original soundness, lighting and burner-pressure procedure. Factory settings are not an instruction to adjust the gas valve."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 17,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f6d1770597aa17996c4387603318e6fb397914e632070904821f886e1d0862ae",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-17.png",
+          "caption": "Original operating and handover sequence. Seasonality adjustment applies only to CB24/CB28, not the X variants."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 18,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8770f768a5063379b26f4be122ea03a5350d04980d5ebd56f06b03e5f84220f7",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-18.png",
+          "caption": "Original annual prechecks, relief-valve operation and zero-water-pressure vessel check."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 19,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "c1e90661259a0dc2c71081e0dce24e4a368e0450c03e358192e5075dc7b62c49",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-19.png",
+          "caption": "Original casing, room-sealed panel, burner-access, cleaning and restoration sequence. Protect the chamber seal and insulation."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 20,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "cad07aa85db39a9ed28a8ef40d4bce7ba5d8b9e75a35147db82dcbf619c73c43",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-20.png",
+          "caption": "Original safe access, draining and electrode replacement/restoration dependencies. No unrelated component replacement is implied."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 21,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "3e1affc2f996ad01e6c3453fcf2165d926679ed5cea74b6221a8da45883bb8a4",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-21.png",
+          "caption": "Original electrode geometry and burner/injector restoration reference. Preserve the actual figure orientation and dimensions."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 23,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f56d0438d3637de480e630e032861dc07721d02f28065e48d0406c1181e458e0",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-23.png",
+          "caption": "Original primary heat-exchanger removal and restoration, only when required for the specified insulation repair; use new O-rings."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 24,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e977bb9e90ae09c45451055d9dd9d03a888022e486cbbe7eb8436c21a0c2aeaf",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-24.png",
+          "caption": "Original combustion-chamber insulation method, section8.17. The section8.23 cross-reference in routine cleaning is incorrect."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 26,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
+          "caption": "Original variant-specific water-filter and vessel context. Optional replacement work requires the exact fitted component and safe water-side state."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cb24-47-532-15",
+      "model": "CB24",
+      "gcNumber": "47-532-15",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 2,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8d0d72fc57191c0afcc16e4491cd171352362062f9badea0e0983d0828f4ba9c",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-2.png",
+          "caption": "Original CB Natural Gas range and sealed-system context. This is not the later HE CB/SY or Intec range."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 3,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "9b9fcee0ca7d63cb94087e7924112948e92c8070011ce6addf249cd1ae929802",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-3.png",
+          "caption": "Original exact-model technical table. Compare the correct CB24 or CB28 row and units; do not substitute output for input or another fuel."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 5,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e9579661ae97588e6c2ef0676d75308dc3e30dcc92d871b6e0f5f1ee6f443262",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-5.png",
+          "caption": "Original component locations, including drain, relief valve and flue sampling point. Confirm actual fitted parts and connections."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 6,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "2f02a02aaadf8a23cc84e29b24ea3fb4db253c54e87e2d029d71b31126322615",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-6.png",
+          "caption": "Original gas, electrical and air/flue context. No new installation or alteration is approved by this service guide."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 9,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "1255e8386c7e5a178b586cb36eaeec58b72e5a0c3543d4498108f67454376e88",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-9.png",
+          "caption": "Original sealed-system and vessel/filling context. Original precharge and cold-system pressure are different quantities."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 15,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "5844979c38c5fd0a14dfa12fbd80236529a3445da43e0b7465bd946ae71f815e",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-15.png",
+          "caption": "Original filling, pump venting and controls. Restore caps, drain points and temporary filling connections after use."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 16,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "6eceec40819c325a38e1c1bb68db4c2aa156d1f66978511597aa6a19c0b26f65",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-16.png",
+          "caption": "Original soundness, lighting and burner-pressure procedure. Factory settings are not an instruction to adjust the gas valve."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 17,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f6d1770597aa17996c4387603318e6fb397914e632070904821f886e1d0862ae",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-17.png",
+          "caption": "Original operating and handover sequence. Seasonality adjustment applies only to CB24/CB28, not the X variants."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 18,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8770f768a5063379b26f4be122ea03a5350d04980d5ebd56f06b03e5f84220f7",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-18.png",
+          "caption": "Original annual prechecks, relief-valve operation and zero-water-pressure vessel check."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 19,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "c1e90661259a0dc2c71081e0dce24e4a368e0450c03e358192e5075dc7b62c49",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-19.png",
+          "caption": "Original casing, room-sealed panel, burner-access, cleaning and restoration sequence. Protect the chamber seal and insulation."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 20,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "cad07aa85db39a9ed28a8ef40d4bce7ba5d8b9e75a35147db82dcbf619c73c43",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-20.png",
+          "caption": "Original safe access, draining and electrode replacement/restoration dependencies. No unrelated component replacement is implied."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 21,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "3e1affc2f996ad01e6c3453fcf2165d926679ed5cea74b6221a8da45883bb8a4",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-21.png",
+          "caption": "Original electrode geometry and burner/injector restoration reference. Preserve the actual figure orientation and dimensions."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 23,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f56d0438d3637de480e630e032861dc07721d02f28065e48d0406c1181e458e0",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-23.png",
+          "caption": "Original primary heat-exchanger removal and restoration, only when required for the specified insulation repair; use new O-rings."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 24,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e977bb9e90ae09c45451055d9dd9d03a888022e486cbbe7eb8436c21a0c2aeaf",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-24.png",
+          "caption": "Original combustion-chamber insulation method, section8.17. The section8.23 cross-reference in routine cleaning is incorrect."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 26,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
+          "caption": "Original variant-specific water-filter and vessel context. Optional replacement work requires the exact fitted component and safe water-side state."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cb28-47-532-16",
+      "model": "CB28",
+      "gcNumber": "47-532-16",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 2,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8d0d72fc57191c0afcc16e4491cd171352362062f9badea0e0983d0828f4ba9c",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-2.png",
+          "caption": "Original CB Natural Gas range and sealed-system context. This is not the later HE CB/SY or Intec range."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 3,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "9b9fcee0ca7d63cb94087e7924112948e92c8070011ce6addf249cd1ae929802",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-3.png",
+          "caption": "Original exact-model technical table. Compare the correct CB24 or CB28 row and units; do not substitute output for input or another fuel."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 5,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e9579661ae97588e6c2ef0676d75308dc3e30dcc92d871b6e0f5f1ee6f443262",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-5.png",
+          "caption": "Original component locations, including drain, relief valve and flue sampling point. Confirm actual fitted parts and connections."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 6,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "2f02a02aaadf8a23cc84e29b24ea3fb4db253c54e87e2d029d71b31126322615",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-6.png",
+          "caption": "Original gas, electrical and air/flue context. No new installation or alteration is approved by this service guide."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 9,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "1255e8386c7e5a178b586cb36eaeec58b72e5a0c3543d4498108f67454376e88",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-9.png",
+          "caption": "Original sealed-system and vessel/filling context. Original precharge and cold-system pressure are different quantities."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 15,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "5844979c38c5fd0a14dfa12fbd80236529a3445da43e0b7465bd946ae71f815e",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-15.png",
+          "caption": "Original filling, pump venting and controls. Restore caps, drain points and temporary filling connections after use."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 16,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "6eceec40819c325a38e1c1bb68db4c2aa156d1f66978511597aa6a19c0b26f65",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-16.png",
+          "caption": "Original soundness, lighting and burner-pressure procedure. Factory settings are not an instruction to adjust the gas valve."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 17,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f6d1770597aa17996c4387603318e6fb397914e632070904821f886e1d0862ae",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-17.png",
+          "caption": "Original operating and handover sequence. Seasonality adjustment applies only to CB24/CB28, not the X variants."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 18,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8770f768a5063379b26f4be122ea03a5350d04980d5ebd56f06b03e5f84220f7",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-18.png",
+          "caption": "Original annual prechecks, relief-valve operation and zero-water-pressure vessel check."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 19,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "c1e90661259a0dc2c71081e0dce24e4a368e0450c03e358192e5075dc7b62c49",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-19.png",
+          "caption": "Original casing, room-sealed panel, burner-access, cleaning and restoration sequence. Protect the chamber seal and insulation."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 20,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "cad07aa85db39a9ed28a8ef40d4bce7ba5d8b9e75a35147db82dcbf619c73c43",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-20.png",
+          "caption": "Original safe access, draining and electrode replacement/restoration dependencies. No unrelated component replacement is implied."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 21,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "3e1affc2f996ad01e6c3453fcf2165d926679ed5cea74b6221a8da45883bb8a4",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-21.png",
+          "caption": "Original electrode geometry and burner/injector restoration reference. Preserve the actual figure orientation and dimensions."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 23,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f56d0438d3637de480e630e032861dc07721d02f28065e48d0406c1181e458e0",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-23.png",
+          "caption": "Original primary heat-exchanger removal and restoration, only when required for the specified insulation repair; use new O-rings."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 24,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e977bb9e90ae09c45451055d9dd9d03a888022e486cbbe7eb8436c21a0c2aeaf",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-24.png",
+          "caption": "Original combustion-chamber insulation method, section8.17. The section8.23 cross-reference in routine cleaning is incorrect."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 26,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
+          "caption": "Original variant-specific water-filter and vessel context. Optional replacement work requires the exact fitted component and safe water-side state."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cb28x-47-532-17",
+      "model": "CB28X",
+      "gcNumber": "47-532-17",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 2,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8d0d72fc57191c0afcc16e4491cd171352362062f9badea0e0983d0828f4ba9c",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-2.png",
+          "caption": "Original CB Natural Gas range and sealed-system context. This is not the later HE CB/SY or Intec range."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 3,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "9b9fcee0ca7d63cb94087e7924112948e92c8070011ce6addf249cd1ae929802",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-3.png",
+          "caption": "Original exact-model technical table. Compare the correct CB24 or CB28 row and units; do not substitute output for input or another fuel."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 5,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e9579661ae97588e6c2ef0676d75308dc3e30dcc92d871b6e0f5f1ee6f443262",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-5.png",
+          "caption": "Original component locations, including drain, relief valve and flue sampling point. Confirm actual fitted parts and connections."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 6,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "2f02a02aaadf8a23cc84e29b24ea3fb4db253c54e87e2d029d71b31126322615",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-6.png",
+          "caption": "Original gas, electrical and air/flue context. No new installation or alteration is approved by this service guide."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 9,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "1255e8386c7e5a178b586cb36eaeec58b72e5a0c3543d4498108f67454376e88",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-9.png",
+          "caption": "Original sealed-system and vessel/filling context. Original precharge and cold-system pressure are different quantities."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 15,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "5844979c38c5fd0a14dfa12fbd80236529a3445da43e0b7465bd946ae71f815e",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-15.png",
+          "caption": "Original filling, pump venting and controls. Restore caps, drain points and temporary filling connections after use."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 16,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "6eceec40819c325a38e1c1bb68db4c2aa156d1f66978511597aa6a19c0b26f65",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-16.png",
+          "caption": "Original soundness, lighting and burner-pressure procedure. Factory settings are not an instruction to adjust the gas valve."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 17,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f6d1770597aa17996c4387603318e6fb397914e632070904821f886e1d0862ae",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-17.png",
+          "caption": "Original operating and handover sequence. Seasonality adjustment applies only to CB24/CB28, not the X variants."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 18,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "8770f768a5063379b26f4be122ea03a5350d04980d5ebd56f06b03e5f84220f7",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-18.png",
+          "caption": "Original annual prechecks, relief-valve operation and zero-water-pressure vessel check."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 19,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "c1e90661259a0dc2c71081e0dce24e4a368e0450c03e358192e5075dc7b62c49",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-19.png",
+          "caption": "Original casing, room-sealed panel, burner-access, cleaning and restoration sequence. Protect the chamber seal and insulation."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 20,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "cad07aa85db39a9ed28a8ef40d4bce7ba5d8b9e75a35147db82dcbf619c73c43",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-20.png",
+          "caption": "Original safe access, draining and electrode replacement/restoration dependencies. No unrelated component replacement is implied."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 21,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "3e1affc2f996ad01e6c3453fcf2165d926679ed5cea74b6221a8da45883bb8a4",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-21.png",
+          "caption": "Original electrode geometry and burner/injector restoration reference. Preserve the actual figure orientation and dimensions."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 23,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "f56d0438d3637de480e630e032861dc07721d02f28065e48d0406c1181e458e0",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-23.png",
+          "caption": "Original primary heat-exchanger removal and restoration, only when required for the specified insulation repair; use new O-rings."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 24,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "e977bb9e90ae09c45451055d9dd9d03a888022e486cbbe7eb8436c21a0c2aeaf",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-24.png",
+          "caption": "Original combustion-chamber insulation method, section8.17. The section8.23 cross-reference in routine cleaning is incorrect."
+        },
+        {
+          "documentId": "alpha-cb-1017292-d135-0703",
+          "page": 26,
+          "sourceSHA256": "31b536d4d1e37193999a6d06f33c931e74acfa1c0151675b015ad2b07657a741",
+          "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b",
+          "asset": "manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
+          "caption": "Original variant-specific water-filter and vessel context. Optional replacement work requires the exact fitted component and safe water-side state."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -19037,7 +20818,8 @@
     "Expands 6 exact-model annual guides from 72 to 126 tasks, with 310 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 7 exact-model annual guides from 126 to 161 tasks, with 321 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 5 exact-model annual guides from 0 to 120 tasks, with 391 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 9 exact-model annual guides from 0 to 192 tasks, with 430 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 9 exact-model annual guides from 0 to 192 tasks, with 430 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 9 exact-model annual guides from 0 to 218 tasks, with 471 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
