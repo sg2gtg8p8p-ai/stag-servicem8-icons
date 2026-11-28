@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "c1ec7d5ac71af82c",
+  "buildId": "f84545ab8a2df3f3",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.28-r59-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r60-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13107337,
-      "sha256": "0b5e1f5182708cb6e3c6946c1381da57f73e15d91a3acf168adac5bafdf3590f"
+      "bytes": 13179949,
+      "sha256": "2b29fa8b2255b5afc7be610550f9ac54abf2172f123c4f029e47a85fa2d7bf89"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "9a3f2643a3ccafadbeff21ae11ea53c08ce69be2fd0c81e5200c3280d2158338"
+      "sha256": "eb710e6b9353827537e8743fc88ae053e128c87e7f6b9858a328037633ccfe60"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "54f7cfb9bf6d4d5807d4f79a3dac5794394b59dc8628e1e6bf70d0ba14071b06"
+      "sha256": "d0351288f1d4d2bb7b809118184e4f4e549fae1eb45465285e83e4ef6ea39d4a"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 966206,
-      "sha256": "5c6ddae03f3596de4798b0fd90dafc5f9344a382605d638e7bc0770a81544c45"
+      "bytes": 1008744,
+      "sha256": "28b48a31a309b2d1d0e0859c0e6160e8c140ecb338c5b86327ef179b850ececf"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 633165,
-      "sha256": "176fc9af56d48fc5d5cf39e35642cc24603858127c6be627c85b84c15d5493a1"
+      "bytes": 670643,
+      "sha256": "12f4b977c736725883682a357c82bac9ff67b576134a8b2ee7922493d21dd448"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -4089,7 +4089,357 @@
       "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
       "bytes": 415627,
       "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-6.png",
+      "bytes": 370776,
+      "sha256": "416a683e36e1bc35763f46436f9145f0e41c018a45c51aa9706ea0229ea56452"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-8.png",
+      "bytes": 532582,
+      "sha256": "53e880f582ebf48c71984d9bb1c5e4b18d077fc5e4a44a015935820170d3d4ce"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-9.png",
+      "bytes": 526282,
+      "sha256": "0741b1b5f89a8bd00b163d9ced04ce385dc9b233bc0ba7b500472e47cabc08b6"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-13.png",
+      "bytes": 518174,
+      "sha256": "741649dd51f196870a72ec9980e0c82ca52c8b6e93399277b8c62e4fed113074"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-14.png",
+      "bytes": 525778,
+      "sha256": "4f58fb595736877a582da05e148452708dbcb90e88c28719abf0326f42bc9c61"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-15.png",
+      "bytes": 435020,
+      "sha256": "45950a4bb0e15d9a4120ce856de98c73c8b3c758e5ec875947542957fb07bd39"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-16.png",
+      "bytes": 343515,
+      "sha256": "48f4d9fbc1f945750c3834f161fa625757e783500627fbf7495f2518428de4c9"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-17.png",
+      "bytes": 524681,
+      "sha256": "a73dbe5d77d3840a9a0cdad5b37574f258a72732a6ae07b550a69f3860e638c4"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-18.png",
+      "bytes": 600217,
+      "sha256": "202ad632542796e361c529a15031f2e12ef1ba679fe43b5e215d282e7019c035"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-19.png",
+      "bytes": 116805,
+      "sha256": "f1169ebea3c72faff3ce11450fa59133c4e5fcb879f49306a77a9fa56af1d48e"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-20.png",
+      "bytes": 481457,
+      "sha256": "98d9100ed4fc1cffa91c897d248ac043cd2b90f2d472e88ca84e1f1689f75c49"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-21.png",
+      "bytes": 370018,
+      "sha256": "5e8791f63adac8a479d70215a50af405787fe87cfb866bfa606964caf62278d1"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-25.png",
+      "bytes": 487411,
+      "sha256": "f9090b89beb6ab18b853d842b19caee90ffda0f8b4cfa1996f36c0ee03ea038e"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-30ff-221910f-10-04/page-26.png",
+      "bytes": 471443,
+      "sha256": "46128d4549f99d8fa2a04b4c9184474322c28690d280e5e615025c336129a446"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-6.png",
+      "bytes": 354817,
+      "sha256": "954174a48e0da85226930e843804b49611a9b5b44d1a37f87932216b9bf779fd"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-8.png",
+      "bytes": 549435,
+      "sha256": "079a3c3e4735d4800266090a610b580df1cdbc8be53f915bedfca386dc761937"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-9.png",
+      "bytes": 533504,
+      "sha256": "1b76758fc632f1e08061bde9a7b426e946bb025ac517d96af2d19bea1d51f6c2"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-13.png",
+      "bytes": 539133,
+      "sha256": "9bb5c3b565babe02a25255a491bfca8ad2096c1b7cca31c31a6aa277d6eae69a"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-14.png",
+      "bytes": 565657,
+      "sha256": "b6c08c26d47e50384290c7e3e15d7dcd48022e77d0702e73840ff85f99212985"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-15.png",
+      "bytes": 478760,
+      "sha256": "8dd6173896989e377740ff8a3b3131fbdb2ee5bf88cbab317de0bad91e4bbc69"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-16.png",
+      "bytes": 313727,
+      "sha256": "8f5be0e118ae4242178ed62f9523b6a70f5cbddbedfb58a69ae6dd4519938bc0"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-17.png",
+      "bytes": 526279,
+      "sha256": "1e7c8c2c6955fd8ce9ffeae7e5fbd3c635a8fbe4eb2aaa9d3a825387dedb2f01"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-18.png",
+      "bytes": 591067,
+      "sha256": "2f07bc053ee96b977b1930df243248e333e62f256070113f2c58506092fa8607"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-19.png",
+      "bytes": 113967,
+      "sha256": "14ee5a67022a97b389301f81cde8a596766dfd222d52ed300f8a66760aaf0232"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-20.png",
+      "bytes": 484321,
+      "sha256": "aa558ea8cd4b4ad823f92e74388bf865fae748699152be06b9b4b49dad6f2efb"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-21.png",
+      "bytes": 409762,
+      "sha256": "bd5aca47ede1ead133520df26563957d71809c0269b0b6bd2444d6164c0f160b"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-25.png",
+      "bytes": 490885,
+      "sha256": "45b9d74490390dc6c05781e4028d3227bb9c57b5297d65e83d4762d34ab8ec10"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-40ff-221911e-04-05/page-26.png",
+      "bytes": 461425,
+      "sha256": "1ec16b620dcfc71fd02e8b1941bf5db8d87040d64d8aab33bf05948b373f71fd"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-6.png",
+      "bytes": 413764,
+      "sha256": "648b5d85c7f801f24a7300eb6901b6f567bef238548b348155cef3739b104092"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-8.png",
+      "bytes": 632216,
+      "sha256": "dcf51b7044b3d8dde14a988c5ba944b8a6f129e29d16c54d763ec60fb7bc466d"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-9.png",
+      "bytes": 595281,
+      "sha256": "a691c603c8ed9762a2135e8d0ea2bf8dd9198914fc8f57b5e94fcb762835ee9a"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-13.png",
+      "bytes": 613154,
+      "sha256": "9d871b753c9ed4712edae004cb3331df1299a2892d72ce22eb8c4a374f81e491"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-14.png",
+      "bytes": 632778,
+      "sha256": "6872ef8532fa510952ad665329e898373de8c2036c5f9e0fba890a48411a52f5"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-15.png",
+      "bytes": 535702,
+      "sha256": "05d5dfe579dd44e61fc7d111e2123b546a3e32e4277c10f85d640655b39adb72"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-16.png",
+      "bytes": 340199,
+      "sha256": "c258f6c0fd47b7c2851feddaa0c3b08a3a461b16b3d01c25afdcc6ec537c79dd"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-17.png",
+      "bytes": 592269,
+      "sha256": "f248cff3009bf6acaebdf67907a03ba5c7f92867f75077e1837523a60bbfc75f"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-18.png",
+      "bytes": 690845,
+      "sha256": "c22d71313a97eba65913b385b1ca452ea26782c9c6629940b5f3b0beb80a0544"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-19.png",
+      "bytes": 132702,
+      "sha256": "6d39021726eb746caac0d4880d0e235ebcffdc3af376be4f33e3af988dc055ad"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-20.png",
+      "bytes": 557141,
+      "sha256": "d14f5c1f3e4dd7cae70f0dcd0692e4d1cefa50997a489a05e79f312a5dabd228"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-21.png",
+      "bytes": 450209,
+      "sha256": "9867a54a0a1f54f7e72321dd03e5bea660a61e2b81f52f3ba783ebba3a78c6df"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-25.png",
+      "bytes": 547367,
+      "sha256": "2ac554f7650acdff782b76904ee438fc4dcc9245cad499a6d2c3d73d7a5b6af7"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-26.png",
+      "bytes": 524049,
+      "sha256": "095ae8768a588f317eded3e1cdb424ecd81fbbcbbaf48dbcf9378b1adf4eac36"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-6.png",
+      "bytes": 353086,
+      "sha256": "d833a7b00f77f61e046031c28c1ff3961ec871758c9eb62701fb980c830a3b6a"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-8.png",
+      "bytes": 567619,
+      "sha256": "ad95f2c635d33b96829d5c770919aae95b61fe33e8c1a6b497d46426fc45d46c"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-9.png",
+      "bytes": 517798,
+      "sha256": "067465d4cb695c2bffa9d28ab6d5e2006a83babc04b30602c43bdef6eb59f78e"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-13.png",
+      "bytes": 526658,
+      "sha256": "10ac01d41ab9715b4c65ad7ef8bc52d53326648c4026da9eb81424feedf600c0"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-14.png",
+      "bytes": 535027,
+      "sha256": "b4ede5b3d2bc4920a8ed6a0d5f2cab13c9d038070f3ee91e72b0b9c4628a9d38"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-15.png",
+      "bytes": 463066,
+      "sha256": "692d590bc0598a294f5b3b54a8b85140c2369ece3523aede27e3cd7310195fd9"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-16.png",
+      "bytes": 369315,
+      "sha256": "8add961826f1aaf7a9aa8f9e55adcdd2fdd34425eeb5836389450320c0587f77"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-17.png",
+      "bytes": 540011,
+      "sha256": "260b419c2a186f680383da24439520b6d636824b4b423e97a1053e4debd2e3f5"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-18.png",
+      "bytes": 595066,
+      "sha256": "2480624d6b2ce8cfa032fcba76087c707c29293c0ec74903cca7fe51d2fda0ff"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-19.png",
+      "bytes": 114381,
+      "sha256": "2811dce834fad2ff8a1794568e59646c8694d5d32f73130391c8797ec989d462"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-20.png",
+      "bytes": 511114,
+      "sha256": "a054810ea880a027e7673cf64594ce2510ca3bb61740721fdcbe6c4538312156"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-21.png",
+      "bytes": 398919,
+      "sha256": "ca650371dd0bfe81535f1120b953c62bd94c2f3abb733b896e221e645690f109"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-25.png",
+      "bytes": 475077,
+      "sha256": "e29f3f434317826b95f25024e8c191bb03880488424358b1c82310677452875a"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-26.png",
+      "bytes": 466201,
+      "sha256": "77975e5e5a4dd290c89f27418f890b3b9ccdd631fe8cbc40db53e502c9f8be40"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-6.png",
+      "bytes": 374532,
+      "sha256": "b4593dde6c8ab20985b7ce6687e3e2273edbdcbfdefe356e4742251ce488e365"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-8.png",
+      "bytes": 528966,
+      "sha256": "1ccc7c92dae59b3bc0c2ec5e3a0529cf0f97d4cd198065f0c57c847eed500e01"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-9.png",
+      "bytes": 556787,
+      "sha256": "3ffb405f27fb7a71f355db09e410071481170c2fc3e5ce403abc67d46feb53fc"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-13.png",
+      "bytes": 543316,
+      "sha256": "b760176e44bc45951a272fc58dde727fb72509e70e8d31eca33763b725e58fb5"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-14.png",
+      "bytes": 554007,
+      "sha256": "1d1df978610a56b495fe6fdc46d2b48c236f03d2c0177daaeb9f349c4843b6e2"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-15.png",
+      "bytes": 461128,
+      "sha256": "8d8597051ebed1ac29ebc803456b187131f1ed5e3aaee0905d80c308542aadfd"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-16.png",
+      "bytes": 338029,
+      "sha256": "7590b59035240aff42d644cf23c96347c38afd6129333ed3efbd35724e074b1b"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-17.png",
+      "bytes": 544446,
+      "sha256": "d4e2c830be7211b73c715613cd235d087b63a55994b313f87a708d4e1915f6d7"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-18.png",
+      "bytes": 608283,
+      "sha256": "b5a2f8eceb22949f0df5d619205ea1353c3291999d6f6b310168810b4b09b761"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-19.png",
+      "bytes": 117447,
+      "sha256": "d6ff07636796b44452da03018452ebeb832fe691c2b08b1171bf5264fc99d629"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-20.png",
+      "bytes": 534532,
+      "sha256": "798a92825ddb2affab91a0b65ae2c2488988f511e6697b21c7810c6f6a42e7bf"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-21.png",
+      "bytes": 446487,
+      "sha256": "d5174a7f9d28d41dfbac73a283a457fb17a68607a453e2a26f06bc99de414425"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-25.png",
+      "bytes": 471196,
+      "sha256": "9de546252da15368fc9bf4192bd3ccd686ce3b7c5a79196f06e9f330724726f7"
+    },
+    {
+      "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-26.png",
+      "bytes": 493328,
+      "sha256": "7205e2ff36196bba92c12d76058f6864d90a39cfbc2293661a6331aa591d7497"
     }
   ],
-  "totalBytes": 300950976
+  "totalBytes": 334084000
 }

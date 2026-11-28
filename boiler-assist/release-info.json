@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.28-r59-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r60-full-annual-gas-oil",
   "preparedOn": "2026-11-28",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -5425,6 +5425,86 @@
       "newConditionalTasks": 3,
       "status": "complete",
       "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-micron-30ff-41-047-46",
+      "gcNumber": "41-047-46",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "221910F.10.04",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-micron-40ff-41-047-47",
+      "gcNumber": "41-047-47",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "221911E.04.05",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-micron-50ff-41-047-48",
+      "gcNumber": "41-047-48",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "2000225227C.04.05",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-micron-60ff-41-047-49",
+      "gcNumber": "41-047-49",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "2000225228C.04.05",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-micron-70ff-41-047-50",
+      "gcNumber": "41-047-50",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "2000225229C.04.05",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -16572,6 +16652,631 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-micron-30ff-41-047-46",
+      "model": "Micron 30FF",
+      "gcNumber": "41-047-46",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 6,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "416a683e36e1bc35763f46436f9145f0e41c018a45c51aa9706ea0229ea56452",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-6.png",
+          "caption": "Own model general/service-clearance drawing only; no relocation or current-installation approval."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 8,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "53e880f582ebf48c71984d9bb1c5e4b18d077fc5e4a44a015935820170d3d4ce",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-8.png",
+          "caption": "Own actual water-system/terminal context only; diagrammatic circuit is not a new wiring, bypass or component-fit design."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 9,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "0741b1b5f89a8bd00b163d9ced04ce385dc9b233bc0ba7b500472e47cabc08b6",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-9.png",
+          "caption": "Own sealed/open system context; vessel/pressure examples are not installed settings or an annual forced-drain instruction."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 13,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "741649dd51f196870a72ec9980e0c82ca52c8b6e93399277b8c62e4fed113074",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-13.png",
+          "caption": "Only casing access and retained fan/flue dependency; mounting, optional pipe kits and new installation operations excluded."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 14,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "4f58fb595736877a582da05e148452708dbcb90e88c28719abf0326f42bc9c61",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-14.png",
+          "caption": "Own fan withdrawal and exact rear/top flue restoration; retain original clamps, seals and model-specific tubes."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 15,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "45950a4bb0e15d9a4120ce856de98c73c8b3c758e5ec875947542957fb07bd39",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-15.png",
+          "caption": "Own retained rear/top flue and control-box context; adjacent installation wiring is not a rewiring instruction."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 16,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "48f4d9fbc1f945750c3834f161fa625757e783500627fbf7495f2518428de4c9",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-16.png",
+          "caption": "Own preliminary electrical checks/control-box and fan drawings; no new electrical circuit or compatibility approval."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 17,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "a73dbe5d77d3840a9a0cdad5b37574f258a72732a6ae07b550a69f3860e638c4",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-17.png",
+          "caption": "Own controlled lighting/test-point/adjuster location and conditional sealed-system commissioning. Actual data label/design governs settings."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 18,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "202ad632542796e361c529a15031f2e12ef1ba679fe43b5e215d282e7019c035",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-18.png",
+          "caption": "Own operational flame-supervision method and approximate model-specific Table 2; no new stored settings, tolerance or automatic PASS."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 19,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "f1169ebea3c72faff3ce11450fa59133c4e5fcb879f49306a77a9fa56af1d48e",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-19.png",
+          "caption": "Original user handover/service-record obligations; no performed-work/certificate claim."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 20,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "98d9100ed4fc1cffa91c897d248ac043cd2b90f2d472e88ca84e1f1689f75c49",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-20.png",
+          "caption": "Previously admitted own annual burner/flueway cleaning and sampling; mechanically rendered original asset, not a repeated source review."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 21,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "5e8791f63adac8a479d70215a50af405787fe87cfb866bfa606964caf62278d1",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-21.png",
+          "caption": "Previously admitted own closure/geometry/reset facts; model geometry and fault diagrams are not interchangeable or automatic diagnosis."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 25,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "f9090b89beb6ab18b853d842b19caee90ffda0f8b4cfa1996f36c0ee03ea038e",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-25.png",
+          "caption": "Only safe isolation/reversal and post-replacement soundness notes used; adjacent component repairs excluded from routine annual scope."
+        },
+        {
+          "documentId": "glowworm-micron-30ff-221910f-10-04",
+          "page": 26,
+          "sourceSHA256": "bbb2996bd56e1a3311dabb8eed60977f11c52faf1833537d11b8530ae73fa26f",
+          "sha256": "46128d4549f99d8fa2a04b4c9184474322c28690d280e5e615025c336129a446",
+          "asset": "manual-pages/glowworm-micron-30ff-221910f-10-04/page-26.png",
+          "caption": "Only conditionally damaged electrode/insulation restoration for this exact output; adjacent PCB/gas-control/parts numbers do not authorise replacements."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-micron-40ff-41-047-47",
+      "model": "Micron 40FF",
+      "gcNumber": "41-047-47",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 6,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "954174a48e0da85226930e843804b49611a9b5b44d1a37f87932216b9bf779fd",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-6.png",
+          "caption": "Own model general/service-clearance drawing only; no relocation or current-installation approval."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 8,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "079a3c3e4735d4800266090a610b580df1cdbc8be53f915bedfca386dc761937",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-8.png",
+          "caption": "Own actual water-system/terminal context only; diagrammatic circuit is not a new wiring, bypass or component-fit design."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 9,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "1b76758fc632f1e08061bde9a7b426e946bb025ac517d96af2d19bea1d51f6c2",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-9.png",
+          "caption": "Own sealed/open system context; vessel/pressure examples are not installed settings or an annual forced-drain instruction."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 13,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "9bb5c3b565babe02a25255a491bfca8ad2096c1b7cca31c31a6aa277d6eae69a",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-13.png",
+          "caption": "Only casing access and retained fan/flue dependency; mounting, optional pipe kits and new installation operations excluded."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 14,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "b6c08c26d47e50384290c7e3e15d7dcd48022e77d0702e73840ff85f99212985",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-14.png",
+          "caption": "Own fan withdrawal and exact rear/top flue restoration; retain original clamps, seals and model-specific tubes."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 15,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "8dd6173896989e377740ff8a3b3131fbdb2ee5bf88cbab317de0bad91e4bbc69",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-15.png",
+          "caption": "Own retained rear/top flue and control-box context; adjacent installation wiring is not a rewiring instruction."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 16,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "8f5be0e118ae4242178ed62f9523b6a70f5cbddbedfb58a69ae6dd4519938bc0",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-16.png",
+          "caption": "Own preliminary electrical checks/control-box and fan drawings; no new electrical circuit or compatibility approval."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 17,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "1e7c8c2c6955fd8ce9ffeae7e5fbd3c635a8fbe4eb2aaa9d3a825387dedb2f01",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-17.png",
+          "caption": "Own controlled lighting/test-point/adjuster location and conditional sealed-system commissioning. Actual data label/design governs settings."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 18,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "2f07bc053ee96b977b1930df243248e333e62f256070113f2c58506092fa8607",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-18.png",
+          "caption": "Own operational flame-supervision method and approximate model-specific Table 2; no new stored settings, tolerance or automatic PASS."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 19,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "14ee5a67022a97b389301f81cde8a596766dfd222d52ed300f8a66760aaf0232",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-19.png",
+          "caption": "Original user handover/service-record obligations; no performed-work/certificate claim."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 20,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "aa558ea8cd4b4ad823f92e74388bf865fae748699152be06b9b4b49dad6f2efb",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-20.png",
+          "caption": "Previously admitted own annual burner/flueway cleaning and sampling; mechanically rendered original asset, not a repeated source review."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 21,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "bd5aca47ede1ead133520df26563957d71809c0269b0b6bd2444d6164c0f160b",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-21.png",
+          "caption": "Previously admitted own closure/geometry/reset facts; model geometry and fault diagrams are not interchangeable or automatic diagnosis."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 25,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "45b9d74490390dc6c05781e4028d3227bb9c57b5297d65e83d4762d34ab8ec10",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-25.png",
+          "caption": "Only safe isolation/reversal and post-replacement soundness notes used; adjacent component repairs excluded from routine annual scope."
+        },
+        {
+          "documentId": "glowworm-micron-40ff-221911e-04-05",
+          "page": 26,
+          "sourceSHA256": "c72f38aef5b46883a39dbe93a2ea5f5cd200e658241b3f9134c5166440dfe1ba",
+          "sha256": "1ec16b620dcfc71fd02e8b1941bf5db8d87040d64d8aab33bf05948b373f71fd",
+          "asset": "manual-pages/glowworm-micron-40ff-221911e-04-05/page-26.png",
+          "caption": "Only conditionally damaged electrode/insulation restoration for this exact output; adjacent PCB/gas-control/parts numbers do not authorise replacements."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-micron-50ff-41-047-48",
+      "model": "Micron 50FF",
+      "gcNumber": "41-047-48",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 6,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "648b5d85c7f801f24a7300eb6901b6f567bef238548b348155cef3739b104092",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-6.png",
+          "caption": "Own model general/service-clearance drawing only; no relocation or current-installation approval."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 8,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "dcf51b7044b3d8dde14a988c5ba944b8a6f129e29d16c54d763ec60fb7bc466d",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-8.png",
+          "caption": "Own actual water-system/terminal context only; diagrammatic circuit is not a new wiring, bypass or component-fit design."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 9,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "a691c603c8ed9762a2135e8d0ea2bf8dd9198914fc8f57b5e94fcb762835ee9a",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-9.png",
+          "caption": "Own sealed/open system context; vessel/pressure examples are not installed settings or an annual forced-drain instruction."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 13,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "9d871b753c9ed4712edae004cb3331df1299a2892d72ce22eb8c4a374f81e491",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-13.png",
+          "caption": "Only casing access and retained fan/flue dependency; mounting, optional pipe kits and new installation operations excluded."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 14,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "6872ef8532fa510952ad665329e898373de8c2036c5f9e0fba890a48411a52f5",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-14.png",
+          "caption": "Own fan withdrawal and exact rear/top flue restoration; retain original clamps, seals and model-specific tubes."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 15,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "05d5dfe579dd44e61fc7d111e2123b546a3e32e4277c10f85d640655b39adb72",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-15.png",
+          "caption": "Own retained rear/top flue and control-box context; adjacent installation wiring is not a rewiring instruction."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 16,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "c258f6c0fd47b7c2851feddaa0c3b08a3a461b16b3d01c25afdcc6ec537c79dd",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-16.png",
+          "caption": "Own preliminary electrical checks/control-box and fan drawings; no new electrical circuit or compatibility approval."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 17,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "f248cff3009bf6acaebdf67907a03ba5c7f92867f75077e1837523a60bbfc75f",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-17.png",
+          "caption": "Own controlled lighting/test-point/adjuster location and conditional sealed-system commissioning. Actual data label/design governs settings."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 18,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "c22d71313a97eba65913b385b1ca452ea26782c9c6629940b5f3b0beb80a0544",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-18.png",
+          "caption": "Own operational flame-supervision method and approximate model-specific Table 2; no new stored settings, tolerance or automatic PASS."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 19,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "6d39021726eb746caac0d4880d0e235ebcffdc3af376be4f33e3af988dc055ad",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-19.png",
+          "caption": "Original user handover/service-record obligations; no performed-work/certificate claim."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 20,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "d14f5c1f3e4dd7cae70f0dcd0692e4d1cefa50997a489a05e79f312a5dabd228",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-20.png",
+          "caption": "Previously admitted own annual burner/flueway cleaning and sampling; mechanically rendered original asset, not a repeated source review."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 21,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "9867a54a0a1f54f7e72321dd03e5bea660a61e2b81f52f3ba783ebba3a78c6df",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-21.png",
+          "caption": "Previously admitted own closure/geometry/reset facts; model geometry and fault diagrams are not interchangeable or automatic diagnosis."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 25,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "2ac554f7650acdff782b76904ee438fc4dcc9245cad499a6d2c3d73d7a5b6af7",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-25.png",
+          "caption": "Only safe isolation/reversal and post-replacement soundness notes used; adjacent component repairs excluded from routine annual scope."
+        },
+        {
+          "documentId": "glowworm-micron-50ff-2000225227c-04-05",
+          "page": 26,
+          "sourceSHA256": "a65935db670866dc33dea167d4d77e771dd2fc76a1017e145a164d6ded97ad72",
+          "sha256": "095ae8768a588f317eded3e1cdb424ecd81fbbcbbaf48dbcf9378b1adf4eac36",
+          "asset": "manual-pages/glowworm-micron-50ff-2000225227c-04-05/page-26.png",
+          "caption": "Only conditionally damaged electrode/insulation restoration for this exact output; adjacent PCB/gas-control/parts numbers do not authorise replacements."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-micron-60ff-41-047-49",
+      "model": "Micron 60FF",
+      "gcNumber": "41-047-49",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 6,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "d833a7b00f77f61e046031c28c1ff3961ec871758c9eb62701fb980c830a3b6a",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-6.png",
+          "caption": "Own model general/service-clearance drawing only; no relocation or current-installation approval."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 8,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "ad95f2c635d33b96829d5c770919aae95b61fe33e8c1a6b497d46426fc45d46c",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-8.png",
+          "caption": "Own actual water-system/terminal context only; diagrammatic circuit is not a new wiring, bypass or component-fit design."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 9,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "067465d4cb695c2bffa9d28ab6d5e2006a83babc04b30602c43bdef6eb59f78e",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-9.png",
+          "caption": "Own sealed/open system context; vessel/pressure examples are not installed settings or an annual forced-drain instruction."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 13,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "10ac01d41ab9715b4c65ad7ef8bc52d53326648c4026da9eb81424feedf600c0",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-13.png",
+          "caption": "Only casing access and retained fan/flue dependency; mounting, optional pipe kits and new installation operations excluded."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 14,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "b4ede5b3d2bc4920a8ed6a0d5f2cab13c9d038070f3ee91e72b0b9c4628a9d38",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-14.png",
+          "caption": "Own fan withdrawal and exact rear/top flue restoration; retain original clamps, seals and model-specific tubes."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 15,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "692d590bc0598a294f5b3b54a8b85140c2369ece3523aede27e3cd7310195fd9",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-15.png",
+          "caption": "Own retained rear/top flue and control-box context; adjacent installation wiring is not a rewiring instruction."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 16,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "8add961826f1aaf7a9aa8f9e55adcdd2fdd34425eeb5836389450320c0587f77",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-16.png",
+          "caption": "Own preliminary electrical checks/control-box and fan drawings; no new electrical circuit or compatibility approval."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 17,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "260b419c2a186f680383da24439520b6d636824b4b423e97a1053e4debd2e3f5",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-17.png",
+          "caption": "Own controlled lighting/test-point/adjuster location and conditional sealed-system commissioning. Actual data label/design governs settings."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 18,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "2480624d6b2ce8cfa032fcba76087c707c29293c0ec74903cca7fe51d2fda0ff",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-18.png",
+          "caption": "Own operational flame-supervision method and approximate model-specific Table 2; no new stored settings, tolerance or automatic PASS."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 19,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "2811dce834fad2ff8a1794568e59646c8694d5d32f73130391c8797ec989d462",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-19.png",
+          "caption": "Original user handover/service-record obligations; no performed-work/certificate claim."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 20,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "a054810ea880a027e7673cf64594ce2510ca3bb61740721fdcbe6c4538312156",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-20.png",
+          "caption": "Previously admitted own annual burner/flueway cleaning and sampling; mechanically rendered original asset, not a repeated source review."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 21,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "ca650371dd0bfe81535f1120b953c62bd94c2f3abb733b896e221e645690f109",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-21.png",
+          "caption": "Previously admitted own closure/geometry/reset facts; model geometry and fault diagrams are not interchangeable or automatic diagnosis."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 25,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "e29f3f434317826b95f25024e8c191bb03880488424358b1c82310677452875a",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-25.png",
+          "caption": "Only safe isolation/reversal and post-replacement soundness notes used; adjacent component repairs excluded from routine annual scope."
+        },
+        {
+          "documentId": "glowworm-micron-60ff-2000225228c-04-05",
+          "page": 26,
+          "sourceSHA256": "e6f4830b96b6776050d9475f1e54cd0d4e6a09ecf3581149f7f0be42493f6260",
+          "sha256": "77975e5e5a4dd290c89f27418f890b3b9ccdd631fe8cbc40db53e502c9f8be40",
+          "asset": "manual-pages/glowworm-micron-60ff-2000225228c-04-05/page-26.png",
+          "caption": "Only conditionally damaged electrode/insulation restoration for this exact output; adjacent PCB/gas-control/parts numbers do not authorise replacements."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-micron-70ff-41-047-50",
+      "model": "Micron 70FF",
+      "gcNumber": "41-047-50",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 6,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "b4593dde6c8ab20985b7ce6687e3e2273edbdcbfdefe356e4742251ce488e365",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-6.png",
+          "caption": "Own model general/service-clearance drawing only; no relocation or current-installation approval."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 8,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "1ccc7c92dae59b3bc0c2ec5e3a0529cf0f97d4cd198065f0c57c847eed500e01",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-8.png",
+          "caption": "Own actual water-system/terminal context only; diagrammatic circuit is not a new wiring, bypass or component-fit design."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 9,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "3ffb405f27fb7a71f355db09e410071481170c2fc3e5ce403abc67d46feb53fc",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-9.png",
+          "caption": "Own sealed/open system context; vessel/pressure examples are not installed settings or an annual forced-drain instruction."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 13,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "b760176e44bc45951a272fc58dde727fb72509e70e8d31eca33763b725e58fb5",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-13.png",
+          "caption": "Only casing access and retained fan/flue dependency; mounting, optional pipe kits and new installation operations excluded."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 14,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "1d1df978610a56b495fe6fdc46d2b48c236f03d2c0177daaeb9f349c4843b6e2",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-14.png",
+          "caption": "Own fan withdrawal and exact rear/top flue restoration; retain original clamps, seals and model-specific tubes."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 15,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "8d8597051ebed1ac29ebc803456b187131f1ed5e3aaee0905d80c308542aadfd",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-15.png",
+          "caption": "Own retained rear/top flue and control-box context; adjacent installation wiring is not a rewiring instruction."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 16,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "7590b59035240aff42d644cf23c96347c38afd6129333ed3efbd35724e074b1b",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-16.png",
+          "caption": "Own preliminary electrical checks/control-box and fan drawings; no new electrical circuit or compatibility approval."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 17,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "d4e2c830be7211b73c715613cd235d087b63a55994b313f87a708d4e1915f6d7",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-17.png",
+          "caption": "Own controlled lighting/test-point/adjuster location and conditional sealed-system commissioning. Actual data label/design governs settings."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 18,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "b5a2f8eceb22949f0df5d619205ea1353c3291999d6f6b310168810b4b09b761",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-18.png",
+          "caption": "Own operational flame-supervision method and approximate model-specific Table 2; no new stored settings, tolerance or automatic PASS."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 19,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "d6ff07636796b44452da03018452ebeb832fe691c2b08b1171bf5264fc99d629",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-19.png",
+          "caption": "Original user handover/service-record obligations; no performed-work/certificate claim."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 20,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "798a92825ddb2affab91a0b65ae2c2488988f511e6697b21c7810c6f6a42e7bf",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-20.png",
+          "caption": "Previously admitted own annual burner/flueway cleaning and sampling; mechanically rendered original asset, not a repeated source review."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 21,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "d5174a7f9d28d41dfbac73a283a457fb17a68607a453e2a26f06bc99de414425",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-21.png",
+          "caption": "Previously admitted own closure/geometry/reset facts; model geometry and fault diagrams are not interchangeable or automatic diagnosis."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 25,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "9de546252da15368fc9bf4192bd3ccd686ce3b7c5a79196f06e9f330724726f7",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-25.png",
+          "caption": "Only safe isolation/reversal and post-replacement soundness notes used; adjacent component repairs excluded from routine annual scope."
+        },
+        {
+          "documentId": "glowworm-micron-70ff-2000225229c-04-05",
+          "page": 26,
+          "sourceSHA256": "aa5f8ad4d9af3588828f2e6d043ce510ecba9b3de04ad76f31042b6993e294ca",
+          "sha256": "7205e2ff36196bba92c12d76058f6864d90a39cfbc2293661a6331aa591d7497",
+          "asset": "manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-26.png",
+          "caption": "Only conditionally damaged electrode/insulation restoration for this exact output; adjacent PCB/gas-control/parts numbers do not authorise replacements."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -16749,7 +17454,8 @@
     "Expands 6 exact-model annual guides from 108 to 150 tasks, with 249 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 7 exact-model annual guides from 181 to 187 tasks, with 273 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 72 to 126 tasks, with 310 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 7 exact-model annual guides from 126 to 161 tasks, with 321 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 7 exact-model annual guides from 126 to 161 tasks, with 321 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 5 exact-model annual guides from 0 to 120 tasks, with 391 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
