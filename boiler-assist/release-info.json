@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.28-r58-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r59-full-annual-gas-oil",
   "preparedOn": "2026-11-28",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -5313,6 +5313,118 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "2000225233A.10.04",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-330-rd1-41-392-13",
+      "gcNumber": "41-392-13",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-340-rd1-41-392-16",
+      "gcNumber": "41-392-16",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-350-rd1-41-392-17",
+      "gcNumber": "41-392-17",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-360-rd1-41-392-20",
+      "gcNumber": "41-392-20",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-370-rd1-41-392-21",
+      "gcNumber": "41-392-21",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-380-rd1-41-392-24",
+      "gcNumber": "41-392-24",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-british-gas-3100-rd1-41-392-25",
+      "gcNumber": "41-392-25",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UIN157022 A05 (July2003)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -15795,6 +15907,671 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-330-rd1-41-392-13",
+      "model": "British Gas 330 RD1",
+      "gcNumber": "41-392-13",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-340-rd1-41-392-16",
+      "model": "British Gas 340 RD1",
+      "gcNumber": "41-392-16",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-350-rd1-41-392-17",
+      "model": "British Gas 350 RD1",
+      "gcNumber": "41-392-17",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-360-rd1-41-392-20",
+      "model": "British Gas 360 RD1",
+      "gcNumber": "41-392-20",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-370-rd1-41-392-21",
+      "model": "British Gas 370 RD1",
+      "gcNumber": "41-392-21",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-380-rd1-41-392-24",
+      "model": "British Gas 380 RD1",
+      "gcNumber": "41-392-24",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-british-gas-3100-rd1-41-392-25",
+      "model": "British Gas 3100 RD1",
+      "gcNumber": "41-392-25",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 3,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+          "caption": "Only exact selected RD1 model/NG row and original nett/gross/volume-rate units and calorific basis. Original table is not an actual measured result or new stored setting."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 8,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+          "caption": "Own annual water/treatment/ventilation prerequisites. Adjacent installation flow/pressure-loss and vent-area tables are not new numerical rules, automatic sizing or redesign authority."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 25,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+          "caption": "Frame39 preliminary electrical/gas checks only. Adjacent frost-wiring examples do not authorise fitting a new control circuit or altering installed programmer links."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 26,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 27,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 28,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 29,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 30,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 31,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png"
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 32,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+          "caption": "Only exact damaged detector/HSI/main-burner restoration branches when actually required after annual inspection. Correct installed parts must be established; no preventive blanket replacement/order approval."
+        },
+        {
+          "documentId": "british-scottish-gas-rd1-157022-a05-200307",
+          "page": 34,
+          "sourceSHA256": "bed032748621520245c68594035aa2a5e99d80f737ab3eb0eee1f468618975a0",
+          "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34",
+          "asset": "manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+          "caption": "Frame65 casing-seal correction only. Adjacent gas-valve/exchanger replacement is outside this annual branch.3100 note concerns CASING-BOTTOM air deflectors, not flueway baffles or seals."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -15971,7 +16748,8 @@
     "Adds the separate original Heatmiser wired UH8, DS-SB and TM4-TS example for four underfloor heating zones and radiator zone8 set RAD, including both circuit halves and source notes saved offline. Existing S/Y/Hive references and all boiler guides remain unchanged. This manufacturer reference does not establish Hive substitution, additional pumps, motor-load or boiler-overrun compatibility.",
     "Expands 6 exact-model annual guides from 108 to 150 tasks, with 249 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 7 exact-model annual guides from 181 to 187 tasks, with 273 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 6 exact-model annual guides from 72 to 126 tasks, with 310 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 6 exact-model annual guides from 72 to 126 tasks, with 310 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 7 exact-model annual guides from 126 to 161 tasks, with 321 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

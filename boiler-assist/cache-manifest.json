@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "d19e399e015b6b07",
+  "buildId": "c1ec7d5ac71af82c",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.28-r58-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r59-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13061861,
-      "sha256": "496984c9ed4ab0352d2f6f81b8bb5f76f18a5f0aec68b7f3be5b1a49e681f66a"
+      "bytes": 13107337,
+      "sha256": "0b5e1f5182708cb6e3c6946c1381da57f73e15d91a3acf168adac5bafdf3590f"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "36da052614e7b8f3f467f8cda632098fc4b7a1038189aeb53e0d709f8240d58b"
+      "sha256": "9a3f2643a3ccafadbeff21ae11ea53c08ce69be2fd0c81e5200c3280d2158338"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "b9c7f5239c1f701e56501b49770e49637f8cc1a75e15c7b6acc2580f47049b12"
+      "sha256": "54f7cfb9bf6d4d5807d4f79a3dac5794394b59dc8628e1e6bf70d0ba14071b06"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 920833,
-      "sha256": "66fbc1cfb91e22e83ed33ad5c059590fa43a329e788cd1482314c9377c3fdba7"
+      "bytes": 966206,
+      "sha256": "5c6ddae03f3596de4798b0fd90dafc5f9344a382605d638e7bc0770a81544c45"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 593171,
-      "sha256": "185613970f67309d8cba7d59736411314ce14327ee21691436745cdc4b240408"
+      "bytes": 633165,
+      "sha256": "176fc9af56d48fc5d5cf39e35642cc24603858127c6be627c85b84c15d5493a1"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -4034,7 +4034,62 @@
       "url": "./manual-pages/glowworm-ultimate-52-2000225233a-10-04/page-26.png",
       "bytes": 286496,
       "sha256": "5bc1eb2be6e09bb4b0f350258964958c0ef226958c96aae803b35f36504e6b33"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-3.png",
+      "bytes": 295845,
+      "sha256": "98f133f709f1e2abb7c8b665254c9699eb343abc846a5d43bf441e22186053ce"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-8.png",
+      "bytes": 667705,
+      "sha256": "5eab9540c9c6f061543747ecdeb47b262656be9bc3517ba3bb4d2139a93fcd08"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-25.png",
+      "bytes": 340768,
+      "sha256": "961ab6ce52617b6a69c182556c55d1e03bd7d1ac930f177d8787191b2247c2ad"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-26.png",
+      "bytes": 409154,
+      "sha256": "f90ece7491b3825138ae90ea1391de11931623765b958f18ca31e5da90ec84b3"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-27.png",
+      "bytes": 455200,
+      "sha256": "81396613ce927dd2bfe06b68f6f1a55d29da64cd24647060f78c315708a2ad0c"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-28.png",
+      "bytes": 441696,
+      "sha256": "aca4c4a8ce9fb2965f25aa0ce43501a597f53537d81b4e63e94b543f14fc6ff7"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-29.png",
+      "bytes": 443977,
+      "sha256": "4d3299198cc5334b00306a28e9239090573513e50f508e5489511085fa889ab5"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-30.png",
+      "bytes": 363300,
+      "sha256": "b51d3fff76ac38dc522c4fb793dad810fa33d18264c5611f42ed2f373aa598d4"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-31.png",
+      "bytes": 434130,
+      "sha256": "4a5312c539661ecda62d703476f7ed17ac53ba245714d66ae8aec47e763618d4"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-32.png",
+      "bytes": 377875,
+      "sha256": "750963ae907ef27bc46ff1fae50f3bfe614a8626713840925d8bdca7b3437f2d"
+    },
+    {
+      "url": "./manual-pages/british-scottish-gas-rd1-157022-a05-200307/page-34.png",
+      "bytes": 415627,
+      "sha256": "f30fae6220a5c6f04b5ce14e15444bc30244c936d1748dff84eb5eee6511af34"
     }
   ],
-  "totalBytes": 296174856
+  "totalBytes": 300950976
 }
