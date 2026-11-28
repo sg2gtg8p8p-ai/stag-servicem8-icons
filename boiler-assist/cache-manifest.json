@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "f84545ab8a2df3f3",
+  "buildId": "a6b6b8ad1b9f98fd",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.28-r60-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r61-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13179949,
-      "sha256": "2b29fa8b2255b5afc7be610550f9ac54abf2172f123c4f029e47a85fa2d7bf89"
+      "bytes": 13294725,
+      "sha256": "45aaad563855d78426eaac9d4211e388a623227ebfedee39933a540d289f7489"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "eb710e6b9353827537e8743fc88ae053e128c87e7f6b9858a328037633ccfe60"
+      "sha256": "c4664d7153f7c7eaf1b4c2c4ce227c9589d7e9a3cca494cd6eed27f059292648"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "d0351288f1d4d2bb7b809118184e4f4e549fae1eb45465285e83e4ef6ea39d4a"
+      "sha256": "118e27bb20d41adfa9085b8c6fc0902f5c691e24620889ca5f188c208e44fb5f"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1008744,
-      "sha256": "28b48a31a309b2d1d0e0859c0e6160e8c140ecb338c5b86327ef179b850ececf"
+      "bytes": 1104912,
+      "sha256": "260d369e3abc55012f188e206135b896e4e37abe750cbedb2e55086bfbefc5cb"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 670643,
-      "sha256": "12f4b977c736725883682a357c82bac9ff67b576134a8b2ee7922493d21dd448"
+      "bytes": 752744,
+      "sha256": "1836c4798b2e97af3451c7f817843ca9c443db2450d80ef00b8d0af1269d3f26"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -4439,7 +4439,202 @@
       "url": "./manual-pages/glowworm-micron-70ff-2000225229c-04-05/page-26.png",
       "bytes": 493328,
       "sha256": "7205e2ff36196bba92c12d76058f6864d90a39cfbc2293661a6331aa591d7497"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-4.png",
+      "bytes": 377867,
+      "sha256": "233c2a37158cb210ac7f7ec64a179c83e70983a2dca4dade634b9592d791b4a8"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-8.png",
+      "bytes": 507766,
+      "sha256": "b9fa248246bfbd45052c4c42b8e2e67fb2ba32fe8608186182c8712b77ba8efa"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-10.png",
+      "bytes": 425585,
+      "sha256": "9d2d9a18ebb5555ad86a0756417562d87ece1b1cd7c6243fa4ffc202b9184a39"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-12.png",
+      "bytes": 380845,
+      "sha256": "c21fd6998a76d542001b75a78d44ca4f39fa48f717796b301cb417eb4dad7e42"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-28.png",
+      "bytes": 312086,
+      "sha256": "8c9a392797ea6e40b5b8fdea3aab8c1baca00bb9ac06a9b2b4074214378c5a6f"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-30.png",
+      "bytes": 278622,
+      "sha256": "b61ea28e408a6aa7853602c34d24bdc4df7b5407cc4a3a1a00b6ad12248a65bc"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-31.png",
+      "bytes": 270129,
+      "sha256": "2a7f9d81f1a59bb08b40b8fb3e2990feee6a7c4e231a88994b8dd818d09a14b8"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-34.png",
+      "bytes": 198030,
+      "sha256": "c3d6e2da0917147f772cce83a0bc1120280446592c02fe60c1c273b2e2f1bb40"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-35.png",
+      "bytes": 368729,
+      "sha256": "f42c345d458b3b0b8a0e6b5ee4e66ba5972aaa965bf129e9ba8232048aea937b"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-36.png",
+      "bytes": 327241,
+      "sha256": "f4cacd21359797420c10f2773772c34b3d7d3b5daf5d12690de2223849456cae"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-37.png",
+      "bytes": 288373,
+      "sha256": "c634899c8690e831bc7c93ec05d2f793efb2668c9d8c10c50cf458d9534539cd"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-38.png",
+      "bytes": 507234,
+      "sha256": "7dfc36fbf4a8baa8f54ffede4f38e9eb370580a584249da49d5ec7f1c12a7b43"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-39.png",
+      "bytes": 175573,
+      "sha256": "5b1fba7b059b19b8949411c964f76292d7517e9e192d7392cd1d91f9d372f09b"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-40.png",
+      "bytes": 164666,
+      "sha256": "1e8441eb7dc67c1cc7b7098df8e67d0879aa34b1a87b61a8f38303b69c2eba56"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-41.png",
+      "bytes": 249689,
+      "sha256": "79b7844385f54a61fbaec66c3d80ffcabac07922c3e50fbc603fa877ed620139"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-42.png",
+      "bytes": 334365,
+      "sha256": "20ff3a1a637150202ab80dda8aa80f9a809ebe8fb1f163c1e0bda2b3687cb114"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-43.png",
+      "bytes": 338176,
+      "sha256": "794ecd200441c8a9a5557e24a6e330f67eff9f581100d0297f4e28d028dfc5a2"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-44.png",
+      "bytes": 377651,
+      "sha256": "03af87c3619c814f139d364b2c6d95faae26d73c7df89e1b73cce690bc8bed00"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-45.png",
+      "bytes": 312410,
+      "sha256": "053ebd80856e2857a9042936a6bb4797ebe26e2e51e776b26041fd6d40ff2d0a"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-46.png",
+      "bytes": 268459,
+      "sha256": "f23cf7facf22c068b9e434766f53a874d42539da6622a22489155914204f6751"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-47.png",
+      "bytes": 322646,
+      "sha256": "217fd42d993faa004c702df0e552f3044589a060eddbf91ef3f8f03cfbc0eef8"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-52.png",
+      "bytes": 341385,
+      "sha256": "f551087d2f326fa682c0bc20ac744cadd01b03aaa679fe5e4fbfea5edc00144e"
+    },
+    {
+      "url": "./manual-pages/ideal-isar-he-203319-a03-200802/page-66.png",
+      "bytes": 300074,
+      "sha256": "6f2269396dc8c58b73d20c5d7f1d23be79d8de5dfdd23560664f0952abec53d6"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+      "bytes": 444366,
+      "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+      "bytes": 364309,
+      "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+      "bytes": 273020,
+      "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+      "bytes": 228158,
+      "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+      "bytes": 330359,
+      "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+      "bytes": 397368,
+      "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+      "bytes": 343536,
+      "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+      "bytes": 425903,
+      "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+      "bytes": 361429,
+      "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+      "bytes": 486474,
+      "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+      "bytes": 179313,
+      "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+      "bytes": 557724,
+      "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+      "bytes": 401748,
+      "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+      "bytes": 381124,
+      "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+      "bytes": 510332,
+      "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6"
+    },
+    {
+      "url": "./manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+      "bytes": 221494,
+      "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202"
     }
   ],
-  "totalBytes": 334084000
+  "totalBytes": 347711303
 }

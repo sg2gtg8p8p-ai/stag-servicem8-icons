@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.28-r60-full-annual-gas-oil",
+  "appVersion": "2026.11.28-r61-full-annual-gas-oil",
   "preparedOn": "2026-11-28",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -5505,6 +5505,150 @@
       "newConditionalTasks": 6,
       "status": "complete",
       "sourceReference": "2000225229C.04.05",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-isar-he24-47-348-31",
+      "gcNumber": "47-348-31",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UIN203319 A03 February2008; V3 Flue System",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-isar-he30-47-348-30",
+      "gcNumber": "47-348-30",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UIN203319 A03 February2008; V3 Flue System",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-isar-he35-47-348-29",
+      "gcNumber": "47-348-29",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UIN203319 A03 February2008; V3 Flue System",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-12hxi-41-047-73",
+      "gcNumber": "41-047-73",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-15hxi-41-047-74",
+      "gcNumber": "41-047-74",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-18hxi-41-047-63",
+      "gcNumber": "41-047-63",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-24hxi-41-047-69",
+      "gcNumber": "41-047-69",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-30hxi-41-047-64",
+      "gcNumber": "41-047-64",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-38hxi-41-047-71",
+      "gcNumber": "41-047-71",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "0020008153-05;11/2005",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -17277,6 +17421,1443 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-isar-he24-47-348-31",
+      "model": "isar HE24",
+      "gcNumber": "47-348-31",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 4,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "233c2a37158cb210ac7f7ec64a179c83e70983a2dca4dade634b9592d791b4a8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-4.png",
+          "caption": "Read only the exact HE24/30/35 column and CH versus DHW table/units/calorific basis. Original numeric references are not new stored settings or measured results."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 8,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b9fa248246bfbd45052c4c42b8e2e67fb2ba32fe8608186182c8712b77ba8efa",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-8.png",
+          "caption": "Own gas/air/flue/system context; no new installation/terminal positioning or supply-pressure exception is automatically approved."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 10,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "9d2d9a18ebb5555ad86a0756417562d87ece1b1cd7c6243fa4ffc202b9184a39",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-10.png",
+          "caption": "Own actual system/interlock/condensate/vessel context. Design examples and charge tables are not assumed installed settings."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 12,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c21fd6998a76d542001b75a78d44ca4f39fa48f717796b301cb417eb4dad7e42",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-12.png",
+          "caption": "Own aluminium water-treatment constraints and Wilo/CP NON-interchangeability; no generic inhibitor or soft-water substitution."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 28,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "8c9a392797ea6e40b5b8fdea3aab8c1baca00bb9ac06a9b2b4074214378c5a6f",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-28.png",
+          "caption": "Only exact DHW inlet regulator/filter isolation, crossbar/pliers and arrow-direction restoration. Adjacent CH installation changes excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 30,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b61ea28e408a6aa7853602c34d24bdc4df7b5407cc4a3a1a00b6ad12248a65bc",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-30.png",
+          "caption": "Only actual filling/venting with own Wilo versus CP pump branches; burner stays off until vented. No pump interchange or new flow setting."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 31,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "2a7f9d81f1a59bb08b40b8fb3e2990feee6a7c4e231a88994b8dd818d09a14b8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-31.png",
+          "caption": "Only safe isolation/earth/connector integrity context; adjacent installation wiring is not a new control-circuit instruction."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 34,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c3d6e2da0917147f772cce83a0bc1120280446592c02fe60c1c273b2e2f1bb40",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-34.png",
+          "caption": "Only Frame42 electrical checks and approved gas soundness/purging; adjacent schematic is not wiring-change approval."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 35,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f42c345d458b3b0b8a0e6b5ee4e66ba5972aaa965bf129e9ba8232048aea937b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-35.png",
+          "caption": "Own control/test-point labels and safe lighting positions; G inlet pressure and F injector point are distinct. No current measured result."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 36,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f4cacd21359797420c10f2773772c34b3d7d3b5daf5d12690de2223849456cae",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-36.png",
+          "caption": "Own DHW response and sealed 1:1 gas-control policy; fascia removal is not routine annual work. Numeric references remain original context."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 37,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c634899c8690e831bc7c93ec05d2f793efb2668c9d8c10c50cf458d9534539cd",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-37.png",
+          "caption": "Own CH/DHW priority, meter gas-rate context, actual water-system restoration and user settings; no automatic certificate or forced annual hot drain."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 38,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "7dfc36fbf4a8baa8f54ffede4f38e9eb370580a584249da49d5ec7f1c12a7b43",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-38.png",
+          "caption": "Own complete annual schedule, trap-full-water requirement and optional CO/CO₂ reference. No blanket physical/certificate PASS."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 39,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "5b1fba7b059b19b8949411c964f76292d7517e9e192d7392cd1d91f9d372f09b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-39.png",
+          "caption": "Own front/sealing/bottom panel access and explicitly labelled top sampling point. Never operate without sealing panel."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 40,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "1e8441eb7dc67c1cc7b7098df8e67d0879aa34b1a87b61a8f38303b69c2eba56",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-40.png",
+          "caption": "Own control-box service/working position and user-control low-voltage lead handling; no operating with unsafe exposed parts."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 41,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "79b7844385f54a61fbaec66c3d80ffcabac07922c3e50fbc603fa877ed620139",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-41.png",
+          "caption": "Own fan/venturi, ceramic SOFT-brush/non-face-down burner method and probes to protect. No cross-family burner/parts transfer."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 42,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "20ff3a1a637150202ab80dda8aa80f9a809ebe8fb1f163c1e0bda2b3687cb114",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-42.png",
+          "caption": "Own trap/exchanger cleaning and strict ordered reassembly. Trap must be FULL of water before refitting; no guessed volume."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 43,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "794ecd200441c8a9a5557e24a6e330f67eff9f581100d0297f4e28d028dfc5a2",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-43.png",
+          "caption": "Only general post-replacement tests and original fan/gasket context needed for restoration; adjacent unrelated repairs excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 44,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "03af87c3619c814f139d364b2c6d95faae26d73c7df89e1b73cce690bc8bed00",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-44.png",
+          "caption": "Only exact injector-housing corrective method and burner seal condition. No automatic parts-fit or output conversion."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 45,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "053ebd80856e2857a9042936a6bb4797ebe26e2e51e776b26041fd6d40ff2d0a",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-45.png",
+          "caption": "Own electrode leads/EARTH/new gaskets and exact original geometry. Adjacent spark-generator repair excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 46,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f23cf7facf22c068b9e434766f53a874d42539da6622a22489155914204f6751",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-46.png",
+          "caption": "Only Frame67 tab/anticlockwise actuator removal for source-required filling spindle exercise; adjacent gas-valve replacement NOT admitted."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 47,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "217fd42d993faa004c702df0e552f3044589a060eddbf91ef3f8f03cfbc0eef8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-47.png",
+          "caption": "Only damaged-insulation PPE/damping/bagging/interlocking order and probe-first refit. Not routine removal of sound probes."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 52,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f551087d2f326fa682c0bc20ac744cadd01b03aaa679fe5e4fbfea5edc00144e",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-52.png",
+          "caption": "Only Frame77 conditional cool/safe drain/refill closure; adjacent diverter-mechanism replacement not annual scope."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 66,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "6f2269396dc8c58b73d20c5d7f1d23be79d8de5dfdd23560664f0952abec53d6",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-66.png",
+          "caption": "Blank original commissioning/checklist reference only; visible adjacent service-record margin is not a completed record or certificate. Actual annual SERVICE record must be completed separately."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-isar-he30-47-348-30",
+      "model": "isar HE30",
+      "gcNumber": "47-348-30",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 4,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "233c2a37158cb210ac7f7ec64a179c83e70983a2dca4dade634b9592d791b4a8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-4.png",
+          "caption": "Read only the exact HE24/30/35 column and CH versus DHW table/units/calorific basis. Original numeric references are not new stored settings or measured results."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 8,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b9fa248246bfbd45052c4c42b8e2e67fb2ba32fe8608186182c8712b77ba8efa",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-8.png",
+          "caption": "Own gas/air/flue/system context; no new installation/terminal positioning or supply-pressure exception is automatically approved."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 10,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "9d2d9a18ebb5555ad86a0756417562d87ece1b1cd7c6243fa4ffc202b9184a39",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-10.png",
+          "caption": "Own actual system/interlock/condensate/vessel context. Design examples and charge tables are not assumed installed settings."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 12,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c21fd6998a76d542001b75a78d44ca4f39fa48f717796b301cb417eb4dad7e42",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-12.png",
+          "caption": "Own aluminium water-treatment constraints and Wilo/CP NON-interchangeability; no generic inhibitor or soft-water substitution."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 28,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "8c9a392797ea6e40b5b8fdea3aab8c1baca00bb9ac06a9b2b4074214378c5a6f",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-28.png",
+          "caption": "Only exact DHW inlet regulator/filter isolation, crossbar/pliers and arrow-direction restoration. Adjacent CH installation changes excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 30,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b61ea28e408a6aa7853602c34d24bdc4df7b5407cc4a3a1a00b6ad12248a65bc",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-30.png",
+          "caption": "Only actual filling/venting with own Wilo versus CP pump branches; burner stays off until vented. No pump interchange or new flow setting."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 31,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "2a7f9d81f1a59bb08b40b8fb3e2990feee6a7c4e231a88994b8dd818d09a14b8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-31.png",
+          "caption": "Only safe isolation/earth/connector integrity context; adjacent installation wiring is not a new control-circuit instruction."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 34,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c3d6e2da0917147f772cce83a0bc1120280446592c02fe60c1c273b2e2f1bb40",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-34.png",
+          "caption": "Only Frame42 electrical checks and approved gas soundness/purging; adjacent schematic is not wiring-change approval."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 35,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f42c345d458b3b0b8a0e6b5ee4e66ba5972aaa965bf129e9ba8232048aea937b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-35.png",
+          "caption": "Own control/test-point labels and safe lighting positions; G inlet pressure and F injector point are distinct. No current measured result."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 36,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f4cacd21359797420c10f2773772c34b3d7d3b5daf5d12690de2223849456cae",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-36.png",
+          "caption": "Own DHW response and sealed 1:1 gas-control policy; fascia removal is not routine annual work. Numeric references remain original context."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 37,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c634899c8690e831bc7c93ec05d2f793efb2668c9d8c10c50cf458d9534539cd",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-37.png",
+          "caption": "Own CH/DHW priority, meter gas-rate context, actual water-system restoration and user settings; no automatic certificate or forced annual hot drain."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 38,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "7dfc36fbf4a8baa8f54ffede4f38e9eb370580a584249da49d5ec7f1c12a7b43",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-38.png",
+          "caption": "Own complete annual schedule, trap-full-water requirement and optional CO/CO₂ reference. No blanket physical/certificate PASS."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 39,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "5b1fba7b059b19b8949411c964f76292d7517e9e192d7392cd1d91f9d372f09b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-39.png",
+          "caption": "Own front/sealing/bottom panel access and explicitly labelled top sampling point. Never operate without sealing panel."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 40,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "1e8441eb7dc67c1cc7b7098df8e67d0879aa34b1a87b61a8f38303b69c2eba56",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-40.png",
+          "caption": "Own control-box service/working position and user-control low-voltage lead handling; no operating with unsafe exposed parts."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 41,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "79b7844385f54a61fbaec66c3d80ffcabac07922c3e50fbc603fa877ed620139",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-41.png",
+          "caption": "Own fan/venturi, ceramic SOFT-brush/non-face-down burner method and probes to protect. No cross-family burner/parts transfer."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 42,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "20ff3a1a637150202ab80dda8aa80f9a809ebe8fb1f163c1e0bda2b3687cb114",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-42.png",
+          "caption": "Own trap/exchanger cleaning and strict ordered reassembly. Trap must be FULL of water before refitting; no guessed volume."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 43,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "794ecd200441c8a9a5557e24a6e330f67eff9f581100d0297f4e28d028dfc5a2",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-43.png",
+          "caption": "Only general post-replacement tests and original fan/gasket context needed for restoration; adjacent unrelated repairs excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 44,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "03af87c3619c814f139d364b2c6d95faae26d73c7df89e1b73cce690bc8bed00",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-44.png",
+          "caption": "Only exact injector-housing corrective method and burner seal condition. No automatic parts-fit or output conversion."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 45,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "053ebd80856e2857a9042936a6bb4797ebe26e2e51e776b26041fd6d40ff2d0a",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-45.png",
+          "caption": "Own electrode leads/EARTH/new gaskets and exact original geometry. Adjacent spark-generator repair excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 46,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f23cf7facf22c068b9e434766f53a874d42539da6622a22489155914204f6751",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-46.png",
+          "caption": "Only Frame67 tab/anticlockwise actuator removal for source-required filling spindle exercise; adjacent gas-valve replacement NOT admitted."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 47,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "217fd42d993faa004c702df0e552f3044589a060eddbf91ef3f8f03cfbc0eef8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-47.png",
+          "caption": "Only damaged-insulation PPE/damping/bagging/interlocking order and probe-first refit. Not routine removal of sound probes."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 52,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f551087d2f326fa682c0bc20ac744cadd01b03aaa679fe5e4fbfea5edc00144e",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-52.png",
+          "caption": "Only Frame77 conditional cool/safe drain/refill closure; adjacent diverter-mechanism replacement not annual scope."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 66,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "6f2269396dc8c58b73d20c5d7f1d23be79d8de5dfdd23560664f0952abec53d6",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-66.png",
+          "caption": "Blank original commissioning/checklist reference only; visible adjacent service-record margin is not a completed record or certificate. Actual annual SERVICE record must be completed separately."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-isar-he35-47-348-29",
+      "model": "isar HE35",
+      "gcNumber": "47-348-29",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 4,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "233c2a37158cb210ac7f7ec64a179c83e70983a2dca4dade634b9592d791b4a8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-4.png",
+          "caption": "Read only the exact HE24/30/35 column and CH versus DHW table/units/calorific basis. Original numeric references are not new stored settings or measured results."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 8,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b9fa248246bfbd45052c4c42b8e2e67fb2ba32fe8608186182c8712b77ba8efa",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-8.png",
+          "caption": "Own gas/air/flue/system context; no new installation/terminal positioning or supply-pressure exception is automatically approved."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 10,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "9d2d9a18ebb5555ad86a0756417562d87ece1b1cd7c6243fa4ffc202b9184a39",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-10.png",
+          "caption": "Own actual system/interlock/condensate/vessel context. Design examples and charge tables are not assumed installed settings."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 12,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c21fd6998a76d542001b75a78d44ca4f39fa48f717796b301cb417eb4dad7e42",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-12.png",
+          "caption": "Own aluminium water-treatment constraints and Wilo/CP NON-interchangeability; no generic inhibitor or soft-water substitution."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 28,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "8c9a392797ea6e40b5b8fdea3aab8c1baca00bb9ac06a9b2b4074214378c5a6f",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-28.png",
+          "caption": "Only exact DHW inlet regulator/filter isolation, crossbar/pliers and arrow-direction restoration. Adjacent CH installation changes excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 30,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "b61ea28e408a6aa7853602c34d24bdc4df7b5407cc4a3a1a00b6ad12248a65bc",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-30.png",
+          "caption": "Only actual filling/venting with own Wilo versus CP pump branches; burner stays off until vented. No pump interchange or new flow setting."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 31,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "2a7f9d81f1a59bb08b40b8fb3e2990feee6a7c4e231a88994b8dd818d09a14b8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-31.png",
+          "caption": "Only safe isolation/earth/connector integrity context; adjacent installation wiring is not a new control-circuit instruction."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 34,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c3d6e2da0917147f772cce83a0bc1120280446592c02fe60c1c273b2e2f1bb40",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-34.png",
+          "caption": "Only Frame42 electrical checks and approved gas soundness/purging; adjacent schematic is not wiring-change approval."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 35,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f42c345d458b3b0b8a0e6b5ee4e66ba5972aaa965bf129e9ba8232048aea937b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-35.png",
+          "caption": "Own control/test-point labels and safe lighting positions; G inlet pressure and F injector point are distinct. No current measured result."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 36,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f4cacd21359797420c10f2773772c34b3d7d3b5daf5d12690de2223849456cae",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-36.png",
+          "caption": "Own DHW response and sealed 1:1 gas-control policy; fascia removal is not routine annual work. Numeric references remain original context."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 37,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "c634899c8690e831bc7c93ec05d2f793efb2668c9d8c10c50cf458d9534539cd",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-37.png",
+          "caption": "Own CH/DHW priority, meter gas-rate context, actual water-system restoration and user settings; no automatic certificate or forced annual hot drain."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 38,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "7dfc36fbf4a8baa8f54ffede4f38e9eb370580a584249da49d5ec7f1c12a7b43",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-38.png",
+          "caption": "Own complete annual schedule, trap-full-water requirement and optional CO/CO₂ reference. No blanket physical/certificate PASS."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 39,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "5b1fba7b059b19b8949411c964f76292d7517e9e192d7392cd1d91f9d372f09b",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-39.png",
+          "caption": "Own front/sealing/bottom panel access and explicitly labelled top sampling point. Never operate without sealing panel."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 40,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "1e8441eb7dc67c1cc7b7098df8e67d0879aa34b1a87b61a8f38303b69c2eba56",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-40.png",
+          "caption": "Own control-box service/working position and user-control low-voltage lead handling; no operating with unsafe exposed parts."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 41,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "79b7844385f54a61fbaec66c3d80ffcabac07922c3e50fbc603fa877ed620139",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-41.png",
+          "caption": "Own fan/venturi, ceramic SOFT-brush/non-face-down burner method and probes to protect. No cross-family burner/parts transfer."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 42,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "20ff3a1a637150202ab80dda8aa80f9a809ebe8fb1f163c1e0bda2b3687cb114",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-42.png",
+          "caption": "Own trap/exchanger cleaning and strict ordered reassembly. Trap must be FULL of water before refitting; no guessed volume."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 43,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "794ecd200441c8a9a5557e24a6e330f67eff9f581100d0297f4e28d028dfc5a2",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-43.png",
+          "caption": "Only general post-replacement tests and original fan/gasket context needed for restoration; adjacent unrelated repairs excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 44,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "03af87c3619c814f139d364b2c6d95faae26d73c7df89e1b73cce690bc8bed00",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-44.png",
+          "caption": "Only exact injector-housing corrective method and burner seal condition. No automatic parts-fit or output conversion."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 45,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "053ebd80856e2857a9042936a6bb4797ebe26e2e51e776b26041fd6d40ff2d0a",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-45.png",
+          "caption": "Own electrode leads/EARTH/new gaskets and exact original geometry. Adjacent spark-generator repair excluded."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 46,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f23cf7facf22c068b9e434766f53a874d42539da6622a22489155914204f6751",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-46.png",
+          "caption": "Only Frame67 tab/anticlockwise actuator removal for source-required filling spindle exercise; adjacent gas-valve replacement NOT admitted."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 47,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "217fd42d993faa004c702df0e552f3044589a060eddbf91ef3f8f03cfbc0eef8",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-47.png",
+          "caption": "Only damaged-insulation PPE/damping/bagging/interlocking order and probe-first refit. Not routine removal of sound probes."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 52,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "f551087d2f326fa682c0bc20ac744cadd01b03aaa679fe5e4fbfea5edc00144e",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-52.png",
+          "caption": "Only Frame77 conditional cool/safe drain/refill closure; adjacent diverter-mechanism replacement not annual scope."
+        },
+        {
+          "documentId": "ideal-isar-he-203319-a03-200802",
+          "page": 66,
+          "sourceSHA256": "f711796fbc7b8b0e15385ddfdbf49dc067172287ca327fa227d08128c8075721",
+          "sha256": "6f2269396dc8c58b73d20c5d7f1d23be79d8de5dfdd23560664f0952abec53d6",
+          "asset": "manual-pages/ideal-isar-he-203319-a03-200802/page-66.png",
+          "caption": "Blank original commissioning/checklist reference only; visible adjacent service-record margin is not a completed record or certificate. Actual annual SERVICE record must be completed separately."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-12hxi-41-047-73",
+      "model": "12hxi",
+      "gcNumber": "41-047-73",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-15hxi-41-047-74",
+      "model": "15hxi",
+      "gcNumber": "41-047-74",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-18hxi-41-047-63",
+      "model": "18hxi",
+      "gcNumber": "41-047-63",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-24hxi-41-047-69",
+      "model": "24hxi",
+      "gcNumber": "41-047-69",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-30hxi-41-047-64",
+      "model": "30hxi",
+      "gcNumber": "41-047-64",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-38hxi-41-047-71",
+      "model": "38hxi",
+      "gcNumber": "41-047-71",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 4,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4142d011ce4bde2342dbbdb13447a239b121a750640d97502bef34d7063df36d",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-4.png",
+          "caption": "G20 NG only for this guide. Adjacent30hxi LPG conversion permission is not a conversion instruction or included scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 7,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "49aa8dd23934bc3299ddbe30192911eec0a91cd9a5a07f9c57ae013024393916",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-7.png",
+          "caption": "Original user safety/service information. Frost protection needs actual supplies; no automatic reset or performed-service claim."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 8,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "4b3e5302aa7c69c30788bafef8951f7fd79ba7445305c2555cff647fbc0c5749",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-8.png",
+          "caption": "Own hxi controls. Confirm water/system condition before firing; no generic combi DHW test or pump-charge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 17,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "230d75fcf83c09380a5938ebaf6de1214a0cb85736273d667632d93784b4430f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-17.png",
+          "caption": "Own external-pump/open-vented system and model-specific flow table. Reference only; no pump selection, redesign or new numerical rule."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 18,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "7c8b47c04b1022f36e3cadb7594f4a19a42ba0397a41c3cd8c915db2ba2a8e9e",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-18.png",
+          "caption": "Own sealed-layout and open-vented distinctions; actual fitted system controls applicability. No system redesign or blanket annual flushing."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 19,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9c9a2bc30a7e7fa3369a837fd70ccc706114fd6cb85b786f83244c03737526a",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-19.png",
+          "caption": "Own sealed-system vessel/static-head and filling arrangements; no integral-vessel assumption or universal precharge target."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 22,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "631d4ed27c58c3b4bbcf4906eb0a64026493ac27aa1ca734318f5faeb3032a24",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-22.png",
+          "caption": "Diagram7.1 gas service cock—not gas-valve union—and condensate connection. Do not add an extra trap or glue the push-fit spigot."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 27,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d2079fd798e598e80e7d4fb65d272de11ad6f6274f24a7290646c252ff55d439",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-27.png",
+          "caption": "Existing electrical/pump-overrun context only. Pump must be fed from marked boiler terminals, not an independent supply; no new wiring change."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 28,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "a8e626a708ae29509c345dd92ec12a55656e832f04e54ebe284577cb16956884",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-28.png",
+          "caption": "ONLY§9.2 electrical checks admitted for annual service. Entire adjacent30hxi LPG CONVERSION procedure, figures/settings/adjustment directions excluded from NG service scope."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 29,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "c411f079a49210b6df5f205cc5ac97b8ba46e66973ef7303e451ac0ba89a68de",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-29.png",
+          "caption": "Own refill/vent point and minimum-temperature initial lighting. Gas-valve figure is identification only; no adjustment or LPG conversion authority."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 35,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "9eedf95392dad3d42a099f9d995835e027a66864380bd4a542939d796aecf5b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-35.png",
+          "caption": "ONLY isolated access/electrical retest after reconnection admitted. No new fault-finding circuit or optional replacement procedure."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 30,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "d9bf3b5a8f2541645f945d8de78c6de28882e3574e716b06964368dd27511674",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-30.png",
+          "caption": "Original hxi commissioning reference. Use the exact fitted original gas-valve procedure; replacement valves require their own instructions."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 31,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "3a64af47b894842fde54e14484fd615800c3c863f7048426d87a7a7363f79f8f",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-31.png",
+          "caption": "Original hxi casing, chassis and burner access diagrams. Isolate supplies and restore all disturbed connections and seals."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 32,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "e91c0228e8e0e22ffcdc30f7346f739654bf406b28ffc104d6a57be948d96d90",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-32.png",
+          "caption": "Original hxi burner and electrode diagrams. Follow the exact model geometry and gasket requirements."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 33,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "34da249881954e6b8c99a81c6cb7822f590d5c06ce137871446a85a1a8deb7b6",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-33.png",
+          "caption": "Original hxi heat-exchanger, condensate and combustion reference for the fitted original gas valve."
+        },
+        {
+          "documentId": "glowworm-hxi-0020008153-05-112005",
+          "page": 34,
+          "sourceSHA256": "1d638d6044b0f542abebae369f314399765d24c68bc67c0f4f42ec7b9e5339fe",
+          "sha256": "ed66a6d46a505ce0bc2ade1d3d78eb27ca9c57a0e938603e8a1c9128658bf202",
+          "asset": "manual-pages/glowworm-hxi-0020008153-05-112005/page-34.png",
+          "caption": "Original hxi sampling point and service-control diagrams. Restore the sample cap and normal controls after testing."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -17455,7 +19036,8 @@
     "Expands 7 exact-model annual guides from 181 to 187 tasks, with 273 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 72 to 126 tasks, with 310 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 7 exact-model annual guides from 126 to 161 tasks, with 321 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 5 exact-model annual guides from 0 to 120 tasks, with 391 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 5 exact-model annual guides from 0 to 120 tasks, with 391 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 9 exact-model annual guides from 0 to 192 tasks, with 430 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
