@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "84ad0c0439136f0f",
+  "buildId": "dad5b2b13ba95f7c",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.29-r67-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r68-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13894461,
-      "sha256": "9af6f9b4ab72a3fad05f36b028744d03870ce8f5f402de93fbfe7b782f4ebab7"
+      "bytes": 13947653,
+      "sha256": "3d5a5f04db1fa9d762bfe07bf88a7aead89a63912e60f26b4da5c690d3d498b6"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "2431eb4b2205abee67c3223998c4b402d4f5680b86d39f17c21286e4c140ae23"
+      "sha256": "58165ddbecf2cea658c1bfeb7b7cd5d619161a5a1fe82497acf758013a957c5a"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "bf1dafacea07b90fddd464f043a49848e31188000f0b848ab2ee05eb4ca1ca41"
+      "sha256": "29ac63b11e1400d413482c08028027b65c9f31c6a1b679ba056730bab8efe846"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1749871,
-      "sha256": "7271657003790a997ee75b6575b50c44776edd61b1c128b51fbd1694715453aa"
+      "bytes": 1811781,
+      "sha256": "47baf1596fa5e8a028e47793f51305615997ff5ccf8ea14aafdf18379be7a2cf"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1311814,
-      "sha256": "133d092291b03142236667b3bebd71dddccb3faadc72238f0d70ec115ffe7ee5"
+      "bytes": 1365667,
+      "sha256": "cb0caefeaf18d5a4ef92295066261d292440d64fc7dfb45108f2626508db3add"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -6174,7 +6174,212 @@
       "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-70.png",
       "bytes": 417610,
       "sha256": "2faac7d4168bcc9ebe4a8762d003e7482004ce79aaf0b51c5eb36af2df8200c7"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-8.png",
+      "bytes": 478340,
+      "sha256": "dc57b88e1e1ed19a7208667cbae994c1aea4497a859f747e99266bc437706523"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-9.png",
+      "bytes": 314901,
+      "sha256": "c083e895d0cd964113ba00da24f1be67caf176dc12e7ed1ea2e3c534a7ce9e78"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-10.png",
+      "bytes": 493561,
+      "sha256": "a553fb835d1fce686f5dc59dde6a194ecaa92c3438be93f7b900e4c19ed5ff7e"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-11.png",
+      "bytes": 386062,
+      "sha256": "604113bcdfa211637da66b482253f2280e0842d177a9dbdff82df2f1e02ceeaa"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-12.png",
+      "bytes": 618330,
+      "sha256": "e4e25e51bf86051e736f1d704bdd80aa4b14c4d9ce0544425d38fcd254864d78"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-13.png",
+      "bytes": 618912,
+      "sha256": "9ed5d1584c43af79c52c832c0a9ee316b6dcf8139ed5c4279e858e4ed3136308"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-14.png",
+      "bytes": 219645,
+      "sha256": "4e67513a550f5b463541d757fb8407aedff993aa007ec66bd7130fb86b33ef22"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-15.png",
+      "bytes": 300372,
+      "sha256": "14550926423777ac8c046799bc08ceb72ef08079dafe9043be2f086a965f1003"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-16.png",
+      "bytes": 404671,
+      "sha256": "023019889984ebe962767577d72bdb619036859e8200b71f9e5c4745f81e701a"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-17.png",
+      "bytes": 692290,
+      "sha256": "4f5302db014c0e63b5cd5e69a648b8bc6fa5f0b485f7a26fd2c7770352411a20"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-26.png",
+      "bytes": 543225,
+      "sha256": "b540417e8a9009748b3b58015bc9e7f16672cd5e79941c3d511f72c541653e58"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-27.png",
+      "bytes": 191019,
+      "sha256": "56e32d0ae964e8de3b193902651890b3e73997353c7ebbfbd1e0cb7d5c74fca7"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-31.png",
+      "bytes": 382015,
+      "sha256": "0533e1f1dc57cd1d23c8c59e5f6b4626c7bc38ebce23b966d5678431dc7f1c18"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-32.png",
+      "bytes": 505531,
+      "sha256": "7da47c1869cc16b68f5721984748c8420e24813fd617c451003cab17bfb02b7e"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-33.png",
+      "bytes": 595775,
+      "sha256": "8b5c1c0a9ac2fea4b30efce9188b01aac25daf7924dc77b8a2d63130543eaed8"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-37.png",
+      "bytes": 398878,
+      "sha256": "6cc97b8661186dba8f25443b177bfd51b712816b2c55cab037b912a37387f878"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-38.png",
+      "bytes": 412104,
+      "sha256": "7c98975af9e156855a7eb045282622a2a53c24511d97f4d633012c25835c3de0"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-39.png",
+      "bytes": 339277,
+      "sha256": "0a745f02c6c93a2b50e23f5699ad14c33bf9097fd2b54fcd3aa7f7b0672d152c"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-40.png",
+      "bytes": 220911,
+      "sha256": "2117e5206750e7495148897e88c85c2a5b181ffd6e4f2254861c13bef7a74f0e"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-44.png",
+      "bytes": 303371,
+      "sha256": "707b598ebec88ac04d463ac67630337fc543c93ca07d188e01f17ef001cf5f9e"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-45.png",
+      "bytes": 358603,
+      "sha256": "79fe4627f823cbcab9ff8cb40fb4c98da5be7a21ddf5cef71e1f1df170b01f44"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-46.png",
+      "bytes": 345289,
+      "sha256": "aa0b59f0e17142a9e069618451559e93ad9e6e9db2f6ec727b2bc22006b1dac9"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-47.png",
+      "bytes": 403139,
+      "sha256": "96c466ceec8450869a4d99761087a70f0899a161191f8ffe1fa083b6b54c87af"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-48.png",
+      "bytes": 369644,
+      "sha256": "6861cd139942fb50ecb30c40c293a8848c71e707348d6d49356955e6e0dffd43"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-49.png",
+      "bytes": 602308,
+      "sha256": "66132f0a7094671fe789c7ac161cf29f9ba21f15385b88180a1734928d382d49"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-50.png",
+      "bytes": 414351,
+      "sha256": "6d2d30ad8540208f2e8c6f2cc204b3978e1750901a9f28447fdcc33d8746862a"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-51.png",
+      "bytes": 761915,
+      "sha256": "43394f3603bcc2b57516e8970a3d5bafc560b307b3015ff56877eb888f2a9f73"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-52.png",
+      "bytes": 403270,
+      "sha256": "52c46a6bf575d36fec180beb3da6876f058186ec609169d97e8a2dbd8d3fbc4a"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-53.png",
+      "bytes": 337029,
+      "sha256": "dbadbe51ef4d62f0d6390dc19ef8aaa6b45349005d2ff12c82fd8b1849963f34"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-54.png",
+      "bytes": 759891,
+      "sha256": "6e5ae5376cb0d80f12dada846ea8d5a9165ba11f5c010635c9af50a5f873ae19"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-55.png",
+      "bytes": 572183,
+      "sha256": "8087af90d668ff7a0bc3e2e9169a73a0ee9a6ebec69d0c05ebbfa341dfcf0b88"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-56.png",
+      "bytes": 737075,
+      "sha256": "14738bc4450511b29d8554ffbfcda9e1c0c3a238fed1f5e84ea518824af1729d"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-58.png",
+      "bytes": 638239,
+      "sha256": "5ba1a396eabd74730b0bb88f29fb0b3ff5cf73d8dac6fb697e96c2ab94de9aff"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-60.png",
+      "bytes": 665139,
+      "sha256": "e35999dbc7126fc71775281330872399996d59db4146b80e2aff3ff426a980a4"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-61.png",
+      "bytes": 782497,
+      "sha256": "bb1a3315c96e690aaf8920eb0867174d73c429e218ee27b870101e245eb1e2df"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-62.png",
+      "bytes": 643882,
+      "sha256": "d445eca22682ca6ea9d932c104440b50c4626649a662724565331054e7c9cf4b"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-63.png",
+      "bytes": 942315,
+      "sha256": "c14373faa9b8a37969e2996a3a7dc3b7a7a03b9924df1be39bb936ccec243831"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-64.png",
+      "bytes": 531545,
+      "sha256": "bfbf2b1c784b909488c753eed510584f6a21a712b5c7b15d940dcf24837d4ae2"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-66.png",
+      "bytes": 647009,
+      "sha256": "59acd3f91251f9c35734f5ebceaafa84b006f55ec247afc6411034e90166a40c"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-79.png",
+      "bytes": 239467,
+      "sha256": "dfb357f46406464fb39ca06ec90dd380c605f363c1ebfb5c2d57088646a7d7a2"
+    },
+    {
+      "url": "./manual-pages/ideal-vogue-max-combi-222378-a08-202309/page-80.png",
+      "bytes": 458986,
+      "sha256": "d1b23a153ca442293ab3c660bd3ec3ca3a09a4d1c20e7c70b0dba9ec81cf2359"
     }
   ],
-  "totalBytes": 470106468
+  "totalBytes": 490308389
 }
