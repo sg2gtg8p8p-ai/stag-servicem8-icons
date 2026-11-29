@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.29-r65-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r66-full-annual-gas-oil",
   "preparedOn": "2026-11-29",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -6273,6 +6273,54 @@
       "newConditionalTasks": 8,
       "status": "complete",
       "sourceReference": "UIN216172 A15 June2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-combi-gen2-c26-47-349-38",
+      "gcNumber": "47-349-38",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN222376 A07 August2023",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-combi-gen2-c32-47-349-39",
+      "gcNumber": "47-349-39",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN222376 A07 August2023",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-combi-gen2-c40-47-349-40",
+      "gcNumber": "47-349-40",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN222376 A07 August2023",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -28117,6 +28165,1029 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-combi-gen2-c26-47-349-38",
+      "model": "Vogue Combi Gen2 C26",
+      "gcNumber": "47-349-38",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 41,
+      "images": [
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 8,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14155272baa84965b489558e6f55bcda025eca534797e3b204e46b8f541691e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-8.png",
+          "caption": "Exact own Natural Gas output column and published performance context; C26 DHW flow discrepancy remains unresolved."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 9,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "402d0cb295b9d4b4d57704e1db03745431ed64f3b8a0ff61c8c4923ce739e988",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-9.png",
+          "caption": "Match the exact Combi Gen2 model and GC number to the installed label."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 10,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "b7610d262788da073d242f90c578810f880e33346a4b1760cc6badadf5761229",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-10.png",
+          "caption": "Own combi components, DHW priority and sealed-system scope."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 11,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "604113bcdfa211637da66b482253f2280e0842d177a9dbdff82df2f1e02ceeaa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-11.png",
+          "caption": "Own safety and optional-kit boundaries, not an instruction to alter the installation."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 12,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "216a2cca8182d58b3b60dcbd85378313da36bc03932bbd09daf358b37660f475",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-12.png",
+          "caption": "Own installation scope and gas-supply adequacy; low-pressure capability is not supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 13,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "a632670237500f1e42e228fa9dc30c958f40cd82e0a2643e030775a18a40c66b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-13.png",
+          "caption": "Own gas-cock pressure loss, flue/terminal and circulation/interlock context."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 14,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ba94d8fbd8fad51acdc587e23092ed2044e5140775adf069ed6326cb88307b15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-14.png",
+          "caption": "Own common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 15,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6bbde62f05122353b23083109ec178361d8b66d6422704e9dfcc9fcaabbf742e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-15.png",
+          "caption": "Own original connections and service access; no new flue length or layout selected."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 16,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6df807cf998349b1b09c5f993e98a6dcf072f57cf8aa257e716c17d9521f9d55",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-16.png",
+          "caption": "Own vessel charge, water-fill and actual sealed-system design contexts are distinct."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 17,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ef1958aa5a0f2eb4a5f7bafe7a915bf04f5fcd6352f6fda4bb29d11075b78b01",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-17.png",
+          "caption": "Own water treatment, circulation and DHW supply/expansion context; do not infer a new treatment setting."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 26,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8277a3e909df7c89830d83eb12bba6406d494b2ab3411e38b8ffc3557f6e757c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-26.png",
+          "caption": "Own condensate water-seal and actual route requirements after maintenance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 27,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7af333ea01ef73d782dc7d85ddb51b5e70bc37e5177a5bae36aabd41b00c3c4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-27.png",
+          "caption": "Original alternative condensate arrangements, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 31,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4f373d472910f8d4e82f12fe293ec7bb0f5c003fdd01145be93b0d17d55def15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-31.png",
+          "caption": "Own CH/DHW/gas connections, safe relief discharge and filling-loop arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 32,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7da47c1869cc16b68f5721984748c8420e24813fd617c451003cab17bfb02b7e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-32.png",
+          "caption": "Own filling versus top-up valve positions; restore service valves and disconnect/cap filling loop."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 33,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "97af79af17ce40bacebb7667c4964d2bb314572019e2f78e44c8c386604fc681",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-33.png",
+          "caption": "Own permanent electrical supply, common isolation and wiring closure."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 37,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6cc97b8661186dba8f25443b177bfd51b712816b2c55cab037b912a37387f878",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-37.png",
+          "caption": "Own preliminary electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 38,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ed64f1467420767141f25f86addcfba5f43052d03c038f4d96e1bdff4cfd45fa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-38.png",
+          "caption": "Own two-knob lighting controls and all CH/DHW service valves."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 39,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "0a745f02c6c93a2b50e23f5699ad14c33bf9097fd2b54fcd3aa7f7b0672d152c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-39.png",
+          "caption": "Own separate CH/DHW function, gas-rate condition and different overrun periods."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 40,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "2117e5206750e7495148897e88c85c2a5b181ffd6e4f2254861c13bef7a74f0e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-40.png",
+          "caption": "Own CH/DHW/preheat/frost and service-display states."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 44,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "707b598ebec88ac04d463ac67630337fc543c93ca07d188e01f17ef001cf5f9e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-44.png",
+          "caption": "Own Vent System menu and END, and observation-only sensor/pump/valve displays."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 45,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "79fe4627f823cbcab9ff8cb40fb4c98da5be7a21ddf5cef71e1f1df170b01f44",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-45.png",
+          "caption": "Own CH Service Mode; timeout prose and example discrepancy retained."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 46,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "aa0b59f0e17142a9e069618451559e93ad9e6e9db2f6ec727b2bc22006b1dac9",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-46.png",
+          "caption": "Own maximum DHW Service Mode with diverter remaining in CH position."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 47,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "96c466ceec8450869a4d99761087a70f0899a161191f8ffe1fa083b6b54c87af",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-47.png",
+          "caption": "Own diverter mid-position menu and final cold/hot system checks."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 48,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6861cd139942fb50ecb30c40c293a8848c71e707348d6d49356955e6e0dffd43",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-48.png",
+          "caption": "Own user handover and pressure-loss advice."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 49,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4663e7a22529a639c8c779feda2b9b26a8057e552f66d8251bcc004c0ed57f90",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-49.png",
+          "caption": "Own annual sequence and final safety/combustion requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 50,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6d2d30ad8540208f2e8c6f2cc204b3978e1750901a9f28447fdcc33d8746862a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-50.png",
+          "caption": "Own front-panel and controls access."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 51,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "43394f3603bcc2b57516e8970a3d5bafc560b307b3015ff56877eb888f2a9f73",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-51.png",
+          "caption": "Own annual assembly access and injector removal."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 52,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "52c46a6bf575d36fec180beb3da6876f058186ec609169d97e8a2dbd8d3fbc4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-52.png",
+          "caption": "Own soft-brush burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 53,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8246ec714374ffc25d7a64dfb22fdc32a5175d46193edad438824e9298d5f40a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-53.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 54,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f7db23e9dc85b98b01ec591dec57fc8d5cc3f93e66492134e7155a219ae03d58",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-54.png",
+          "caption": "Own replacement precautions; spacer is40kW-only and inlet noise damper32/40kW-only."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 55,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8087af90d668ff7a0bc3e2e9169a73a0ee9a6ebec69d0c05ebbfa341dfcf0b88",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-55.png",
+          "caption": "Own injector O-ring and burner-door renewal; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 56,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "77c29fc964a10497365d159451541e8fd891781c63b13f8230aee3c5c855f2c0",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-56.png",
+          "caption": "Own separate ignition/detection electrodes, original geometry and earth restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 58,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "5ba1a396eabd74730b0bb88f29fb0b3ff5cf73d8dac6fb697e96c2ab94de9aff",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-58.png",
+          "caption": "Own diverter actuator/mid-position and replacement trap refill."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 60,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "e35999dbc7126fc71775281330872399996d59db4146b80e2aff3ff426a980a4",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-60.png",
+          "caption": "Own DHW turbine and separate CH/DHW draining; adjacent user-PCB repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 61,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bb1a3315c96e690aaf8920eb0867174d73c429e218ee27b870101e245eb1e2df",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-61.png",
+          "caption": "Own relief-valve renewal; adjacent gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 62,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d445eca22682ca6ea9d932c104440b50c4626649a662724565331054e7c9cf4b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-62.png",
+          "caption": "Own pump air vent and conditional diverter-body assembly sequence."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 63,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14373faa9b8a37969e2996a3a7dc3b7a7a03b9924df1be39bb936ccec243831",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-63.png",
+          "caption": "Own plate-exchanger seals/orientation; adjacent pump/sensor repairs excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 64,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bfbf2b1c784b909488c753eed510584f6a21a712b5c7b15d940dcf24837d4ae2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-64.png",
+          "caption": "Own DHW filter/flow-regulator cleaning; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 66,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f73ce57766ce099e150bcd8d0a235cefe251409b0271376154e063a9cf61ec17",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-66.png",
+          "caption": "Own vessel and casing-seal restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 79,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "dfb357f46406464fb39ca06ec90dd380c605f363c1ebfb5c2d57088646a7d7a2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-79.png",
+          "caption": "Own factory-set valve prohibition; commissioning is separate from annual service."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 80,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d1b23a153ca442293ab3c660bd3ec3ca3a09a4d1c20e7c70b0dba9ec81cf2359",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-80.png",
+          "caption": "Own original commissioning investigation chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-combi-gen2-c32-47-349-39",
+      "model": "Vogue Combi Gen2 C32",
+      "gcNumber": "47-349-39",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 41,
+      "images": [
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 8,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14155272baa84965b489558e6f55bcda025eca534797e3b204e46b8f541691e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-8.png",
+          "caption": "Exact own Natural Gas output column and published performance context; C26 DHW flow discrepancy remains unresolved."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 9,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "402d0cb295b9d4b4d57704e1db03745431ed64f3b8a0ff61c8c4923ce739e988",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-9.png",
+          "caption": "Match the exact Combi Gen2 model and GC number to the installed label."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 10,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "b7610d262788da073d242f90c578810f880e33346a4b1760cc6badadf5761229",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-10.png",
+          "caption": "Own combi components, DHW priority and sealed-system scope."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 11,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "604113bcdfa211637da66b482253f2280e0842d177a9dbdff82df2f1e02ceeaa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-11.png",
+          "caption": "Own safety and optional-kit boundaries, not an instruction to alter the installation."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 12,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "216a2cca8182d58b3b60dcbd85378313da36bc03932bbd09daf358b37660f475",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-12.png",
+          "caption": "Own installation scope and gas-supply adequacy; low-pressure capability is not supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 13,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "a632670237500f1e42e228fa9dc30c958f40cd82e0a2643e030775a18a40c66b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-13.png",
+          "caption": "Own gas-cock pressure loss, flue/terminal and circulation/interlock context."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 14,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ba94d8fbd8fad51acdc587e23092ed2044e5140775adf069ed6326cb88307b15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-14.png",
+          "caption": "Own common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 15,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6bbde62f05122353b23083109ec178361d8b66d6422704e9dfcc9fcaabbf742e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-15.png",
+          "caption": "Own original connections and service access; no new flue length or layout selected."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 16,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6df807cf998349b1b09c5f993e98a6dcf072f57cf8aa257e716c17d9521f9d55",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-16.png",
+          "caption": "Own vessel charge, water-fill and actual sealed-system design contexts are distinct."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 17,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ef1958aa5a0f2eb4a5f7bafe7a915bf04f5fcd6352f6fda4bb29d11075b78b01",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-17.png",
+          "caption": "Own water treatment, circulation and DHW supply/expansion context; do not infer a new treatment setting."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 26,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8277a3e909df7c89830d83eb12bba6406d494b2ab3411e38b8ffc3557f6e757c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-26.png",
+          "caption": "Own condensate water-seal and actual route requirements after maintenance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 27,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7af333ea01ef73d782dc7d85ddb51b5e70bc37e5177a5bae36aabd41b00c3c4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-27.png",
+          "caption": "Original alternative condensate arrangements, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 31,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4f373d472910f8d4e82f12fe293ec7bb0f5c003fdd01145be93b0d17d55def15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-31.png",
+          "caption": "Own CH/DHW/gas connections, safe relief discharge and filling-loop arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 32,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7da47c1869cc16b68f5721984748c8420e24813fd617c451003cab17bfb02b7e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-32.png",
+          "caption": "Own filling versus top-up valve positions; restore service valves and disconnect/cap filling loop."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 33,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "97af79af17ce40bacebb7667c4964d2bb314572019e2f78e44c8c386604fc681",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-33.png",
+          "caption": "Own permanent electrical supply, common isolation and wiring closure."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 37,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6cc97b8661186dba8f25443b177bfd51b712816b2c55cab037b912a37387f878",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-37.png",
+          "caption": "Own preliminary electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 38,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ed64f1467420767141f25f86addcfba5f43052d03c038f4d96e1bdff4cfd45fa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-38.png",
+          "caption": "Own two-knob lighting controls and all CH/DHW service valves."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 39,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "0a745f02c6c93a2b50e23f5699ad14c33bf9097fd2b54fcd3aa7f7b0672d152c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-39.png",
+          "caption": "Own separate CH/DHW function, gas-rate condition and different overrun periods."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 40,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "2117e5206750e7495148897e88c85c2a5b181ffd6e4f2254861c13bef7a74f0e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-40.png",
+          "caption": "Own CH/DHW/preheat/frost and service-display states."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 44,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "707b598ebec88ac04d463ac67630337fc543c93ca07d188e01f17ef001cf5f9e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-44.png",
+          "caption": "Own Vent System menu and END, and observation-only sensor/pump/valve displays."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 45,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "79fe4627f823cbcab9ff8cb40fb4c98da5be7a21ddf5cef71e1f1df170b01f44",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-45.png",
+          "caption": "Own CH Service Mode; timeout prose and example discrepancy retained."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 46,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "aa0b59f0e17142a9e069618451559e93ad9e6e9db2f6ec727b2bc22006b1dac9",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-46.png",
+          "caption": "Own maximum DHW Service Mode with diverter remaining in CH position."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 47,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "96c466ceec8450869a4d99761087a70f0899a161191f8ffe1fa083b6b54c87af",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-47.png",
+          "caption": "Own diverter mid-position menu and final cold/hot system checks."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 48,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6861cd139942fb50ecb30c40c293a8848c71e707348d6d49356955e6e0dffd43",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-48.png",
+          "caption": "Own user handover and pressure-loss advice."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 49,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4663e7a22529a639c8c779feda2b9b26a8057e552f66d8251bcc004c0ed57f90",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-49.png",
+          "caption": "Own annual sequence and final safety/combustion requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 50,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6d2d30ad8540208f2e8c6f2cc204b3978e1750901a9f28447fdcc33d8746862a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-50.png",
+          "caption": "Own front-panel and controls access."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 51,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "43394f3603bcc2b57516e8970a3d5bafc560b307b3015ff56877eb888f2a9f73",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-51.png",
+          "caption": "Own annual assembly access and injector removal."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 52,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "52c46a6bf575d36fec180beb3da6876f058186ec609169d97e8a2dbd8d3fbc4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-52.png",
+          "caption": "Own soft-brush burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 53,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8246ec714374ffc25d7a64dfb22fdc32a5175d46193edad438824e9298d5f40a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-53.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 54,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f7db23e9dc85b98b01ec591dec57fc8d5cc3f93e66492134e7155a219ae03d58",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-54.png",
+          "caption": "Own replacement precautions; spacer is40kW-only and inlet noise damper32/40kW-only."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 55,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8087af90d668ff7a0bc3e2e9169a73a0ee9a6ebec69d0c05ebbfa341dfcf0b88",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-55.png",
+          "caption": "Own injector O-ring and burner-door renewal; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 56,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "77c29fc964a10497365d159451541e8fd891781c63b13f8230aee3c5c855f2c0",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-56.png",
+          "caption": "Own separate ignition/detection electrodes, original geometry and earth restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 58,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "5ba1a396eabd74730b0bb88f29fb0b3ff5cf73d8dac6fb697e96c2ab94de9aff",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-58.png",
+          "caption": "Own diverter actuator/mid-position and replacement trap refill."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 60,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "e35999dbc7126fc71775281330872399996d59db4146b80e2aff3ff426a980a4",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-60.png",
+          "caption": "Own DHW turbine and separate CH/DHW draining; adjacent user-PCB repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 61,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bb1a3315c96e690aaf8920eb0867174d73c429e218ee27b870101e245eb1e2df",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-61.png",
+          "caption": "Own relief-valve renewal; adjacent gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 62,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d445eca22682ca6ea9d932c104440b50c4626649a662724565331054e7c9cf4b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-62.png",
+          "caption": "Own pump air vent and conditional diverter-body assembly sequence."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 63,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14373faa9b8a37969e2996a3a7dc3b7a7a03b9924df1be39bb936ccec243831",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-63.png",
+          "caption": "Own plate-exchanger seals/orientation; adjacent pump/sensor repairs excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 64,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bfbf2b1c784b909488c753eed510584f6a21a712b5c7b15d940dcf24837d4ae2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-64.png",
+          "caption": "Own DHW filter/flow-regulator cleaning; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 66,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f73ce57766ce099e150bcd8d0a235cefe251409b0271376154e063a9cf61ec17",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-66.png",
+          "caption": "Own vessel and casing-seal restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 79,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "dfb357f46406464fb39ca06ec90dd380c605f363c1ebfb5c2d57088646a7d7a2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-79.png",
+          "caption": "Own factory-set valve prohibition; commissioning is separate from annual service."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 80,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d1b23a153ca442293ab3c660bd3ec3ca3a09a4d1c20e7c70b0dba9ec81cf2359",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-80.png",
+          "caption": "Own original commissioning investigation chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-combi-gen2-c40-47-349-40",
+      "model": "Vogue Combi Gen2 C40",
+      "gcNumber": "47-349-40",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 41,
+      "images": [
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 8,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14155272baa84965b489558e6f55bcda025eca534797e3b204e46b8f541691e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-8.png",
+          "caption": "Exact own Natural Gas output column and published performance context; C26 DHW flow discrepancy remains unresolved."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 9,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "402d0cb295b9d4b4d57704e1db03745431ed64f3b8a0ff61c8c4923ce739e988",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-9.png",
+          "caption": "Match the exact Combi Gen2 model and GC number to the installed label."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 10,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "b7610d262788da073d242f90c578810f880e33346a4b1760cc6badadf5761229",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-10.png",
+          "caption": "Own combi components, DHW priority and sealed-system scope."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 11,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "604113bcdfa211637da66b482253f2280e0842d177a9dbdff82df2f1e02ceeaa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-11.png",
+          "caption": "Own safety and optional-kit boundaries, not an instruction to alter the installation."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 12,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "216a2cca8182d58b3b60dcbd85378313da36bc03932bbd09daf358b37660f475",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-12.png",
+          "caption": "Own installation scope and gas-supply adequacy; low-pressure capability is not supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 13,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "a632670237500f1e42e228fa9dc30c958f40cd82e0a2643e030775a18a40c66b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-13.png",
+          "caption": "Own gas-cock pressure loss, flue/terminal and circulation/interlock context."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 14,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ba94d8fbd8fad51acdc587e23092ed2044e5140775adf069ed6326cb88307b15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-14.png",
+          "caption": "Own common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 15,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6bbde62f05122353b23083109ec178361d8b66d6422704e9dfcc9fcaabbf742e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-15.png",
+          "caption": "Own original connections and service access; no new flue length or layout selected."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 16,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6df807cf998349b1b09c5f993e98a6dcf072f57cf8aa257e716c17d9521f9d55",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-16.png",
+          "caption": "Own vessel charge, water-fill and actual sealed-system design contexts are distinct."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 17,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ef1958aa5a0f2eb4a5f7bafe7a915bf04f5fcd6352f6fda4bb29d11075b78b01",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-17.png",
+          "caption": "Own water treatment, circulation and DHW supply/expansion context; do not infer a new treatment setting."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 26,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8277a3e909df7c89830d83eb12bba6406d494b2ab3411e38b8ffc3557f6e757c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-26.png",
+          "caption": "Own condensate water-seal and actual route requirements after maintenance."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 27,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7af333ea01ef73d782dc7d85ddb51b5e70bc37e5177a5bae36aabd41b00c3c4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-27.png",
+          "caption": "Original alternative condensate arrangements, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 31,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4f373d472910f8d4e82f12fe293ec7bb0f5c003fdd01145be93b0d17d55def15",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-31.png",
+          "caption": "Own CH/DHW/gas connections, safe relief discharge and filling-loop arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 32,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "7da47c1869cc16b68f5721984748c8420e24813fd617c451003cab17bfb02b7e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-32.png",
+          "caption": "Own filling versus top-up valve positions; restore service valves and disconnect/cap filling loop."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 33,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "97af79af17ce40bacebb7667c4964d2bb314572019e2f78e44c8c386604fc681",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-33.png",
+          "caption": "Own permanent electrical supply, common isolation and wiring closure."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 37,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6cc97b8661186dba8f25443b177bfd51b712816b2c55cab037b912a37387f878",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-37.png",
+          "caption": "Own preliminary electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 38,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "ed64f1467420767141f25f86addcfba5f43052d03c038f4d96e1bdff4cfd45fa",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-38.png",
+          "caption": "Own two-knob lighting controls and all CH/DHW service valves."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 39,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "0a745f02c6c93a2b50e23f5699ad14c33bf9097fd2b54fcd3aa7f7b0672d152c",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-39.png",
+          "caption": "Own separate CH/DHW function, gas-rate condition and different overrun periods."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 40,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "2117e5206750e7495148897e88c85c2a5b181ffd6e4f2254861c13bef7a74f0e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-40.png",
+          "caption": "Own CH/DHW/preheat/frost and service-display states."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 44,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "707b598ebec88ac04d463ac67630337fc543c93ca07d188e01f17ef001cf5f9e",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-44.png",
+          "caption": "Own Vent System menu and END, and observation-only sensor/pump/valve displays."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 45,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "79fe4627f823cbcab9ff8cb40fb4c98da5be7a21ddf5cef71e1f1df170b01f44",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-45.png",
+          "caption": "Own CH Service Mode; timeout prose and example discrepancy retained."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 46,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "aa0b59f0e17142a9e069618451559e93ad9e6e9db2f6ec727b2bc22006b1dac9",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-46.png",
+          "caption": "Own maximum DHW Service Mode with diverter remaining in CH position."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 47,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "96c466ceec8450869a4d99761087a70f0899a161191f8ffe1fa083b6b54c87af",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-47.png",
+          "caption": "Own diverter mid-position menu and final cold/hot system checks."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 48,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6861cd139942fb50ecb30c40c293a8848c71e707348d6d49356955e6e0dffd43",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-48.png",
+          "caption": "Own user handover and pressure-loss advice."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 49,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "4663e7a22529a639c8c779feda2b9b26a8057e552f66d8251bcc004c0ed57f90",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-49.png",
+          "caption": "Own annual sequence and final safety/combustion requirements."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 50,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "6d2d30ad8540208f2e8c6f2cc204b3978e1750901a9f28447fdcc33d8746862a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-50.png",
+          "caption": "Own front-panel and controls access."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 51,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "43394f3603bcc2b57516e8970a3d5bafc560b307b3015ff56877eb888f2a9f73",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-51.png",
+          "caption": "Own annual assembly access and injector removal."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 52,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "52c46a6bf575d36fec180beb3da6876f058186ec609169d97e8a2dbd8d3fbc4a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-52.png",
+          "caption": "Own soft-brush burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 53,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8246ec714374ffc25d7a64dfb22fdc32a5175d46193edad438824e9298d5f40a",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-53.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 54,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f7db23e9dc85b98b01ec591dec57fc8d5cc3f93e66492134e7155a219ae03d58",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-54.png",
+          "caption": "Own replacement precautions; spacer is40kW-only and inlet noise damper32/40kW-only."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 55,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "8087af90d668ff7a0bc3e2e9169a73a0ee9a6ebec69d0c05ebbfa341dfcf0b88",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-55.png",
+          "caption": "Own injector O-ring and burner-door renewal; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 56,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "77c29fc964a10497365d159451541e8fd891781c63b13f8230aee3c5c855f2c0",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-56.png",
+          "caption": "Own separate ignition/detection electrodes, original geometry and earth restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 58,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "5ba1a396eabd74730b0bb88f29fb0b3ff5cf73d8dac6fb697e96c2ab94de9aff",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-58.png",
+          "caption": "Own diverter actuator/mid-position and replacement trap refill."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 60,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "e35999dbc7126fc71775281330872399996d59db4146b80e2aff3ff426a980a4",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-60.png",
+          "caption": "Own DHW turbine and separate CH/DHW draining; adjacent user-PCB repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 61,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bb1a3315c96e690aaf8920eb0867174d73c429e218ee27b870101e245eb1e2df",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-61.png",
+          "caption": "Own relief-valve renewal; adjacent gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 62,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d445eca22682ca6ea9d932c104440b50c4626649a662724565331054e7c9cf4b",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-62.png",
+          "caption": "Own pump air vent and conditional diverter-body assembly sequence."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 63,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "c14373faa9b8a37969e2996a3a7dc3b7a7a03b9924df1be39bb936ccec243831",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-63.png",
+          "caption": "Own plate-exchanger seals/orientation; adjacent pump/sensor repairs excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 64,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "bfbf2b1c784b909488c753eed510584f6a21a712b5c7b15d940dcf24837d4ae2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-64.png",
+          "caption": "Own DHW filter/flow-regulator cleaning; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 66,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "f73ce57766ce099e150bcd8d0a235cefe251409b0271376154e063a9cf61ec17",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-66.png",
+          "caption": "Own vessel and casing-seal restoration."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 79,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "dfb357f46406464fb39ca06ec90dd380c605f363c1ebfb5c2d57088646a7d7a2",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-79.png",
+          "caption": "Own factory-set valve prohibition; commissioning is separate from annual service."
+        },
+        {
+          "documentId": "ideal-vogue-combi-gen2-222376-a07-202308",
+          "page": 80,
+          "sourceSHA256": "34f559dfb27de1531a5dd96c38aa40450cc634ef982403e06e9f4d8cda432ea2",
+          "sha256": "d1b23a153ca442293ab3c660bd3ec3ca3a09a4d1c20e7c70b0dba9ec81cf2359",
+          "asset": "manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-80.png",
+          "caption": "Own original commissioning investigation chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -28300,7 +29371,8 @@
     "Expands 9 exact-model annual guides from 0 to 218 tasks, with 471 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 22 exact-model annual guides from 60 to 510 tasks, with 601 total original source-page images. 22 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 22 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1703 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 112 tasks, with 632 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 108 tasks, with 664 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 108 tasks, with 664 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 0 to 93 tasks, with 705 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
