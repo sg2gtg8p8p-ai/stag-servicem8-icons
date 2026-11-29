@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.29-r64-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r65-full-annual-gas-oil",
   "preparedOn": "2026-11-29",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -6209,6 +6209,70 @@
       "newConditionalTasks": 8,
       "status": "complete",
       "sourceReference": "UIN219005 A11 June2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-system-gen2-s15-41-750-88",
+      "gcNumber": "41-750-88",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "UIN216172 A15 June2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-system-gen2-s18-41-750-89",
+      "gcNumber": "41-750-89",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "UIN216172 A15 June2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-system-gen2-s26-41-750-90",
+      "gcNumber": "41-750-90",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "UIN216172 A15 June2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-vogue-system-gen2-s32-41-750-91",
+      "gcNumber": "41-750-91",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "UIN216172 A15 June2026",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -26977,6 +27041,1082 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-system-gen2-s15-41-750-88",
+      "model": "Vogue System Gen2 S15",
+      "gcNumber": "41-750-88",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 32,
+      "images": [
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 8,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "e8390b24f0d36d31a7c17a709f8a3ddc1e2f1944fc3f4593f82ab228b786c0ec",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-8.png",
+          "caption": "Exact own Natural Gas model column, units and performance conditions."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 9,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d51bff564311a147415fbea66af2292d71031dd97d2094ef28055ade9c866726",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-9.png",
+          "caption": "Match Vogue System Gen2 model and GC identities to the actual installed label."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 10,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf0aca5909c490f7ff995da3148ea1089d19857cbe77945f1390eb28d9884ac7",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-10.png",
+          "caption": "Own stainless-steel fully pumped sealed-system scope and integral components."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 11,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9de6492e28f894221e642791bebb1a93dad72319eaa3ea7c3aa045eb1c22c899",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-11.png",
+          "caption": "Own location and gas-supply adequacy; capability is separate from supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 12,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f058bf1bab18562ed9433c8e1f3b41d68e43cdf0d64ab7ea051cf680d99d599f",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-12.png",
+          "caption": "Own gas-cock pressure-loss, flue/terminal and control-interlock requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 13,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "76c18ae820d71ca972687294fbcedac7358b2cec98eca3d0cda7569a61f49152",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-13.png",
+          "caption": "Common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 14,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d87b8ab163b48e2fa4555e14e534c36c67182566a7eedca881361a833437eda5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-14.png",
+          "caption": "Own original services and access-clearance diagram; use the applicable output/flue arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 15,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "8352c46f3409aad60806ebe4fe4daa85da77a5962c57c4ad6b8ba26492518cb5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-15.png",
+          "caption": "Own integral-vessel and actual sealed-system filling/design contexts."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 16,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0d67c7eb2c2c0c04d20a5d7ebc9eb8f7e3b2f72d8e95ec7f17b498d89aa4a5ca",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-16.png",
+          "caption": "Own stainless-steel water-treatment permission and system balancing."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 25,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "da2247e16b21978de55e0903a84baff27a53c056dc80214082111f73aeb6dfaa",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-25.png",
+          "caption": "Own condensate water seal and actual route/kit/pump alternatives."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 26,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c29de076c6f36040c93ee0e723d756eab4bd38c7f2af573d77e68f8bfcf61fef",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-26.png",
+          "caption": "Original alternative condensate-route diagrams, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 30,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1d804715f34e0cd9ac8cd2ed07db249e752982bb83628f58bfc646bb1c0f17c2",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-30.png",
+          "caption": "Own service valves, safe PRV discharge and filling/venting requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 31,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "dc7cbcaeb696ca4179181b062a7c5e2acad64d53ab654d090ff1e99ccd674bc0",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-31.png",
+          "caption": "Own permanent supply, common isolation and control-cover/strain-relief restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 36,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "3fa003409069f8e553222ffd5b40aa91edc900ebfac1a6b342ad9d09ab515fb8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-36.png",
+          "caption": "Own safety checks and inlet-pressure condition at maximum rate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 37,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "b0f02574dbcc6b1ccb64a76b622c070bd00581b95279d757591ed658ffce5c1d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-37.png",
+          "caption": "Own two-knob lighting controls, service valves and inlet test point."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 38,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "98ab128c87fa4abd45de9c369d7652d1670755ffd943af50dbf70eccf9333c25",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-38.png",
+          "caption": "Own gas-rate condition, control response and normal two-minute overrun."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 39,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0765fed7c9093ad55b1bda720679beeb79cbb2fc470b59cff243c9f8d0125123",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-39.png",
+          "caption": "Own actual demand/outside-sensor display states and control-knob meanings."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 43,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "33999f9fac2d246f242effd8e4f4d359b3de4e40272c85df3e288fcf5a34cd28",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-43.png",
+          "caption": "Own Service Mode MIN/MAX and Exit; unresolved10/15-minute timeout is not an acceptance criterion."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 45,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "2716071506c35f472eafa51da998d66d7fe998f8878fe88ac02f2bf12cea4168",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-45.png",
+          "caption": "Own cold/hot checks, conditional commissioning flush and handover."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 46,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "12aef626547a6b824e07b3bc25b8da712a6a17596da76a30eae2c813e9ca7538",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-46.png",
+          "caption": "Own required annual servicing sequence and final gas/flue/combustion checks."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 47,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9c16fda204b294645fc1cbac7177cf2ccf20efa4ce5584d506ec5b63f868b756",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-47.png",
+          "caption": "Own front-panel fixings/catches and control-panel service position."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 48,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c3ab7a31497cdb14456f15fb0f77a1aa0e063a8a0056890a9069409eab9a15fd",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-48.png",
+          "caption": "Own burner/fan/venturi access and gas/electrical disconnections."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 49,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1cd19b485007085a75e8d81e2f388790649357270fae183550bd2632aed2727a",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-49.png",
+          "caption": "Own soft burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 50,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "431e62ea949fcb3d7afb44a078b1e96ec19ca01f995572cfb35960490dbbc27d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-50.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 51,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "48d5a5dfd8fda0a1e8c18afbda62dc24e55b5728638e7c46d8d5fc0db9712061",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-51.png",
+          "caption": "Own general replacement precautions and32kW-only fan spacer/noise damper."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 52,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf5b7492e9b1fcb3b01362798e611c7659dbd430c37ba8771541b43f222a5464",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-52.png",
+          "caption": "Own injector/O-ring and burner-door renewal; adjacent sensor work is separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 53,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "a76dec5b0381697c36340dd6f207c60f505d4a516e82d6495e77f2b7a0209d05",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-53.png",
+          "caption": "Own separate ignition/detection electrode geometry, sealing gaskets and earth connection."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 56,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f00f30eeecb91e40570df73f8d8b3f1b8e67527f9932f31dfdfab20cd73c41a8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-56.png",
+          "caption": "Own CH drain/refill/filling-loop method; adjacent PCB/gauge repairs are separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 57,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "4a0eb7cae4a86ee943f5fc1473ad8a5558b8a4ffa4ce05ae056df7cb8ba486be",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-57.png",
+          "caption": "Own actual defective PRV and leaking pump-vent remedies."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 60,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1ea1bd953365820aeb6d29ae523741d7095cab29a1503ecf2ff831c4d0e73ddf",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-60.png",
+          "caption": "Own vessel and casing-seal remedies; no external-filter method appears on this page."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 75,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "7658691fe9a537357b2de3974c4c7cc405983ec9434e9ad1f2b1049c16b06177",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-75.png",
+          "caption": "Original separate commissioning investigation context; do not alter factory valve."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 76,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "891967da7b10b33ce41654c52ecce633e3ced7d4acf330ae9d1f38de068a640b",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-76.png",
+          "caption": "Original measured-condition investigation and stop chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-system-gen2-s18-41-750-89",
+      "model": "Vogue System Gen2 S18",
+      "gcNumber": "41-750-89",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 32,
+      "images": [
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 8,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "e8390b24f0d36d31a7c17a709f8a3ddc1e2f1944fc3f4593f82ab228b786c0ec",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-8.png",
+          "caption": "Exact own Natural Gas model column, units and performance conditions."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 9,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d51bff564311a147415fbea66af2292d71031dd97d2094ef28055ade9c866726",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-9.png",
+          "caption": "Match Vogue System Gen2 model and GC identities to the actual installed label."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 10,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf0aca5909c490f7ff995da3148ea1089d19857cbe77945f1390eb28d9884ac7",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-10.png",
+          "caption": "Own stainless-steel fully pumped sealed-system scope and integral components."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 11,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9de6492e28f894221e642791bebb1a93dad72319eaa3ea7c3aa045eb1c22c899",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-11.png",
+          "caption": "Own location and gas-supply adequacy; capability is separate from supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 12,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f058bf1bab18562ed9433c8e1f3b41d68e43cdf0d64ab7ea051cf680d99d599f",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-12.png",
+          "caption": "Own gas-cock pressure-loss, flue/terminal and control-interlock requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 13,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "76c18ae820d71ca972687294fbcedac7358b2cec98eca3d0cda7569a61f49152",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-13.png",
+          "caption": "Common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 14,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d87b8ab163b48e2fa4555e14e534c36c67182566a7eedca881361a833437eda5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-14.png",
+          "caption": "Own original services and access-clearance diagram; use the applicable output/flue arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 15,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "8352c46f3409aad60806ebe4fe4daa85da77a5962c57c4ad6b8ba26492518cb5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-15.png",
+          "caption": "Own integral-vessel and actual sealed-system filling/design contexts."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 16,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0d67c7eb2c2c0c04d20a5d7ebc9eb8f7e3b2f72d8e95ec7f17b498d89aa4a5ca",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-16.png",
+          "caption": "Own stainless-steel water-treatment permission and system balancing."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 25,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "da2247e16b21978de55e0903a84baff27a53c056dc80214082111f73aeb6dfaa",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-25.png",
+          "caption": "Own condensate water seal and actual route/kit/pump alternatives."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 26,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c29de076c6f36040c93ee0e723d756eab4bd38c7f2af573d77e68f8bfcf61fef",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-26.png",
+          "caption": "Original alternative condensate-route diagrams, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 30,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1d804715f34e0cd9ac8cd2ed07db249e752982bb83628f58bfc646bb1c0f17c2",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-30.png",
+          "caption": "Own service valves, safe PRV discharge and filling/venting requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 31,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "dc7cbcaeb696ca4179181b062a7c5e2acad64d53ab654d090ff1e99ccd674bc0",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-31.png",
+          "caption": "Own permanent supply, common isolation and control-cover/strain-relief restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 36,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "3fa003409069f8e553222ffd5b40aa91edc900ebfac1a6b342ad9d09ab515fb8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-36.png",
+          "caption": "Own safety checks and inlet-pressure condition at maximum rate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 37,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "b0f02574dbcc6b1ccb64a76b622c070bd00581b95279d757591ed658ffce5c1d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-37.png",
+          "caption": "Own two-knob lighting controls, service valves and inlet test point."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 38,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "98ab128c87fa4abd45de9c369d7652d1670755ffd943af50dbf70eccf9333c25",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-38.png",
+          "caption": "Own gas-rate condition, control response and normal two-minute overrun."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 39,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0765fed7c9093ad55b1bda720679beeb79cbb2fc470b59cff243c9f8d0125123",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-39.png",
+          "caption": "Own actual demand/outside-sensor display states and control-knob meanings."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 43,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "33999f9fac2d246f242effd8e4f4d359b3de4e40272c85df3e288fcf5a34cd28",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-43.png",
+          "caption": "Own Service Mode MIN/MAX and Exit; unresolved10/15-minute timeout is not an acceptance criterion."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 45,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "2716071506c35f472eafa51da998d66d7fe998f8878fe88ac02f2bf12cea4168",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-45.png",
+          "caption": "Own cold/hot checks, conditional commissioning flush and handover."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 46,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "12aef626547a6b824e07b3bc25b8da712a6a17596da76a30eae2c813e9ca7538",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-46.png",
+          "caption": "Own required annual servicing sequence and final gas/flue/combustion checks."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 47,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9c16fda204b294645fc1cbac7177cf2ccf20efa4ce5584d506ec5b63f868b756",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-47.png",
+          "caption": "Own front-panel fixings/catches and control-panel service position."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 48,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c3ab7a31497cdb14456f15fb0f77a1aa0e063a8a0056890a9069409eab9a15fd",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-48.png",
+          "caption": "Own burner/fan/venturi access and gas/electrical disconnections."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 49,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1cd19b485007085a75e8d81e2f388790649357270fae183550bd2632aed2727a",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-49.png",
+          "caption": "Own soft burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 50,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "431e62ea949fcb3d7afb44a078b1e96ec19ca01f995572cfb35960490dbbc27d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-50.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 51,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "48d5a5dfd8fda0a1e8c18afbda62dc24e55b5728638e7c46d8d5fc0db9712061",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-51.png",
+          "caption": "Own general replacement precautions and32kW-only fan spacer/noise damper."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 52,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf5b7492e9b1fcb3b01362798e611c7659dbd430c37ba8771541b43f222a5464",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-52.png",
+          "caption": "Own injector/O-ring and burner-door renewal; adjacent sensor work is separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 53,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "a76dec5b0381697c36340dd6f207c60f505d4a516e82d6495e77f2b7a0209d05",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-53.png",
+          "caption": "Own separate ignition/detection electrode geometry, sealing gaskets and earth connection."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 56,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f00f30eeecb91e40570df73f8d8b3f1b8e67527f9932f31dfdfab20cd73c41a8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-56.png",
+          "caption": "Own CH drain/refill/filling-loop method; adjacent PCB/gauge repairs are separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 57,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "4a0eb7cae4a86ee943f5fc1473ad8a5558b8a4ffa4ce05ae056df7cb8ba486be",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-57.png",
+          "caption": "Own actual defective PRV and leaking pump-vent remedies."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 60,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1ea1bd953365820aeb6d29ae523741d7095cab29a1503ecf2ff831c4d0e73ddf",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-60.png",
+          "caption": "Own vessel and casing-seal remedies; no external-filter method appears on this page."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 75,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "7658691fe9a537357b2de3974c4c7cc405983ec9434e9ad1f2b1049c16b06177",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-75.png",
+          "caption": "Original separate commissioning investigation context; do not alter factory valve."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 76,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "891967da7b10b33ce41654c52ecce633e3ced7d4acf330ae9d1f38de068a640b",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-76.png",
+          "caption": "Original measured-condition investigation and stop chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-system-gen2-s26-41-750-90",
+      "model": "Vogue System Gen2 S26",
+      "gcNumber": "41-750-90",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 32,
+      "images": [
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 8,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "e8390b24f0d36d31a7c17a709f8a3ddc1e2f1944fc3f4593f82ab228b786c0ec",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-8.png",
+          "caption": "Exact own Natural Gas model column, units and performance conditions."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 9,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d51bff564311a147415fbea66af2292d71031dd97d2094ef28055ade9c866726",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-9.png",
+          "caption": "Match Vogue System Gen2 model and GC identities to the actual installed label."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 10,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf0aca5909c490f7ff995da3148ea1089d19857cbe77945f1390eb28d9884ac7",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-10.png",
+          "caption": "Own stainless-steel fully pumped sealed-system scope and integral components."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 11,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9de6492e28f894221e642791bebb1a93dad72319eaa3ea7c3aa045eb1c22c899",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-11.png",
+          "caption": "Own location and gas-supply adequacy; capability is separate from supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 12,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f058bf1bab18562ed9433c8e1f3b41d68e43cdf0d64ab7ea051cf680d99d599f",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-12.png",
+          "caption": "Own gas-cock pressure-loss, flue/terminal and control-interlock requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 13,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "76c18ae820d71ca972687294fbcedac7358b2cec98eca3d0cda7569a61f49152",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-13.png",
+          "caption": "Common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 14,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d87b8ab163b48e2fa4555e14e534c36c67182566a7eedca881361a833437eda5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-14.png",
+          "caption": "Own original services and access-clearance diagram; use the applicable output/flue arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 15,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "8352c46f3409aad60806ebe4fe4daa85da77a5962c57c4ad6b8ba26492518cb5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-15.png",
+          "caption": "Own integral-vessel and actual sealed-system filling/design contexts."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 16,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0d67c7eb2c2c0c04d20a5d7ebc9eb8f7e3b2f72d8e95ec7f17b498d89aa4a5ca",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-16.png",
+          "caption": "Own stainless-steel water-treatment permission and system balancing."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 25,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "da2247e16b21978de55e0903a84baff27a53c056dc80214082111f73aeb6dfaa",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-25.png",
+          "caption": "Own condensate water seal and actual route/kit/pump alternatives."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 26,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c29de076c6f36040c93ee0e723d756eab4bd38c7f2af573d77e68f8bfcf61fef",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-26.png",
+          "caption": "Original alternative condensate-route diagrams, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 30,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1d804715f34e0cd9ac8cd2ed07db249e752982bb83628f58bfc646bb1c0f17c2",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-30.png",
+          "caption": "Own service valves, safe PRV discharge and filling/venting requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 31,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "dc7cbcaeb696ca4179181b062a7c5e2acad64d53ab654d090ff1e99ccd674bc0",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-31.png",
+          "caption": "Own permanent supply, common isolation and control-cover/strain-relief restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 36,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "3fa003409069f8e553222ffd5b40aa91edc900ebfac1a6b342ad9d09ab515fb8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-36.png",
+          "caption": "Own safety checks and inlet-pressure condition at maximum rate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 37,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "b0f02574dbcc6b1ccb64a76b622c070bd00581b95279d757591ed658ffce5c1d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-37.png",
+          "caption": "Own two-knob lighting controls, service valves and inlet test point."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 38,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "98ab128c87fa4abd45de9c369d7652d1670755ffd943af50dbf70eccf9333c25",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-38.png",
+          "caption": "Own gas-rate condition, control response and normal two-minute overrun."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 39,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0765fed7c9093ad55b1bda720679beeb79cbb2fc470b59cff243c9f8d0125123",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-39.png",
+          "caption": "Own actual demand/outside-sensor display states and control-knob meanings."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 43,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "33999f9fac2d246f242effd8e4f4d359b3de4e40272c85df3e288fcf5a34cd28",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-43.png",
+          "caption": "Own Service Mode MIN/MAX and Exit; unresolved10/15-minute timeout is not an acceptance criterion."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 45,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "2716071506c35f472eafa51da998d66d7fe998f8878fe88ac02f2bf12cea4168",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-45.png",
+          "caption": "Own cold/hot checks, conditional commissioning flush and handover."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 46,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "12aef626547a6b824e07b3bc25b8da712a6a17596da76a30eae2c813e9ca7538",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-46.png",
+          "caption": "Own required annual servicing sequence and final gas/flue/combustion checks."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 47,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9c16fda204b294645fc1cbac7177cf2ccf20efa4ce5584d506ec5b63f868b756",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-47.png",
+          "caption": "Own front-panel fixings/catches and control-panel service position."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 48,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c3ab7a31497cdb14456f15fb0f77a1aa0e063a8a0056890a9069409eab9a15fd",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-48.png",
+          "caption": "Own burner/fan/venturi access and gas/electrical disconnections."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 49,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1cd19b485007085a75e8d81e2f388790649357270fae183550bd2632aed2727a",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-49.png",
+          "caption": "Own soft burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 50,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "431e62ea949fcb3d7afb44a078b1e96ec19ca01f995572cfb35960490dbbc27d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-50.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 51,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "48d5a5dfd8fda0a1e8c18afbda62dc24e55b5728638e7c46d8d5fc0db9712061",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-51.png",
+          "caption": "Own general replacement precautions and32kW-only fan spacer/noise damper."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 52,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf5b7492e9b1fcb3b01362798e611c7659dbd430c37ba8771541b43f222a5464",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-52.png",
+          "caption": "Own injector/O-ring and burner-door renewal; adjacent sensor work is separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 53,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "a76dec5b0381697c36340dd6f207c60f505d4a516e82d6495e77f2b7a0209d05",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-53.png",
+          "caption": "Own separate ignition/detection electrode geometry, sealing gaskets and earth connection."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 56,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f00f30eeecb91e40570df73f8d8b3f1b8e67527f9932f31dfdfab20cd73c41a8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-56.png",
+          "caption": "Own CH drain/refill/filling-loop method; adjacent PCB/gauge repairs are separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 57,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "4a0eb7cae4a86ee943f5fc1473ad8a5558b8a4ffa4ce05ae056df7cb8ba486be",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-57.png",
+          "caption": "Own actual defective PRV and leaking pump-vent remedies."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 60,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1ea1bd953365820aeb6d29ae523741d7095cab29a1503ecf2ff831c4d0e73ddf",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-60.png",
+          "caption": "Own vessel and casing-seal remedies; no external-filter method appears on this page."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 75,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "7658691fe9a537357b2de3974c4c7cc405983ec9434e9ad1f2b1049c16b06177",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-75.png",
+          "caption": "Original separate commissioning investigation context; do not alter factory valve."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 76,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "891967da7b10b33ce41654c52ecce633e3ced7d4acf330ae9d1f38de068a640b",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-76.png",
+          "caption": "Original measured-condition investigation and stop chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-vogue-system-gen2-s32-41-750-91",
+      "model": "Vogue System Gen2 S32",
+      "gcNumber": "41-750-91",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 32,
+      "images": [
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 8,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "e8390b24f0d36d31a7c17a709f8a3ddc1e2f1944fc3f4593f82ab228b786c0ec",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-8.png",
+          "caption": "Exact own Natural Gas model column, units and performance conditions."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 9,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d51bff564311a147415fbea66af2292d71031dd97d2094ef28055ade9c866726",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-9.png",
+          "caption": "Match Vogue System Gen2 model and GC identities to the actual installed label."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 10,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf0aca5909c490f7ff995da3148ea1089d19857cbe77945f1390eb28d9884ac7",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-10.png",
+          "caption": "Own stainless-steel fully pumped sealed-system scope and integral components."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 11,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9de6492e28f894221e642791bebb1a93dad72319eaa3ea7c3aa045eb1c22c899",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-11.png",
+          "caption": "Own location and gas-supply adequacy; capability is separate from supply acceptance."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 12,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f058bf1bab18562ed9433c8e1f3b41d68e43cdf0d64ab7ea051cf680d99d599f",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-12.png",
+          "caption": "Own gas-cock pressure-loss, flue/terminal and control-interlock requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 13,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "76c18ae820d71ca972687294fbcedac7358b2cec98eca3d0cda7569a61f49152",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-13.png",
+          "caption": "Common electrical isolation, actual bypass and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 14,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "d87b8ab163b48e2fa4555e14e534c36c67182566a7eedca881361a833437eda5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-14.png",
+          "caption": "Own original services and access-clearance diagram; use the applicable output/flue arrangement."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 15,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "8352c46f3409aad60806ebe4fe4daa85da77a5962c57c4ad6b8ba26492518cb5",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-15.png",
+          "caption": "Own integral-vessel and actual sealed-system filling/design contexts."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 16,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0d67c7eb2c2c0c04d20a5d7ebc9eb8f7e3b2f72d8e95ec7f17b498d89aa4a5ca",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-16.png",
+          "caption": "Own stainless-steel water-treatment permission and system balancing."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 25,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "da2247e16b21978de55e0903a84baff27a53c056dc80214082111f73aeb6dfaa",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-25.png",
+          "caption": "Own condensate water seal and actual route/kit/pump alternatives."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 26,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c29de076c6f36040c93ee0e723d756eab4bd38c7f2af573d77e68f8bfcf61fef",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-26.png",
+          "caption": "Original alternative condensate-route diagrams, not a combined circuit."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 30,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1d804715f34e0cd9ac8cd2ed07db249e752982bb83628f58bfc646bb1c0f17c2",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-30.png",
+          "caption": "Own service valves, safe PRV discharge and filling/venting requirements."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 31,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "dc7cbcaeb696ca4179181b062a7c5e2acad64d53ab654d090ff1e99ccd674bc0",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-31.png",
+          "caption": "Own permanent supply, common isolation and control-cover/strain-relief restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 36,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "3fa003409069f8e553222ffd5b40aa91edc900ebfac1a6b342ad9d09ab515fb8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-36.png",
+          "caption": "Own safety checks and inlet-pressure condition at maximum rate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 37,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "b0f02574dbcc6b1ccb64a76b622c070bd00581b95279d757591ed658ffce5c1d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-37.png",
+          "caption": "Own two-knob lighting controls, service valves and inlet test point."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 38,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "98ab128c87fa4abd45de9c369d7652d1670755ffd943af50dbf70eccf9333c25",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-38.png",
+          "caption": "Own gas-rate condition, control response and normal two-minute overrun."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 39,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "0765fed7c9093ad55b1bda720679beeb79cbb2fc470b59cff243c9f8d0125123",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-39.png",
+          "caption": "Own actual demand/outside-sensor display states and control-knob meanings."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 43,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "33999f9fac2d246f242effd8e4f4d359b3de4e40272c85df3e288fcf5a34cd28",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-43.png",
+          "caption": "Own Service Mode MIN/MAX and Exit; unresolved10/15-minute timeout is not an acceptance criterion."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 45,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "2716071506c35f472eafa51da998d66d7fe998f8878fe88ac02f2bf12cea4168",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-45.png",
+          "caption": "Own cold/hot checks, conditional commissioning flush and handover."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 46,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "12aef626547a6b824e07b3bc25b8da712a6a17596da76a30eae2c813e9ca7538",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-46.png",
+          "caption": "Own required annual servicing sequence and final gas/flue/combustion checks."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 47,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "9c16fda204b294645fc1cbac7177cf2ccf20efa4ce5584d506ec5b63f868b756",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-47.png",
+          "caption": "Own front-panel fixings/catches and control-panel service position."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 48,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "c3ab7a31497cdb14456f15fb0f77a1aa0e063a8a0056890a9069409eab9a15fd",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-48.png",
+          "caption": "Own burner/fan/venturi access and gas/electrical disconnections."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 49,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1cd19b485007085a75e8d81e2f388790649357270fae183550bd2632aed2727a",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-49.png",
+          "caption": "Own soft burner cleaning and HALF-FULL trap restoration."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 50,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "431e62ea949fcb3d7afb44a078b1e96ec19ca01f995572cfb35960490dbbc27d",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-50.png",
+          "caption": "Own hand-brush/vacuum exchanger cleaning and reassembly."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 51,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "48d5a5dfd8fda0a1e8c18afbda62dc24e55b5728638e7c46d8d5fc0db9712061",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-51.png",
+          "caption": "Own general replacement precautions and32kW-only fan spacer/noise damper."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 52,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "bf5b7492e9b1fcb3b01362798e611c7659dbd430c37ba8771541b43f222a5464",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-52.png",
+          "caption": "Own injector/O-ring and burner-door renewal; adjacent sensor work is separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 53,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "a76dec5b0381697c36340dd6f207c60f505d4a516e82d6495e77f2b7a0209d05",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-53.png",
+          "caption": "Own separate ignition/detection electrode geometry, sealing gaskets and earth connection."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 56,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "f00f30eeecb91e40570df73f8d8b3f1b8e67527f9932f31dfdfab20cd73c41a8",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-56.png",
+          "caption": "Own CH drain/refill/filling-loop method; adjacent PCB/gauge repairs are separate."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 57,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "4a0eb7cae4a86ee943f5fc1473ad8a5558b8a4ffa4ce05ae056df7cb8ba486be",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-57.png",
+          "caption": "Own actual defective PRV and leaking pump-vent remedies."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 60,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "1ea1bd953365820aeb6d29ae523741d7095cab29a1503ecf2ff831c4d0e73ddf",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-60.png",
+          "caption": "Own vessel and casing-seal remedies; no external-filter method appears on this page."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 75,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "7658691fe9a537357b2de3974c4c7cc405983ec9434e9ad1f2b1049c16b06177",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-75.png",
+          "caption": "Original separate commissioning investigation context; do not alter factory valve."
+        },
+        {
+          "documentId": "ideal-vogue-system-gen2-216172-a15-202606",
+          "page": 76,
+          "sourceSHA256": "8702d0283bbe4ba792cb5cf5e340997090175cc9818481e1783aa84584d50b12",
+          "sha256": "891967da7b10b33ce41654c52ecce633e3ced7d4acf330ae9d1f38de068a640b",
+          "asset": "manual-pages/ideal-vogue-system-gen2-216172-a15-202606/page-76.png",
+          "caption": "Original measured-condition investigation and stop chart, not a performed pass."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -27159,7 +28299,8 @@
     "Expands 9 exact-model annual guides from 0 to 192 tasks, with 430 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 9 exact-model annual guides from 0 to 218 tasks, with 471 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 22 exact-model annual guides from 60 to 510 tasks, with 601 total original source-page images. 22 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 22 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1703 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 112 tasks, with 632 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 112 tasks, with 632 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 0 to 108 tasks, with 664 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
