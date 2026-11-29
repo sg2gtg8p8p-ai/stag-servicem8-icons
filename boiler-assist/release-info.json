@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.29-r66-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r67-full-annual-gas-oil",
   "preparedOn": "2026-11-29",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -6321,6 +6321,54 @@
       "newConditionalTasks": 12,
       "status": "complete",
       "sourceReference": "UIN222376 A07 August2023",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-combi-2-c24-47-349-93",
+      "gcNumber": "47-349-93",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 28,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN237664 A08 August2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-combi-2-c30-47-349-94",
+      "gcNumber": "47-349-94",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 28,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN237664 A08 August2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-logic-combi-2-c35-47-349-95",
+      "gcNumber": "47-349-95",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 28,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 12,
+      "status": "complete",
+      "sourceReference": "UIN237664 A08 August2026",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -29188,6 +29236,837 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-combi-2-c24-47-349-93",
+      "model": "Logic Combi 2 C24",
+      "gcNumber": "47-349-93",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 33,
+      "images": [
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 6,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "4ca2e1999b4341b54af49d65d8f38916032166101e677da7804268b76f22bd73",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-6.png",
+          "caption": "Own exact output table and conditions; no new automatic rule or setting."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 7,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "d4b0683f9a168676895ec355c2fe9759573f8e16266f69fc4cc96de672aeb190",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-7.png",
+          "caption": "Match exact Logic Combi2 model, GC and Natural Gas identity."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 8,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3c1c02d6cea137bcd0a93a173b13a6beda331d1785d37bce1cae4483d2cfbfe7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-8.png",
+          "caption": "Own aluminium combi, sealed-system and DHW-priority scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 9,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "85351de07bb49056e4532ea27a695fc72e5569b6f7e54a8c9015e7365efc8d06",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-9.png",
+          "caption": "Own indoor location, service and safety scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 10,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "39a116b84df09c24566a8c2ea02b000cc8178f31d76cf20232c603ef255457d9",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-10.png",
+          "caption": "Own gas supply/cock-loss, circulation and control interlocks."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 11,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "841717e50a980e40d5d6c694e2894c4ad04bcd43428eaa6a324aea7f1e37f324",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-11.png",
+          "caption": "Own common electrical isolation and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 12,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1efba7ff57e2fbca8ff0424871f5fd4cfae43e0704e4b401c5da504087486538",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-12.png",
+          "caption": "Own service-access, connections and data-plate location."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 13,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1c8ef91469ee8978342932151243b98599cda3a362be546c9069e0b5e89c4a5b",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-13.png",
+          "caption": "Own vessel air charge, water filling and actual system design contexts."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 14,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "f726d5c331cff45944cf83bb60bc83281eb8b83e3781cbe9e2330e02e1c828a0",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-14.png",
+          "caption": "Own aluminium water-treatment restrictions, DHW supply and circulation."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 24,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "8f6b18c4080bd2067693fe26be0977f036efd66085bfd836a61fe22b3f0ce997",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-24.png",
+          "caption": "Own condensate water-seal and actual route requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 25,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5458564a2c3046fc647f05b4b8f2324aa64b8ddf51197336f82b99552cd8bd3a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-25.png",
+          "caption": "Original alternative condensate diagrams; not a combined circuit."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 26,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "365606d47334641a2f0e1a82f5b4ff725d70e72932610f708231b02c4a555d88",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-26.png",
+          "caption": "Own CH/DHW/gas/PRV discharge connections."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 27,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a7c30dfe00fd19a54180b62343cf6fb9b69499e6c5c714d1acf0d6d47eaa7b13",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-27.png",
+          "caption": "Own green filling-loop versus blue DHW/black CH service positions; restore and disconnect loop."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 28,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a35b653601abef13a8e72b492dd19e04e14de6d59a698a5dc137c788ba929196",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-28.png",
+          "caption": "Own permanent electrical supply, common isolation and cable closure."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 32,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "90bfec110728ef11595af6311fc619b477883698940e57f84c217a90bd238971",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-32.png",
+          "caption": "Own electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 33,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "efa902e38c4c9d790db8968db6ed8f02759e70acf6831f26c3d023588f17c52e",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-33.png",
+          "caption": "Own MODE/RESTART controls, valves, gauge and controlled startup."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 34,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5daad9dcd0f8db91c6faa0b0d9e9d91a0e05e06e82178e23247b8e3127752ef1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-34.png",
+          "caption": "Own display, CH/DHW functional tests and gas-rate condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 35,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e62608df210ebc0c8e5b157b02627434c1b17540d45ea408fc3e12a44d53cdc6",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-35.png",
+          "caption": "Own final water circulation and restart checks reused from closed evidence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 36,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "fa3075531e315bc09a4496c674eed26d493b02e196336915ef8c98b620b80a2c",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-36.png",
+          "caption": "Own SH/SL installer test method and venting/DU; skip unrelated preheat/pump-speed settings."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 37,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "bf27f443978b463663b66eb454cb3b8413119b662c9b63f6d59c9a9a1edafebc",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-37.png",
+          "caption": "Own annual check-versus-clean branch; equality is not specified."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 38,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "c966b7d4d8829339421d822cf3cf47d03146739f1c437c5654ad2de7a1f592e2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-38.png",
+          "caption": "Own component safety and separate CH/DHW draining; not unrestricted component repair."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 39,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3f6e001aab1ed1c9ba39294da0a8f2487c030cd4c193d30d4f3c0c121d8770d5",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-39.png",
+          "caption": "Own panel and flue-manifold access/restoration."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 40,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "ed151122cc27ace09e30c57b6e8ddebff0a672bdebd57c9d09e0f19ce16ca04d",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-40.png",
+          "caption": "Own fan/venturi/injector inspection and seals."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 41,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3998fa1280117a2881b057ed10bc7fe79fa1c5a9abeebd2b738b48bd573b66e4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-41.png",
+          "caption": "Own ceramic-burner cleaning and water-flushed exchanger method."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 42,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "86e0224669abcb19b664d62daedba358cfe245a2d097d6f747ad856c0346f730",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-42.png",
+          "caption": "Own exact electrode geometry/new gasket and upright filled trap."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 43,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e81059afe2d5b110912ebf9b960e7409015ae4561ba873b1a2510c3c6400767a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-43.png",
+          "caption": "Own conditional DHW filter cleaning; adjacent replacement headings do not supply new methods."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 46,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2b5d8579dd69a67ea3a9fa28b92707479ea016f6433162ab13fd94b29c89a3a2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-46.png",
+          "caption": "Trap cross-reference only; adjacent PCB configuration is excluded from this annual guide."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 47,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "58f739525c660a1b2969f2f22bb54e773af10b7be254b5eb18569ff7e75675b1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-47.png",
+          "caption": "Own conditional DHW turbine renewal; adjacent pressure-gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 48,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3eb72876c24d47732483123a7d02a43d5af6601dad882de39b37a7524921b0c4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-48.png",
+          "caption": "Own PRV and pump-vent methods; no transfer from another model."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 49,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a8842bfe03039332168152b85e94b59df80d4471bce9470b74e696f38e4d1f4a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-49.png",
+          "caption": "Own plate exchanger seals/orientation; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 54,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "9ae0bca00f3912200d658719345dcac9e892878e744fc269b250f0e1b8e61819",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-54.png",
+          "caption": "Own vessel charge/restoration and supported bracket/pipe sequence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 69,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "6ae2fc57c75159d888ba2b13041d6e78831e8c19f92820adda2d19eb942c78de",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-69.png",
+          "caption": "Own factory-set ratio-valve prohibition and commissioning context."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 70,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2faac7d4168bcc9ebe4a8762d003e7482004ce79aaf0b51c5eb36af2df8200c7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-70.png",
+          "caption": "Own commissioning investigation/stop criteria; no performed PASS."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-combi-2-c30-47-349-94",
+      "model": "Logic Combi 2 C30",
+      "gcNumber": "47-349-94",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 33,
+      "images": [
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 6,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "4ca2e1999b4341b54af49d65d8f38916032166101e677da7804268b76f22bd73",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-6.png",
+          "caption": "Own exact output table and conditions; no new automatic rule or setting."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 7,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "d4b0683f9a168676895ec355c2fe9759573f8e16266f69fc4cc96de672aeb190",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-7.png",
+          "caption": "Match exact Logic Combi2 model, GC and Natural Gas identity."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 8,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3c1c02d6cea137bcd0a93a173b13a6beda331d1785d37bce1cae4483d2cfbfe7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-8.png",
+          "caption": "Own aluminium combi, sealed-system and DHW-priority scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 9,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "85351de07bb49056e4532ea27a695fc72e5569b6f7e54a8c9015e7365efc8d06",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-9.png",
+          "caption": "Own indoor location, service and safety scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 10,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "39a116b84df09c24566a8c2ea02b000cc8178f31d76cf20232c603ef255457d9",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-10.png",
+          "caption": "Own gas supply/cock-loss, circulation and control interlocks."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 11,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "841717e50a980e40d5d6c694e2894c4ad04bcd43428eaa6a324aea7f1e37f324",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-11.png",
+          "caption": "Own common electrical isolation and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 12,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1efba7ff57e2fbca8ff0424871f5fd4cfae43e0704e4b401c5da504087486538",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-12.png",
+          "caption": "Own service-access, connections and data-plate location."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 13,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1c8ef91469ee8978342932151243b98599cda3a362be546c9069e0b5e89c4a5b",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-13.png",
+          "caption": "Own vessel air charge, water filling and actual system design contexts."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 14,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "f726d5c331cff45944cf83bb60bc83281eb8b83e3781cbe9e2330e02e1c828a0",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-14.png",
+          "caption": "Own aluminium water-treatment restrictions, DHW supply and circulation."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 24,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "8f6b18c4080bd2067693fe26be0977f036efd66085bfd836a61fe22b3f0ce997",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-24.png",
+          "caption": "Own condensate water-seal and actual route requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 25,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5458564a2c3046fc647f05b4b8f2324aa64b8ddf51197336f82b99552cd8bd3a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-25.png",
+          "caption": "Original alternative condensate diagrams; not a combined circuit."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 26,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "365606d47334641a2f0e1a82f5b4ff725d70e72932610f708231b02c4a555d88",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-26.png",
+          "caption": "Own CH/DHW/gas/PRV discharge connections."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 27,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a7c30dfe00fd19a54180b62343cf6fb9b69499e6c5c714d1acf0d6d47eaa7b13",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-27.png",
+          "caption": "Own green filling-loop versus blue DHW/black CH service positions; restore and disconnect loop."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 28,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a35b653601abef13a8e72b492dd19e04e14de6d59a698a5dc137c788ba929196",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-28.png",
+          "caption": "Own permanent electrical supply, common isolation and cable closure."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 32,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "90bfec110728ef11595af6311fc619b477883698940e57f84c217a90bd238971",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-32.png",
+          "caption": "Own electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 33,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "efa902e38c4c9d790db8968db6ed8f02759e70acf6831f26c3d023588f17c52e",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-33.png",
+          "caption": "Own MODE/RESTART controls, valves, gauge and controlled startup."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 34,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5daad9dcd0f8db91c6faa0b0d9e9d91a0e05e06e82178e23247b8e3127752ef1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-34.png",
+          "caption": "Own display, CH/DHW functional tests and gas-rate condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 35,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e62608df210ebc0c8e5b157b02627434c1b17540d45ea408fc3e12a44d53cdc6",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-35.png",
+          "caption": "Own final water circulation and restart checks reused from closed evidence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 36,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "fa3075531e315bc09a4496c674eed26d493b02e196336915ef8c98b620b80a2c",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-36.png",
+          "caption": "Own SH/SL installer test method and venting/DU; skip unrelated preheat/pump-speed settings."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 37,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "bf27f443978b463663b66eb454cb3b8413119b662c9b63f6d59c9a9a1edafebc",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-37.png",
+          "caption": "Own annual check-versus-clean branch; equality is not specified."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 38,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "c966b7d4d8829339421d822cf3cf47d03146739f1c437c5654ad2de7a1f592e2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-38.png",
+          "caption": "Own component safety and separate CH/DHW draining; not unrestricted component repair."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 39,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3f6e001aab1ed1c9ba39294da0a8f2487c030cd4c193d30d4f3c0c121d8770d5",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-39.png",
+          "caption": "Own panel and flue-manifold access/restoration."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 40,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "ed151122cc27ace09e30c57b6e8ddebff0a672bdebd57c9d09e0f19ce16ca04d",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-40.png",
+          "caption": "Own fan/venturi/injector inspection and seals."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 41,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3998fa1280117a2881b057ed10bc7fe79fa1c5a9abeebd2b738b48bd573b66e4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-41.png",
+          "caption": "Own ceramic-burner cleaning and water-flushed exchanger method."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 42,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "86e0224669abcb19b664d62daedba358cfe245a2d097d6f747ad856c0346f730",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-42.png",
+          "caption": "Own exact electrode geometry/new gasket and upright filled trap."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 43,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e81059afe2d5b110912ebf9b960e7409015ae4561ba873b1a2510c3c6400767a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-43.png",
+          "caption": "Own conditional DHW filter cleaning; adjacent replacement headings do not supply new methods."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 46,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2b5d8579dd69a67ea3a9fa28b92707479ea016f6433162ab13fd94b29c89a3a2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-46.png",
+          "caption": "Trap cross-reference only; adjacent PCB configuration is excluded from this annual guide."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 47,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "58f739525c660a1b2969f2f22bb54e773af10b7be254b5eb18569ff7e75675b1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-47.png",
+          "caption": "Own conditional DHW turbine renewal; adjacent pressure-gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 48,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3eb72876c24d47732483123a7d02a43d5af6601dad882de39b37a7524921b0c4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-48.png",
+          "caption": "Own PRV and pump-vent methods; no transfer from another model."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 49,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a8842bfe03039332168152b85e94b59df80d4471bce9470b74e696f38e4d1f4a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-49.png",
+          "caption": "Own plate exchanger seals/orientation; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 54,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "9ae0bca00f3912200d658719345dcac9e892878e744fc269b250f0e1b8e61819",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-54.png",
+          "caption": "Own vessel charge/restoration and supported bracket/pipe sequence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 69,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "6ae2fc57c75159d888ba2b13041d6e78831e8c19f92820adda2d19eb942c78de",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-69.png",
+          "caption": "Own factory-set ratio-valve prohibition and commissioning context."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 70,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2faac7d4168bcc9ebe4a8762d003e7482004ce79aaf0b51c5eb36af2df8200c7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-70.png",
+          "caption": "Own commissioning investigation/stop criteria; no performed PASS."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-logic-combi-2-c35-47-349-95",
+      "model": "Logic Combi 2 C35",
+      "gcNumber": "47-349-95",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 33,
+      "images": [
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 6,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "4ca2e1999b4341b54af49d65d8f38916032166101e677da7804268b76f22bd73",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-6.png",
+          "caption": "Own exact output table and conditions; no new automatic rule or setting."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 7,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "d4b0683f9a168676895ec355c2fe9759573f8e16266f69fc4cc96de672aeb190",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-7.png",
+          "caption": "Match exact Logic Combi2 model, GC and Natural Gas identity."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 8,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3c1c02d6cea137bcd0a93a173b13a6beda331d1785d37bce1cae4483d2cfbfe7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-8.png",
+          "caption": "Own aluminium combi, sealed-system and DHW-priority scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 9,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "85351de07bb49056e4532ea27a695fc72e5569b6f7e54a8c9015e7365efc8d06",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-9.png",
+          "caption": "Own indoor location, service and safety scope."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 10,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "39a116b84df09c24566a8c2ea02b000cc8178f31d76cf20232c603ef255457d9",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-10.png",
+          "caption": "Own gas supply/cock-loss, circulation and control interlocks."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 11,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "841717e50a980e40d5d6c694e2894c4ad04bcd43428eaa6a324aea7f1e37f324",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-11.png",
+          "caption": "Own common electrical isolation and plastic condensate requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 12,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1efba7ff57e2fbca8ff0424871f5fd4cfae43e0704e4b401c5da504087486538",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-12.png",
+          "caption": "Own service-access, connections and data-plate location."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 13,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "1c8ef91469ee8978342932151243b98599cda3a362be546c9069e0b5e89c4a5b",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-13.png",
+          "caption": "Own vessel air charge, water filling and actual system design contexts."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 14,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "f726d5c331cff45944cf83bb60bc83281eb8b83e3781cbe9e2330e02e1c828a0",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-14.png",
+          "caption": "Own aluminium water-treatment restrictions, DHW supply and circulation."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 24,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "8f6b18c4080bd2067693fe26be0977f036efd66085bfd836a61fe22b3f0ce997",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-24.png",
+          "caption": "Own condensate water-seal and actual route requirements."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 25,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5458564a2c3046fc647f05b4b8f2324aa64b8ddf51197336f82b99552cd8bd3a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-25.png",
+          "caption": "Original alternative condensate diagrams; not a combined circuit."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 26,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "365606d47334641a2f0e1a82f5b4ff725d70e72932610f708231b02c4a555d88",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-26.png",
+          "caption": "Own CH/DHW/gas/PRV discharge connections."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 27,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a7c30dfe00fd19a54180b62343cf6fb9b69499e6c5c714d1acf0d6d47eaa7b13",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-27.png",
+          "caption": "Own green filling-loop versus blue DHW/black CH service positions; restore and disconnect loop."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 28,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a35b653601abef13a8e72b492dd19e04e14de6d59a698a5dc137c788ba929196",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-28.png",
+          "caption": "Own permanent electrical supply, common isolation and cable closure."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 32,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "90bfec110728ef11595af6311fc619b477883698940e57f84c217a90bd238971",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-32.png",
+          "caption": "Own electrical/gas checks and maximum-DHW inlet-pressure condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 33,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "efa902e38c4c9d790db8968db6ed8f02759e70acf6831f26c3d023588f17c52e",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-33.png",
+          "caption": "Own MODE/RESTART controls, valves, gauge and controlled startup."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 34,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "5daad9dcd0f8db91c6faa0b0d9e9d91a0e05e06e82178e23247b8e3127752ef1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-34.png",
+          "caption": "Own display, CH/DHW functional tests and gas-rate condition."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 35,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e62608df210ebc0c8e5b157b02627434c1b17540d45ea408fc3e12a44d53cdc6",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-35.png",
+          "caption": "Own final water circulation and restart checks reused from closed evidence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 36,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "fa3075531e315bc09a4496c674eed26d493b02e196336915ef8c98b620b80a2c",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-36.png",
+          "caption": "Own SH/SL installer test method and venting/DU; skip unrelated preheat/pump-speed settings."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 37,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "bf27f443978b463663b66eb454cb3b8413119b662c9b63f6d59c9a9a1edafebc",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-37.png",
+          "caption": "Own annual check-versus-clean branch; equality is not specified."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 38,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "c966b7d4d8829339421d822cf3cf47d03146739f1c437c5654ad2de7a1f592e2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-38.png",
+          "caption": "Own component safety and separate CH/DHW draining; not unrestricted component repair."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 39,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3f6e001aab1ed1c9ba39294da0a8f2487c030cd4c193d30d4f3c0c121d8770d5",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-39.png",
+          "caption": "Own panel and flue-manifold access/restoration."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 40,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "ed151122cc27ace09e30c57b6e8ddebff0a672bdebd57c9d09e0f19ce16ca04d",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-40.png",
+          "caption": "Own fan/venturi/injector inspection and seals."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 41,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3998fa1280117a2881b057ed10bc7fe79fa1c5a9abeebd2b738b48bd573b66e4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-41.png",
+          "caption": "Own ceramic-burner cleaning and water-flushed exchanger method."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 42,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "86e0224669abcb19b664d62daedba358cfe245a2d097d6f747ad856c0346f730",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-42.png",
+          "caption": "Own exact electrode geometry/new gasket and upright filled trap."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 43,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "e81059afe2d5b110912ebf9b960e7409015ae4561ba873b1a2510c3c6400767a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-43.png",
+          "caption": "Own conditional DHW filter cleaning; adjacent replacement headings do not supply new methods."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 46,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2b5d8579dd69a67ea3a9fa28b92707479ea016f6433162ab13fd94b29c89a3a2",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-46.png",
+          "caption": "Trap cross-reference only; adjacent PCB configuration is excluded from this annual guide."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 47,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "58f739525c660a1b2969f2f22bb54e773af10b7be254b5eb18569ff7e75675b1",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-47.png",
+          "caption": "Own conditional DHW turbine renewal; adjacent pressure-gauge repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 48,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "3eb72876c24d47732483123a7d02a43d5af6601dad882de39b37a7524921b0c4",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-48.png",
+          "caption": "Own PRV and pump-vent methods; no transfer from another model."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 49,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "a8842bfe03039332168152b85e94b59df80d4471bce9470b74e696f38e4d1f4a",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-49.png",
+          "caption": "Own plate exchanger seals/orientation; adjacent thermistor repair excluded."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 54,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "9ae0bca00f3912200d658719345dcac9e892878e744fc269b250f0e1b8e61819",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-54.png",
+          "caption": "Own vessel charge/restoration and supported bracket/pipe sequence."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 69,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "6ae2fc57c75159d888ba2b13041d6e78831e8c19f92820adda2d19eb942c78de",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-69.png",
+          "caption": "Own factory-set ratio-valve prohibition and commissioning context."
+        },
+        {
+          "documentId": "ideal-logic-combi2-237664-a08-202608",
+          "page": 70,
+          "sourceSHA256": "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e",
+          "sha256": "2faac7d4168bcc9ebe4a8762d003e7482004ce79aaf0b51c5eb36af2df8200c7",
+          "asset": "manual-pages/ideal-logic-combi2-237664-a08-202608/page-70.png",
+          "caption": "Own commissioning investigation/stop criteria; no performed PASS."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -29372,7 +30251,8 @@
     "Expands 22 exact-model annual guides from 60 to 510 tasks, with 601 total original source-page images. 22 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 22 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1703 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 112 tasks, with 632 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 108 tasks, with 664 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 0 to 93 tasks, with 705 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 0 to 93 tasks, with 705 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 0 to 84 tasks, with 738 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

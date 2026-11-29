@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "5d4a447b919e147d",
+  "buildId": "84ad0c0439136f0f",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.29-r66-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r67-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13847573,
-      "sha256": "7f47f65bde3b7a3739c6847d5786d914c2bfe3f65980370f39cab4352ca95900"
+      "bytes": 13894461,
+      "sha256": "9af6f9b4ab72a3fad05f36b028744d03870ce8f5f402de93fbfe7b782f4ebab7"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "f9866c587858a8fb7af0c5ae73c8b46eea0994728c41dbb0b3fcba8c6eef275e"
+      "sha256": "2431eb4b2205abee67c3223998c4b402d4f5680b86d39f17c21286e4c140ae23"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "14e52e0a1e14adba8fc9931e922ebe7caad828c3aff60e6c269f6c24a4744b25"
+      "sha256": "bf1dafacea07b90fddd464f043a49848e31188000f0b848ab2ee05eb4ca1ca41"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1700009,
-      "sha256": "a68fdf659606105046be25fb27a136a44515fed56f1fef0f816329b1904bffcb"
+      "bytes": 1749871,
+      "sha256": "7271657003790a997ee75b6575b50c44776edd61b1c128b51fbd1694715453aa"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1269199,
-      "sha256": "577b22613c5972d0128987557f543180bbb78c16709e7b7a5097d93bb0208f84"
+      "bytes": 1311814,
+      "sha256": "133d092291b03142236667b3bebd71dddccb3faadc72238f0d70ec115ffe7ee5"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -6009,7 +6009,172 @@
       "url": "./manual-pages/ideal-vogue-combi-gen2-222376-a07-202308/page-80.png",
       "bytes": 458986,
       "sha256": "d1b23a153ca442293ab3c660bd3ec3ca3a09a4d1c20e7c70b0dba9ec81cf2359"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-6.png",
+      "bytes": 412010,
+      "sha256": "4ca2e1999b4341b54af49d65d8f38916032166101e677da7804268b76f22bd73"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-7.png",
+      "bytes": 316552,
+      "sha256": "d4b0683f9a168676895ec355c2fe9759573f8e16266f69fc4cc96de672aeb190"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-8.png",
+      "bytes": 422748,
+      "sha256": "3c1c02d6cea137bcd0a93a173b13a6beda331d1785d37bce1cae4483d2cfbfe7"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-9.png",
+      "bytes": 492375,
+      "sha256": "85351de07bb49056e4532ea27a695fc72e5569b6f7e54a8c9015e7365efc8d06"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-10.png",
+      "bytes": 519289,
+      "sha256": "39a116b84df09c24566a8c2ea02b000cc8178f31d76cf20232c603ef255457d9"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-11.png",
+      "bytes": 134115,
+      "sha256": "841717e50a980e40d5d6c694e2894c4ad04bcd43428eaa6a324aea7f1e37f324"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-12.png",
+      "bytes": 315126,
+      "sha256": "1efba7ff57e2fbca8ff0424871f5fd4cfae43e0704e4b401c5da504087486538"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-13.png",
+      "bytes": 379306,
+      "sha256": "1c8ef91469ee8978342932151243b98599cda3a362be546c9069e0b5e89c4a5b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-14.png",
+      "bytes": 625474,
+      "sha256": "f726d5c331cff45944cf83bb60bc83281eb8b83e3781cbe9e2330e02e1c828a0"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-24.png",
+      "bytes": 450614,
+      "sha256": "8f6b18c4080bd2067693fe26be0977f036efd66085bfd836a61fe22b3f0ce997"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-25.png",
+      "bytes": 260954,
+      "sha256": "5458564a2c3046fc647f05b4b8f2324aa64b8ddf51197336f82b99552cd8bd3a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-26.png",
+      "bytes": 309634,
+      "sha256": "365606d47334641a2f0e1a82f5b4ff725d70e72932610f708231b02c4a555d88"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-27.png",
+      "bytes": 422178,
+      "sha256": "a7c30dfe00fd19a54180b62343cf6fb9b69499e6c5c714d1acf0d6d47eaa7b13"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-28.png",
+      "bytes": 303022,
+      "sha256": "a35b653601abef13a8e72b492dd19e04e14de6d59a698a5dc137c788ba929196"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-32.png",
+      "bytes": 332997,
+      "sha256": "90bfec110728ef11595af6311fc619b477883698940e57f84c217a90bd238971"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-33.png",
+      "bytes": 469962,
+      "sha256": "efa902e38c4c9d790db8968db6ed8f02759e70acf6831f26c3d023588f17c52e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-34.png",
+      "bytes": 410180,
+      "sha256": "5daad9dcd0f8db91c6faa0b0d9e9d91a0e05e06e82178e23247b8e3127752ef1"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-35.png",
+      "bytes": 293209,
+      "sha256": "e62608df210ebc0c8e5b157b02627434c1b17540d45ea408fc3e12a44d53cdc6"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-36.png",
+      "bytes": 538357,
+      "sha256": "fa3075531e315bc09a4496c674eed26d493b02e196336915ef8c98b620b80a2c"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-37.png",
+      "bytes": 435784,
+      "sha256": "bf27f443978b463663b66eb454cb3b8413119b662c9b63f6d59c9a9a1edafebc"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-38.png",
+      "bytes": 302732,
+      "sha256": "c966b7d4d8829339421d822cf3cf47d03146739f1c437c5654ad2de7a1f592e2"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-39.png",
+      "bytes": 313911,
+      "sha256": "3f6e001aab1ed1c9ba39294da0a8f2487c030cd4c193d30d4f3c0c121d8770d5"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-40.png",
+      "bytes": 379497,
+      "sha256": "ed151122cc27ace09e30c57b6e8ddebff0a672bdebd57c9d09e0f19ce16ca04d"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-41.png",
+      "bytes": 381316,
+      "sha256": "3998fa1280117a2881b057ed10bc7fe79fa1c5a9abeebd2b738b48bd573b66e4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-42.png",
+      "bytes": 393259,
+      "sha256": "86e0224669abcb19b664d62daedba358cfe245a2d097d6f747ad856c0346f730"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-43.png",
+      "bytes": 325691,
+      "sha256": "e81059afe2d5b110912ebf9b960e7409015ae4561ba873b1a2510c3c6400767a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-46.png",
+      "bytes": 271955,
+      "sha256": "2b5d8579dd69a67ea3a9fa28b92707479ea016f6433162ab13fd94b29c89a3a2"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-47.png",
+      "bytes": 345907,
+      "sha256": "58f739525c660a1b2969f2f22bb54e773af10b7be254b5eb18569ff7e75675b1"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-48.png",
+      "bytes": 478139,
+      "sha256": "3eb72876c24d47732483123a7d02a43d5af6601dad882de39b37a7524921b0c4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-49.png",
+      "bytes": 404057,
+      "sha256": "a8842bfe03039332168152b85e94b59df80d4471bce9470b74e696f38e4d1f4a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-54.png",
+      "bytes": 297029,
+      "sha256": "9ae0bca00f3912200d658719345dcac9e892878e744fc269b250f0e1b8e61819"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-69.png",
+      "bytes": 379620,
+      "sha256": "6ae2fc57c75159d888ba2b13041d6e78831e8c19f92820adda2d19eb942c78de"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-combi2-237664-a08-202608/page-70.png",
+      "bytes": 417610,
+      "sha256": "2faac7d4168bcc9ebe4a8762d003e7482004ce79aaf0b51c5eb36af2df8200c7"
     }
   ],
-  "totalBytes": 457432494
+  "totalBytes": 470106468
 }
