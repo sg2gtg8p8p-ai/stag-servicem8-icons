@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.29-r70-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r71-full-annual-gas-oil",
   "preparedOn": "2026-11-29",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -6705,6 +6705,182 @@
       "newConditionalTasks": 3,
       "status": "complete",
       "sourceReference": "7684223-01 (06/17)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-612-heat-erp-41-470-66",
+      "gcNumber": "41-470-66",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "7726858-01 (1/19)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-615-heat-erp-41-470-67",
+      "gcNumber": "41-470-67",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "7726858-01 (1/19)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-618-heat-erp-41-470-68",
+      "gcNumber": "41-470-68",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "7726858-01 (1/19)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-624-heat-erp-41-470-69",
+      "gcNumber": "41-470-69",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "7726858-01 (1/19)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-630-heat-erp-41-470-70",
+      "gcNumber": "41-470-70",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 20,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "7726858-01 (1/19)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-turbomax-plus-824-2-e-5bafc9ff",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-turbomax-plus-828-2-e-d6b1a113",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-turbomax-plus-837-e-958daeec",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 10,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-615-2-e-8277b1ca",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-628-2-e-c1a2138a",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-637-e-92f0345b",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 10,
+      "status": "complete",
+      "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -35956,6 +36132,1853 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-612-heat-erp-41-470-66",
+      "model": "Baxi 613 Heat",
+      "gcNumber": "41-470-66",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 2,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+          "caption": "Exact UK613/616/619/625/630 model and GC identities; stable legacy IDs are not model names."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 14,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+          "caption": "Own exact-model G20 nominal data; no inferred gas-rate tolerance."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 18,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+          "caption": "OwnG20scope and13kW row612label conflict retained; identity remains613."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 20,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+          "caption": "Exact600 Heat components and pressure-switch/model distinctions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 21,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+          "caption": "Own front controls and indications."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 35,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+          "caption": "Own trap access and priming instructions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 41,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+          "caption": "Own pre-commissioning system/flue requirements and venting."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 42,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+          "caption": "Commissioning and preliminary electrical/integrity checks."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 43,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+          "caption": "Own chimney-sweep/control sequence."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 44,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+          "caption": "Own original commissioning AIR thenFLUE/MAXthenMIN flow with stop branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 45,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+          "caption": "Own location-specific working-pressure and gas-rating conditions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 48,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+          "caption": "Own annual inspection/maintenance criterion and conditional branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 49,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+          "caption": "Own gas-assembly/exchanger inspection, cleaning, gasket and restoration."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 50,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+          "caption": "Own conditional component methods; no annual replacement assumption."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 51,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+          "caption": "Own electrode/trap and remote air-vent model arrangement."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 52,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+          "caption": "Own630 air-vent and fitted-component distinction."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 55,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+          "caption": "Own valve-setting context; cross-reference discrepancy retained."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 56,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+          "caption": "Own fault/context reference only, no universal diagnosis."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 57,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+          "caption": "Own flash-code context separate from annual combustion."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 59,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+          "caption": "Own genuine-parts annual requirement; currentfit separate."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 64,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+          "caption": "Own retained7726858-01(1/19) publication reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-615-heat-erp-41-470-67",
+      "model": "Baxi 616 Heat",
+      "gcNumber": "41-470-67",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 2,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+          "caption": "Exact UK613/616/619/625/630 model and GC identities; stable legacy IDs are not model names."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 14,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+          "caption": "Own exact-model G20 nominal data; no inferred gas-rate tolerance."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 18,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+          "caption": "OwnG20scope and13kW row612label conflict retained; identity remains613."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 20,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+          "caption": "Exact600 Heat components and pressure-switch/model distinctions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 21,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+          "caption": "Own front controls and indications."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 35,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+          "caption": "Own trap access and priming instructions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 41,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+          "caption": "Own pre-commissioning system/flue requirements and venting."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 42,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+          "caption": "Commissioning and preliminary electrical/integrity checks."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 43,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+          "caption": "Own chimney-sweep/control sequence."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 44,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+          "caption": "Own original commissioning AIR thenFLUE/MAXthenMIN flow with stop branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 45,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+          "caption": "Own location-specific working-pressure and gas-rating conditions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 48,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+          "caption": "Own annual inspection/maintenance criterion and conditional branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 49,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+          "caption": "Own gas-assembly/exchanger inspection, cleaning, gasket and restoration."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 50,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+          "caption": "Own conditional component methods; no annual replacement assumption."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 51,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+          "caption": "Own electrode/trap and remote air-vent model arrangement."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 52,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+          "caption": "Own630 air-vent and fitted-component distinction."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 55,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+          "caption": "Own valve-setting context; cross-reference discrepancy retained."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 56,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+          "caption": "Own fault/context reference only, no universal diagnosis."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 57,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+          "caption": "Own flash-code context separate from annual combustion."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 59,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+          "caption": "Own genuine-parts annual requirement; currentfit separate."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 64,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+          "caption": "Own retained7726858-01(1/19) publication reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-618-heat-erp-41-470-68",
+      "model": "Baxi 619 Heat",
+      "gcNumber": "41-470-68",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 2,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+          "caption": "Exact UK613/616/619/625/630 model and GC identities; stable legacy IDs are not model names."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 14,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+          "caption": "Own exact-model G20 nominal data; no inferred gas-rate tolerance."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 18,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+          "caption": "OwnG20scope and13kW row612label conflict retained; identity remains613."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 20,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+          "caption": "Exact600 Heat components and pressure-switch/model distinctions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 21,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+          "caption": "Own front controls and indications."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 35,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+          "caption": "Own trap access and priming instructions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 41,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+          "caption": "Own pre-commissioning system/flue requirements and venting."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 42,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+          "caption": "Commissioning and preliminary electrical/integrity checks."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 43,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+          "caption": "Own chimney-sweep/control sequence."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 44,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+          "caption": "Own original commissioning AIR thenFLUE/MAXthenMIN flow with stop branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 45,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+          "caption": "Own location-specific working-pressure and gas-rating conditions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 48,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+          "caption": "Own annual inspection/maintenance criterion and conditional branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 49,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+          "caption": "Own gas-assembly/exchanger inspection, cleaning, gasket and restoration."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 50,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+          "caption": "Own conditional component methods; no annual replacement assumption."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 51,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+          "caption": "Own electrode/trap and remote air-vent model arrangement."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 52,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+          "caption": "Own630 air-vent and fitted-component distinction."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 55,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+          "caption": "Own valve-setting context; cross-reference discrepancy retained."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 56,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+          "caption": "Own fault/context reference only, no universal diagnosis."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 57,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+          "caption": "Own flash-code context separate from annual combustion."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 59,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+          "caption": "Own genuine-parts annual requirement; currentfit separate."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 64,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+          "caption": "Own retained7726858-01(1/19) publication reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-624-heat-erp-41-470-69",
+      "model": "Baxi 625 Heat",
+      "gcNumber": "41-470-69",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 2,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+          "caption": "Exact UK613/616/619/625/630 model and GC identities; stable legacy IDs are not model names."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 14,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+          "caption": "Own exact-model G20 nominal data; no inferred gas-rate tolerance."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 18,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+          "caption": "OwnG20scope and13kW row612label conflict retained; identity remains613."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 20,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+          "caption": "Exact600 Heat components and pressure-switch/model distinctions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 21,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+          "caption": "Own front controls and indications."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 35,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+          "caption": "Own trap access and priming instructions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 41,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+          "caption": "Own pre-commissioning system/flue requirements and venting."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 42,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+          "caption": "Commissioning and preliminary electrical/integrity checks."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 43,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+          "caption": "Own chimney-sweep/control sequence."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 44,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+          "caption": "Own original commissioning AIR thenFLUE/MAXthenMIN flow with stop branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 45,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+          "caption": "Own location-specific working-pressure and gas-rating conditions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 48,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+          "caption": "Own annual inspection/maintenance criterion and conditional branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 49,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+          "caption": "Own gas-assembly/exchanger inspection, cleaning, gasket and restoration."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 50,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+          "caption": "Own conditional component methods; no annual replacement assumption."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 51,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+          "caption": "Own electrode/trap and remote air-vent model arrangement."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 52,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+          "caption": "Own630 air-vent and fitted-component distinction."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 55,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+          "caption": "Own valve-setting context; cross-reference discrepancy retained."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 56,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+          "caption": "Own fault/context reference only, no universal diagnosis."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 57,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+          "caption": "Own flash-code context separate from annual combustion."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 59,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+          "caption": "Own genuine-parts annual requirement; currentfit separate."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 64,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+          "caption": "Own retained7726858-01(1/19) publication reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-630-heat-erp-41-470-70",
+      "model": "Baxi 630 Heat",
+      "gcNumber": "41-470-70",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 2,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+          "caption": "Exact UK613/616/619/625/630 model and GC identities; stable legacy IDs are not model names."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 14,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+          "caption": "Own exact-model G20 nominal data; no inferred gas-rate tolerance."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 18,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+          "caption": "OwnG20scope and13kW row612label conflict retained; identity remains613."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 20,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+          "caption": "Exact600 Heat components and pressure-switch/model distinctions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 21,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+          "caption": "Own front controls and indications."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 35,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+          "caption": "Own trap access and priming instructions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 41,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+          "caption": "Own pre-commissioning system/flue requirements and venting."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 42,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+          "caption": "Commissioning and preliminary electrical/integrity checks."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 43,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+          "caption": "Own chimney-sweep/control sequence."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 44,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+          "caption": "Own original commissioning AIR thenFLUE/MAXthenMIN flow with stop branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 45,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+          "caption": "Own location-specific working-pressure and gas-rating conditions."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 48,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+          "caption": "Own annual inspection/maintenance criterion and conditional branches."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 49,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+          "caption": "Own gas-assembly/exchanger inspection, cleaning, gasket and restoration."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 50,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+          "caption": "Own conditional component methods; no annual replacement assumption."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 51,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+          "caption": "Own electrode/trap and remote air-vent model arrangement."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 52,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+          "caption": "Own630 air-vent and fitted-component distinction."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 55,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+          "caption": "Own valve-setting context; cross-reference discrepancy retained."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 56,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+          "caption": "Own fault/context reference only, no universal diagnosis."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 57,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+          "caption": "Own flash-code context separate from annual combustion."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 59,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+          "caption": "Own genuine-parts annual requirement; currentfit separate."
+        },
+        {
+          "documentId": "baxi-600-heat-7726858-01-2019",
+          "page": 64,
+          "sourceSHA256": "7246625486e79f0b50c3677d365bf57a92cb4060ff0b2c79a22311e48f866824",
+          "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137",
+          "asset": "manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+          "caption": "Own retained7726858-01(1/19) publication reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-turbomax-plus-824-2-e-5bafc9ff",
+      "model": "turboMAX plus 824/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 31,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00434544bf185a263a48d3c761190f5db589e58ffef32ffedf7af3d22ac85251",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-31.png",
+          "caption": "Original G20 burner-pressure rows for 615/824/628/828. LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-turbomax-plus-828-2-e-d6b1a113",
+      "model": "turboMAX plus 828/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 31,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00434544bf185a263a48d3c761190f5db589e58ffef32ffedf7af3d22ac85251",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-31.png",
+          "caption": "Original G20 burner-pressure rows for 615/824/628/828. LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-turbomax-plus-837-e-958daeec",
+      "model": "turboMAX plus 837 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 30,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "39747875187f3a4e44d3cb019572f812d1c247a81205545ec8de403a5b16127f",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-30.png",
+          "caption": "837/637 only: factory mid-setting check; adjustment only after the listed component changes, G20/P11 only."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-615-2-e-8277b1ca",
+      "model": "thermoCOMPACT 615/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 31,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00434544bf185a263a48d3c761190f5db589e58ffef32ffedf7af3d22ac85251",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-31.png",
+          "caption": "Original G20 burner-pressure rows for 615/824/628/828. LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-628-2-e-c1a2138a",
+      "model": "thermoCOMPACT 628/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 31,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00434544bf185a263a48d3c761190f5db589e58ffef32ffedf7af3d22ac85251",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-31.png",
+          "caption": "Original G20 burner-pressure rows for 615/824/628/828. LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-637-e-92f0345b",
+      "model": "thermoCOMPACT 637 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 1,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+          "caption": "Original turboMAX plus / thermoCOMPACT manual cover; match the exact listed UK appliance."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 6,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+          "caption": "Original model specification table, first group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 7,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+          "caption": "Original model specification table, second group; use only the exact Natural Gas model."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 13,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+          "caption": "Filling arrangements, pressure-relief and vessel design context; PRV is not a drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 17,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+          "caption": "Casing removal, Fig.5.5; installation and gas-connection drawings are separate work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 25,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+          "caption": "Electrical checks and turboMAX plus cold-water / heating filling procedure, Fig.6.1."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 26,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+          "caption": "thermoCOMPACT filling and gas inlet-pressure test, Fig.7.1; initial flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 27,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+          "caption": "Original burner-pressure test and NG gauge connection; P2 is ignition rate."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 28,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+          "caption": "NG burner-pressure gauge and d.0 heating partial-load setting; retain the installed design output."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 29,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+          "caption": "Original nominal-load and ignition-rate adjustment controls, tools, directions and final resealing."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 30,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "39747875187f3a4e44d3cb019572f812d1c247a81205545ec8de403a5b16127f",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-30.png",
+          "caption": "837/637 only: factory mid-setting check; adjustment only after the listed component changes, G20/P11 only."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 32,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+          "caption": "Original G20 gas-rate rows and 837/637 burner-pressure row. LPG rows/programmes are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 33,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+          "caption": "Sealed chamber / casing restoration and functional tests; turboMAX plus DHW indicators."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 34,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+          "caption": "Own heating / thermoCOMPACT indicators and pressure context. Hot system flushing is commissioning work."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 35,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+          "caption": "Annual initial inspection, isolation, sealed-chamber operating condition and user handover."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 36,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+          "caption": "Own model-specific cleaning branches: 615/637/837 Fig.9.1a; 628/824/828 Fig.9.1b. Vessel check is not required every year."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 52,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+          "caption": "Original commissioning record: actual CH/DHW results only, not a service PASS or new-installation claim."
+        },
+        {
+          "documentId": "vaillant-turbomax-plus-thermocompact-833786-gb44",
+          "page": 53,
+          "sourceSHA256": "4fb1db41734a4197975cc33f250dfbaac5b83e532d4feef98d81a8453d79d41f",
+          "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2",
+          "asset": "manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+          "caption": "Original service interval record for actual work and findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -36144,7 +38167,8 @@
     "Expands 3 exact-model annual guides from 0 to 84 tasks, with 738 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 96 tasks, with 779 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 84 tasks, with 813 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 15 exact-model annual guides from 140 to 363 tasks, with 866 total original source-page images. 15 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 15 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1710 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 15 exact-model annual guides from 140 to 363 tasks, with 866 total original source-page images. 15 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 15 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1710 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

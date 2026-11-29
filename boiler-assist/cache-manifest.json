@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "cd4bd1e5a9901d23",
+  "buildId": "6ba004d3840449d7",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.29-r70-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r71-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14196901,
-      "sha256": "efe4ac67e51142924784be410cbba0dd457ffd71c41ba0842a652d43f7ecad53"
+      "bytes": 14321513,
+      "sha256": "9db5e7fd9e083899bdc15ab1c8c0aa1de3222405f4e3b47824195b7313ca290d"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "3b7062a5c47bd60c3f5171930fd179c9fef23b65308e4f491d40eb9aa43e28a8"
+      "sha256": "314d72826b93ba0e076177ded41e78f82935208d873265a096bd5e8f759682d8"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "83edb0e3cc45f752315cbc0dfdcc0e4dde5634ab1b59f5abe69bb1f28c2f46ca"
+      "sha256": "1651570d38933be3154faa5a76091c5f921e5c2decfe51233b0188b29755ac9b"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2079302,
-      "sha256": "8925065dd7b02816639ab01054fd8b702625956ea6581d7e0e0cd195d0684288"
+      "bytes": 2194308,
+      "sha256": "2adb05526948b24710d63a0da896069f14ef6bbdcaec883df21c719fb5db5970"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1592388,
-      "sha256": "a54716e12272dad30d81f1e2a1d7f3ddf15bdbb01ad175aba25c7d13e18daeb2"
+      "bytes": 1692193,
+      "sha256": "4a4e906223efe6d526deb2aca7d23af87e58b6a455b07da70da9fac108afd443"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -6814,7 +6814,207 @@
       "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-64.png",
       "bytes": 112890,
       "sha256": "2953b496698d0f9a09dc7a0c674ab3bd0c0840458ae609556b0e694de1937835"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-2.png",
+      "bytes": 255541,
+      "sha256": "5840359ec6fa2606068684d737796e15b656b6ff2d33c25e934aa6afd1542eb7"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-14.png",
+      "bytes": 233155,
+      "sha256": "dba465ba6afc9dc4a9e5294efeb86b18d6105cb2e044e044ba95657ec35b3a5b"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-18.png",
+      "bytes": 164532,
+      "sha256": "126f1f789740af1801a450142a32b23d3b1ab6462a2c147955179e5c4871fdca"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-20.png",
+      "bytes": 162627,
+      "sha256": "e68eac49f6a8092e3bd028bebe178b9e64194ed337346e717cf02ab87316b308"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-21.png",
+      "bytes": 160342,
+      "sha256": "a5f85182fd9b0834d9d6272e9a2512b23a75db5ccd186733fa4513432c689ab5"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-35.png",
+      "bytes": 322267,
+      "sha256": "45b8e3981cd3e4a6a9fd6e81b2f4af8699d169e8838f777d11f622d759421ad8"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-41.png",
+      "bytes": 61491,
+      "sha256": "20817891860ede2471a3281ca106da4c3e56b691da651ec3e035bd208c9fba6d"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-42.png",
+      "bytes": 134847,
+      "sha256": "efbd7558c3474fc1e47d17488c6beb3237850ba7e9f75279bb12fb4f0f15dab5"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-43.png",
+      "bytes": 114139,
+      "sha256": "d45edbcae43d144b5996b3fa7cbb68406fb0cd252d0a8464ee11a60a50799188"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-44.png",
+      "bytes": 206274,
+      "sha256": "745cbd45cdffee7a18288b24fa97691bc9dfec85f0699e3551301e4ddaefd1f7"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-45.png",
+      "bytes": 202999,
+      "sha256": "b9c3fd1ce8d0a3baf096920563d57cba96378308e13062a26e9ff08ae02cc1be"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-48.png",
+      "bytes": 283443,
+      "sha256": "c5b2dd2231deb42009908e2cb68ba6e02fb20851a17f1e08a2c1dba16a667c9f"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-49.png",
+      "bytes": 246802,
+      "sha256": "02fdc5d766e90a8ee6e59d51ca3c3daa524baa6c52c4c352f6d71519b71e5f57"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-50.png",
+      "bytes": 273034,
+      "sha256": "5439714c1146f688f1a2de6d98c94a89e4bad6529bea0508a51a33bff13c0794"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-51.png",
+      "bytes": 312686,
+      "sha256": "7c3a89c14a472b1d8c065bd9201c2c02eae0ee52375327b3359bf8cca5d3eaec"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-52.png",
+      "bytes": 313681,
+      "sha256": "f3a75dba866d7bd0ba6470fcb0dbffcaa7534acb3834c3b91815e808a602e03b"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-55.png",
+      "bytes": 315454,
+      "sha256": "2a30419b27d229ce5cc7708361498a54910a397bb62513002dcc8fdf4a92e331"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-56.png",
+      "bytes": 203801,
+      "sha256": "f211d2b3e14af3b70e42a50d3b54c8c4ed406248a8396d31ce9d32cb93891e6d"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-57.png",
+      "bytes": 218435,
+      "sha256": "dfb832d89630cb3c17fefae77bc2f48bb527c841af0854bfd339993bc991f213"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-59.png",
+      "bytes": 164869,
+      "sha256": "68a0d2a26e20f897ff1409425d3d3ebb0aac7f80f7fe29c7769ecfe66a009347"
+    },
+    {
+      "url": "./manual-pages/baxi-600-heat-7726858-01-2019/page-64.png",
+      "bytes": 107310,
+      "sha256": "0ba9e5ea46acc6c8189db62d71881af948cb637cb889110497b6805ed8917137"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-1.png",
+      "bytes": 520253,
+      "sha256": "1a8390e39eb3a8e68a0593892eb1dd0b8541eb1333eceadeebcdb8d0b4c42c2c"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-6.png",
+      "bytes": 232524,
+      "sha256": "e2727d83bf59daf300152ee945f540e0a9c646729826d97c318588f7b341fbed"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-7.png",
+      "bytes": 187441,
+      "sha256": "00de474f557f22af6d0173c12dc9786c6b569807b9c537b9f296479d3c5f52e0"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-13.png",
+      "bytes": 459985,
+      "sha256": "821a42ebfeaae72253a86ba1c19000c90923743daca935e012f1eedb1b29afd9"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-17.png",
+      "bytes": 262484,
+      "sha256": "83fe31c7991d5896594f090af475543178e348cfb44e3526d75ed1516e28f1cc"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-25.png",
+      "bytes": 333550,
+      "sha256": "390e14d89e2f30b95a6ccffae30e4b6fc9fd71a2ade65697a14425a77d86f827"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-26.png",
+      "bytes": 363760,
+      "sha256": "a3efa13916e7f7982cbf1decf8b37cfaadda9c3d748891165bc872e33fe2b370"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-27.png",
+      "bytes": 381691,
+      "sha256": "9a4e999a91b0f0c12a169955589ba3ebc6fb0c66890a154eb49d25704dc605e9"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-28.png",
+      "bytes": 296464,
+      "sha256": "3b23fd03aea566c51d2b23a2d06bdf8d44184a46c7af3d3720eff6159bc64ac9"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-29.png",
+      "bytes": 380252,
+      "sha256": "e5556955d189ac5e1674dccd285ac72162a3e580d92cc08f89870e783a0ba00b"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-30.png",
+      "bytes": 286020,
+      "sha256": "39747875187f3a4e44d3cb019572f812d1c247a81205545ec8de403a5b16127f"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-31.png",
+      "bytes": 154691,
+      "sha256": "00434544bf185a263a48d3c761190f5db589e58ffef32ffedf7af3d22ac85251"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-32.png",
+      "bytes": 221799,
+      "sha256": "67c22f7540ae5c9d9e83f3ee8011ecafa95f2b61173a9e918e1f6ba0448af7ca"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-33.png",
+      "bytes": 337847,
+      "sha256": "2752162f9f4bb9dd1b12a2648744c86f89df9bca206680f7e7038f603056d57b"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-34.png",
+      "bytes": 361401,
+      "sha256": "2c063e303dc99a98af28e3ecad853bcc804699d4979f7c750ab6ad00038343eb"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-35.png",
+      "bytes": 461183,
+      "sha256": "7be2e3d1305db454695adf7103a26a7f1958373746daf2c2dd5b2509688a5da9"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-36.png",
+      "bytes": 493574,
+      "sha256": "bb8385e1004ce8fd47ef8133972d0f2628fe6e443b19e2eca6cd381142f488ce"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-52.png",
+      "bytes": 273232,
+      "sha256": "a37dcbe417eabf8d7efe99fd542bbfdbc81eb5d1afe4bbeb34a422772b6c08a9"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-plus-thermocompact-833786-gb44/page-53.png",
+      "bytes": 197478,
+      "sha256": "76652664412f4158e670685b3f2009e9fe73a2aa3d6d7e30ecb146eb6db933a2"
     }
   ],
-  "totalBytes": 522840647
+  "totalBytes": 533843428
 }
