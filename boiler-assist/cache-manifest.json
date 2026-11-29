@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "dbbe0ece52dce271",
+  "buildId": "a75ecee7f7c1785f",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.28-r62-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r63-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13409101,
-      "sha256": "8ef4d037e4e4ebf37e82e39610a23bb01bdba81756ecdbf1f6266b6b9a2324a9"
+      "bytes": 13661629,
+      "sha256": "b9e611b79a0a5ef83f6be571c2be527dc0bdb9338bcd6d74fb6f4052c8cb0753"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "1fbef9dcd67c1e8d29ee6745695b108d4c66bd34c65de59b390282a8ef98e71a"
+      "sha256": "811219991d98ae94d0c2ba8adc350beebeef27f2bbf1b08ee1ccd89e766eab97"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "41d7e2ebe588930cd2a3843155540415171f28506f7c35529a36fb280d18efd7"
+      "sha256": "f4cd0c3193eee9c1d824d895a12b0db07cfabc6b943c5a5ca95e8ce2334f3c77"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1209400,
-      "sha256": "9484b5edb32997e08c6f470e89f3893bb0fe0a26f8ca5bddb476561b1bed9fa2"
+      "bytes": 1505033,
+      "sha256": "f172b94e4d1e5c064df0f26249be2c63aedbd04c19ce5cbed54b378529c55d39"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 842666,
-      "sha256": "8d2360b0e64e757e04e2be774277baa2868cff2b8e9749d7a18728a45c92aeb2"
+      "bytes": 1099122,
+      "sha256": "59e362588f4f392e117c30d6c494e9ee7647d22d8067c9fc2ec5300d0aa890f8"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -4839,7 +4839,657 @@
       "url": "./manual-pages/alpha-cb-1017292-d135-0703/page-26.png",
       "bytes": 386177,
       "sha256": "56c0deb4b578821724fb32cb01bc3c2143d1a7759c832cc7dcb9444e2496287b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-6.png",
+      "bytes": 325165,
+      "sha256": "0626c55bc2f420dd177ab1dab6ef09812cc7d86074917678c373ec4635208570"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-7.png",
+      "bytes": 304010,
+      "sha256": "a670e553148796be4c391788a84d30dc2f5a53101c42adf8cb8b393d0c2033e2"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-8.png",
+      "bytes": 503558,
+      "sha256": "3e2e894ed2d66e4902c586c7cdc8edabc425c2f8f3e8258cea362a676439c597"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-10.png",
+      "bytes": 507133,
+      "sha256": "2ea1d1c07b2d8d1263aae3e98d8c95bbd57f30a63e3678f87407179ed5093b66"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-11.png",
+      "bytes": 141660,
+      "sha256": "7f15f57c59e2267bcdf3bf933c175d64acb14533bfad90070c09cc2af2f3f98f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-13.png",
+      "bytes": 439592,
+      "sha256": "cf9f72ae1cc435117b26642def5ffb8e7cf370d6eb81d3dc3a7f5e2eec81417b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-14.png",
+      "bytes": 427969,
+      "sha256": "54e8a4bfd7abce7954ca1a39ad927aab6c002b3c21d1d6093928755c75032dde"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-15.png",
+      "bytes": 560058,
+      "sha256": "faf2748c10e6866745f981a7ee9805bb1644273aad70ef3700d48d8fd37c1391"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-16.png",
+      "bytes": 530195,
+      "sha256": "54696603dad88d8ff567d6a3920cdb2088132c81ac922618bf8a3cfee118a32b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-28.png",
+      "bytes": 494577,
+      "sha256": "be7b8ba696eeb14afeac6e092a35f49ddc4c7c73949acb08e1167ed09a08b27a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-29.png",
+      "bytes": 260776,
+      "sha256": "bc11c8e883a32e5717d06559859b8ce02c67c7b34b17384bb2c8bafdd01b9342"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-30.png",
+      "bytes": 369144,
+      "sha256": "ad1dc7923b0ce42d44d41cde156b7cbe0dbe487a21844ebe3f3bcf3f23779650"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-36.png",
+      "bytes": 355164,
+      "sha256": "06dc8c198fb602fd1446d7baaa27004228717637fcf882c0414966717cd99fe0"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-37.png",
+      "bytes": 349373,
+      "sha256": "15947d33628f8c37d8664a84577dcc65a89138e0cb6deae4bf5d450e5671e640"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-38.png",
+      "bytes": 240537,
+      "sha256": "aa832333035fa1d05e31b7ac46243888c5fc5ee3309830e6df71191e278e854b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-39.png",
+      "bytes": 250866,
+      "sha256": "67c80b83ab06369862e222f1429b5e2769f786bd38159292f32d562388cec139"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-40.png",
+      "bytes": 356906,
+      "sha256": "470062c49f6b5f0d357054919cf7cfb5a57f0b98a888f23c6398adff0c82ee2e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-41.png",
+      "bytes": 463196,
+      "sha256": "1646edf5763c60387e2ad4d1d576cb003e7690d09787956e73ed67da48c09f20"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-42.png",
+      "bytes": 245558,
+      "sha256": "1c82fa79eff4609cfba70682877f8b332912984e3ff2ceb08dd32e15c4c11999"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-43.png",
+      "bytes": 286468,
+      "sha256": "577ad34fa1aa5c67fcb930ed3c01e6f08b1ad28158ebbfe75fb61488fdb1fb3b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-44.png",
+      "bytes": 360801,
+      "sha256": "81f1af58cda4b14bfd4aa97f23bdec437722e13db6411e363fdb45bc3f7d611b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-45.png",
+      "bytes": 369144,
+      "sha256": "92cb090847f3b258afbc4ed98cfeeffea2af346ee49411112a97be9c46a173d4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-46.png",
+      "bytes": 344445,
+      "sha256": "d40d51036c3a4ed089fef669d58db9706b34d6ac35c0091eb7c662fc4d6feaa1"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-64.png",
+      "bytes": 407395,
+      "sha256": "069927ede1148282da2e55b829f696a60b625610099aae58e4ca5ce6b5b60304"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-heat2-228298-a10-202511/page-65.png",
+      "bytes": 453613,
+      "sha256": "4497782f7364bf22f8c3b3f0bd8baea0aaeec7f02550047db86e1ccc9af9a588"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-6.png",
+      "bytes": 316789,
+      "sha256": "7d8dee1436d84edbd5e65c813eac2305d08c8582e0af9cc72efaf1d73f091f9a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-7.png",
+      "bytes": 290171,
+      "sha256": "64b5e9a82fd10f6a05cc0d408b01683e359a5297e0a2663b8ac90678660b9c2b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-8.png",
+      "bytes": 559773,
+      "sha256": "825f4fbb438c0e54b5da1e41943cf731a037e6b521f23db52857129b79934f58"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-10.png",
+      "bytes": 547799,
+      "sha256": "d93ce989115c5d775ae7f1b79a02225cf7d2df55417174fbf869176bc955facc"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-12.png",
+      "bytes": 453762,
+      "sha256": "378674c8e295e79e459e94ae0cdb054d873e947b3a2565e5aaec8873bed3c9c3"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-13.png",
+      "bytes": 420476,
+      "sha256": "643735f666eb053b819d8f5b4c413e614be16464fbd35459ff7de979550a309a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-23.png",
+      "bytes": 453198,
+      "sha256": "51cd420c3e8b2f7fc7527f89a76d3eed44e387a12d7654cb618223764b926e9b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-24.png",
+      "bytes": 258582,
+      "sha256": "9550cff5c34e46a712bc80948253717480a03501916a0625e98d84a90bd18c1b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-25.png",
+      "bytes": 424197,
+      "sha256": "3979d7aa3483812c053aba678e7c07f4f3e8990562e7a3b0d08cd04c9e7dc137"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-31.png",
+      "bytes": 391228,
+      "sha256": "4365d9aae024f42518aa1bf3bd712410b25b108c7678079767643406301eb018"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-32.png",
+      "bytes": 423255,
+      "sha256": "36bd9681485667100289b9b1c1e3f1cae76f46b26468e65bc61f861572b3cf10"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-33.png",
+      "bytes": 174164,
+      "sha256": "dde421416d3f5c2bdd0c1e626c1ab3b0443abe022b6d92d6c6e505f1b87625ce"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-34.png",
+      "bytes": 168491,
+      "sha256": "85c7d7e680ef23dc1ae8f1a3a9a8d43b687d3b04fef0f73f485f808dc3718799"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-35.png",
+      "bytes": 382414,
+      "sha256": "70a748d7ccf9547c65cac74be401295e2e473bda9ac56ec0cb7dc49474572320"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-36.png",
+      "bytes": 302934,
+      "sha256": "87f45866998ae05a9fb2fb7ac2164e4b729fbe398ee05e287e5642a066e4f224"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-37.png",
+      "bytes": 487069,
+      "sha256": "c178ca9729b6caea7c6bf88f59532a9bd0c673956cdbfd6321b9d0c8e3f7a0de"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-38.png",
+      "bytes": 251384,
+      "sha256": "83b0ac4e5d4bae3d121ad2db125d3bdf1f4068ab2b8aa4550fb7cd56a5fa564f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-39.png",
+      "bytes": 313271,
+      "sha256": "9230fd78218351bd24890b4cb84b6df74602bcefbf483b7c71c6015f0d9c7342"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-40.png",
+      "bytes": 366702,
+      "sha256": "6f9bce0cca5e9bd064b52f5fb107da876b19daf8ac445de4fb7aee8ae042c4f6"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-41.png",
+      "bytes": 388327,
+      "sha256": "9c8118ab1d390a676cbd7b4903fd22afcad5a24eae4c279de3f5a7c921b480d8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-42.png",
+      "bytes": 292903,
+      "sha256": "0c379c5ae8bae138dff9a5ab0864d00d9252c938611613d01fa725620517ce3e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-43.png",
+      "bytes": 399567,
+      "sha256": "013d13a296c6102a37516304543f1aa4008a1b6530ac49e05eaceb7eb4b036f4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-47.png",
+      "bytes": 445617,
+      "sha256": "cf601ca2c4bfed7111448e1eb05e2682f24d06a6dea841065c0c2b2a9155ca75"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-49.png",
+      "bytes": 266115,
+      "sha256": "0229a569e847dd61931646653048db9a2faa75519c5e6024e428bad40aca2d8c"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-62.png",
+      "bytes": 247658,
+      "sha256": "f3595c46f4a04fad6d2f0c69ad9e08ca58125bfe719bde537f2a8eba6191b75a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-max-system2-237661-a05-202510/page-63.png",
+      "bytes": 457101,
+      "sha256": "e374c1e2bd8b8e7cfbb1261082ea9efaf0cf64b820f48c9106e2be4d6d2e824c"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-6.png",
+      "bytes": 350781,
+      "sha256": "d10f86a2c3c5a93981fdc2c96c211823773cbf6324f03418e63896eeff32058b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-7.png",
+      "bytes": 298200,
+      "sha256": "203656f4a16a408b5c0248b397db8e79ccfcc954cf3650b561c3a3ee88d9f5a4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-8.png",
+      "bytes": 588117,
+      "sha256": "32705c9c0c9c07ae34e905cbcfadc248ab7d7b21fae19fe960bc5eda12a24dd9"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-10.png",
+      "bytes": 479269,
+      "sha256": "51969a2dab5c20b228c913cf4fedf7979bd2e92f8c9eccdaa0c79987b63eb8c6"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-12.png",
+      "bytes": 448993,
+      "sha256": "a8d9661590c9f243e0905fb4e34db6ef73579b2cdfbd64e7f80834fee4a38c9b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-13.png",
+      "bytes": 401702,
+      "sha256": "151e66acfee25b36ee10ef9f580170bd5e4ba256fab3d257af84f5f911354f3a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-23.png",
+      "bytes": 500115,
+      "sha256": "727a2217fa3ff79e3ab0585afc20e076191dd8a9b90e921801c881e360c61d28"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-24.png",
+      "bytes": 260889,
+      "sha256": "fc54fdd665c43eb3db50b1ad96321dc639af4188b092dc0454bf551b54914545"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-25.png",
+      "bytes": 364069,
+      "sha256": "a1ad12b4eec2e67055e217b43173e1293b49d9ab8e4371cd7e08c226949f146e"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-26.png",
+      "bytes": 331060,
+      "sha256": "094855e41a98f7d1c3b503e399d331654a175520d6f432b1daa5d8d68cd4d735"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-32.png",
+      "bytes": 345603,
+      "sha256": "56c71ed94687b494db29d74091176ebd7b12b2dad3f902b87963882da3d1f7fa"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-33.png",
+      "bytes": 373626,
+      "sha256": "cd67b9f486e5280f36c2a0df5832f477aaf76783771a0d750d0d63a984bb058a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-34.png",
+      "bytes": 239225,
+      "sha256": "a72dfd950d156549246819afab94b6a81e79e6d05ce4b6166382f2c7729fbbf0"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-35.png",
+      "bytes": 267925,
+      "sha256": "abeb81d2b28e1d6267e1c0f754fa9667ce7466c3384484cd7884c1856e6e7bb8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-36.png",
+      "bytes": 447429,
+      "sha256": "98e967c459c467cf85298e7af5c49cd35996805989da1c201e1761a48204f5ce"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-37.png",
+      "bytes": 469628,
+      "sha256": "88dfdca0565b3e7c6a729b5a3b7e097092eb8688e307e863ef9746126c8a9fd9"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-38.png",
+      "bytes": 349930,
+      "sha256": "0ee23156047a10c51098cf1b186381f51092b0ac7dc7d9f148be442a75731a38"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-39.png",
+      "bytes": 435922,
+      "sha256": "198086a39137cf9b94b09144289cf05e018a2e5e23c89a089f5dfeedf338c3c5"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-40.png",
+      "bytes": 387262,
+      "sha256": "47086e12c7e8e41f25a2417b3c2edc338350d97bb5a915536070252ffce69e84"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-41.png",
+      "bytes": 328034,
+      "sha256": "29fda63612c7dcd89450d51e00bb88da8bf612218e12ba10408305f0a685dd78"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-42.png",
+      "bytes": 361888,
+      "sha256": "1643d81754a1d3d721ce538c7a8ffe6c4033eb09110f135463b665efab49a0c8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-46.png",
+      "bytes": 395024,
+      "sha256": "1319897ea6e5d3d640badce63c342c998f7aefbb1ce880c4fbcb5592ea183e50"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-48.png",
+      "bytes": 273326,
+      "sha256": "ec97a20caec9a746a3b4992e888522bdf4d39de1e69495eae6b6a8bccafa3e87"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-62.png",
+      "bytes": 409579,
+      "sha256": "06f31408288e0d75b9944b8ac5c6d9f712722f1c7b628cc582bd46eef934c5e4"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-system2-237665-a06-202507/page-63.png",
+      "bytes": 455320,
+      "sha256": "486f2828e141aeab854126a1e510af537db8fe5f05956c62fa46410666b99c68"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-6.png",
+      "bytes": 317519,
+      "sha256": "395baa161d667b59b5f4acfc9e750ad3868cde236a3e6b1535868344364c433b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-7.png",
+      "bytes": 288071,
+      "sha256": "05b2b61c678a445b39e363d9e818b31070549624e5541f931ab56acc4b06a791"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-8.png",
+      "bytes": 585577,
+      "sha256": "8c27c9a637ae0009de3dca780ebad20329e274e0134ae9d6aab69433442f894d"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-10.png",
+      "bytes": 552842,
+      "sha256": "9a909204c0ac02928831f9d362d1545d54b6c6f7f5c480f64b7d9e6c88285593"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-12.png",
+      "bytes": 455206,
+      "sha256": "132a70d88d5c9a4a9f61276e7b498efb676ba1c3cb9075284e209dc3d4d15e68"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-13.png",
+      "bytes": 400593,
+      "sha256": "07de2f63b05e4003b861524aeb4be65573dcbdd9607c6579dc71ea039febe70f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-23.png",
+      "bytes": 453198,
+      "sha256": "51cd420c3e8b2f7fc7527f89a76d3eed44e387a12d7654cb618223764b926e9b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-24.png",
+      "bytes": 258582,
+      "sha256": "9550cff5c34e46a712bc80948253717480a03501916a0625e98d84a90bd18c1b"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-25.png",
+      "bytes": 379318,
+      "sha256": "6addfa59f18bfc39f4f4e9a4725952cbc321c585dc60492de959fb0ad8f18bb3"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-31.png",
+      "bytes": 391326,
+      "sha256": "4ea146bd61ec0cbf0cfa9eca033b6a0ea8d42629be78dc8558bc567b9667995d"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-32.png",
+      "bytes": 423899,
+      "sha256": "7f48f61611d603b79947917a0304d706a7dc870ec8210dae6449ca5fb0bcccd8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-33.png",
+      "bytes": 174164,
+      "sha256": "dde421416d3f5c2bdd0c1e626c1ab3b0443abe022b6d92d6c6e505f1b87625ce"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-34.png",
+      "bytes": 164793,
+      "sha256": "bc4ccc8fefb6d4972fdfd102c4ccd8c20e3078884addf6113bad1ba5360887c8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-35.png",
+      "bytes": 382241,
+      "sha256": "900ab7533bc1ec68d12e4fc5e3c8ff1ffaccb5d940bc02049e3ccf665bac2a29"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-36.png",
+      "bytes": 302869,
+      "sha256": "10248a974c5f436cb1edabbf7b9e830d87947b0d9da8f68f3527850b543c9264"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-37.png",
+      "bytes": 460703,
+      "sha256": "ec81c552ad0c5f791ab8dad8cf3664e709e450112829904691c1b48ccad524dd"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-38.png",
+      "bytes": 253482,
+      "sha256": "2b2328c8281d14763eecda2b3b558033f0b3263a9be0ece3e110f88d58e9c52f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-39.png",
+      "bytes": 303575,
+      "sha256": "db5cd88ae507a50a682ea31e3e3fe46c27008c4351a19d9b69993b012789b695"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-40.png",
+      "bytes": 378852,
+      "sha256": "d2598045d9a6e70ba01cfb1bd82bb29b5cc1376430907cf8f4e048834df6c83c"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-41.png",
+      "bytes": 388327,
+      "sha256": "9c8118ab1d390a676cbd7b4903fd22afcad5a24eae4c279de3f5a7c921b480d8"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-42.png",
+      "bytes": 294237,
+      "sha256": "3b6a866325a5503f81e9de5044f568cb546feb41ecc8ed90961638c63c8ce05f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-47.png",
+      "bytes": 445864,
+      "sha256": "2d5cf8c65ba76b18d63fcf88d716f2f7d6758b0d0e525c352e7740712031e340"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-49.png",
+      "bytes": 268635,
+      "sha256": "48f1c133b980bb8baaf8d53ae01dcc74ff0e215ec3d0151d0ac9a920c2be742f"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-62.png",
+      "bytes": 247658,
+      "sha256": "f3595c46f4a04fad6d2f0c69ad9e08ca58125bfe719bde537f2a8eba6191b75a"
+    },
+    {
+      "url": "./manual-pages/ideal-logic-plus-system2-237663-a05-202510/page-63.png",
+      "bytes": 457101,
+      "sha256": "e374c1e2bd8b8e7cfbb1261082ea9efaf0cf64b820f48c9106e2be4d6d2e824c"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-1.png",
+      "bytes": 59823,
+      "sha256": "b729b85a32870a2ffbb32a717d5975bc2e23188929f5ff476bbea18482423eb9"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-6.png",
+      "bytes": 213172,
+      "sha256": "88b448ff68f0d19c5e5389a4783ed75d50c133057e7548d46f4de79017f64538"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-7.png",
+      "bytes": 207924,
+      "sha256": "7c60bf50cab543d0eca3e147afbf1b53e793b4396ed5bb71cc7429830b4fa86a"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-8.png",
+      "bytes": 495279,
+      "sha256": "89c32b168f5a382046f93a7569c9a443a3deeaa7b529abb894dc95fc3da39679"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-10.png",
+      "bytes": 385016,
+      "sha256": "69f314d48395b6a08563f6ee9f922f2cfc73e96f1339634aef9a59a54b99bfdd"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-11.png",
+      "bytes": 143373,
+      "sha256": "a6b9b9a753f20b80fc3478b04ae59d864b6396e4952937ec7521eacb10d86ea4"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-13.png",
+      "bytes": 406625,
+      "sha256": "9addd6896b3d05b5941090366d38d8588e3181cf715a8f7c0338f1e208716fd8"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-14.png",
+      "bytes": 397021,
+      "sha256": "f66b0dcaf2e2aeceb39777bd51996fb4c1c8bb89d5efda2ec05244158aecea58"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-15.png",
+      "bytes": 566811,
+      "sha256": "fa564fb610dd3f0dec1f22505cfaf470dcc4947839ebef5d4c0e05494aab6639"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-16.png",
+      "bytes": 469321,
+      "sha256": "4519ea7e774ecd8e3e830a217d073f2c0f7fb9c161618363000d994b4c8550e5"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-28.png",
+      "bytes": 479185,
+      "sha256": "34fac3e8250916bf0f8b65339a928d36acc85425206dd9b33ac4b37fec874923"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-29.png",
+      "bytes": 262905,
+      "sha256": "727fb329510946d5a3edc5f8bb6696fd4d9d3eaf9e1c0d9cfbcfa24b21b66730"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-30.png",
+      "bytes": 372663,
+      "sha256": "473e8a537348185a3575d63bf61111ad61fc48cb5a5138da608087b3500dc688"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-37.png",
+      "bytes": 230199,
+      "sha256": "542c2ea62b28310f40a47b08f432df62416f398e4d938975525e9f17409f559f"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-38.png",
+      "bytes": 251496,
+      "sha256": "07797a020d7863a04013a0b58e289c62e3a6d94db2886d2d89a55279e7dd5fb4"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-39.png",
+      "bytes": 115347,
+      "sha256": "c26a55e3b610bede95a77522932a08b8a4a0eb5ff1c736b9753276db4dee7dfe"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-40.png",
+      "bytes": 119305,
+      "sha256": "3c7c45ec4baffbbdae0d54f4fefc8e567c10ddaa15dee7f5203476e1b1966266"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-41.png",
+      "bytes": 239331,
+      "sha256": "6618832178a500f92f61a8bab1fbde80c1e537c0c1eec668e5a4f666271e621d"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-42.png",
+      "bytes": 173448,
+      "sha256": "2cf1195a190da51f0dbd1c05a4b68a8c5d89d07c62c06cb9f1fe05a454e5894e"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-43.png",
+      "bytes": 308870,
+      "sha256": "8f81d42c2ea27c9753bf3bde293bc398651780bb70f17e67d70cb77ae03643a2"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-44.png",
+      "bytes": 160445,
+      "sha256": "c896472d123771d072d80a909adaa216da8304e028eb280a17a9032bb66432da"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-45.png",
+      "bytes": 189840,
+      "sha256": "eb9821cc9a2ffb301828357bf28f0f76ea07e35ba29314bafbd8279cd2c497f8"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-46.png",
+      "bytes": 233964,
+      "sha256": "bea523fc72fe0638b903b9ca6444c36b48b5506d16413adee1f4112437839d73"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-47.png",
+      "bytes": 243993,
+      "sha256": "c6c568556c04593b0dbe6124b4e72e4a93c5b83115db265247bbd534afdd555b"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-48.png",
+      "bytes": 228816,
+      "sha256": "f93d9106ecdea11358692c074e50f4e45955d722e0895f815499c5529fa57d75"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-49.png",
+      "bytes": 142617,
+      "sha256": "4187220b32f206813ec32791843876a2581e1a1dcaf0ab67e27eb8ac178c3930"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-54.png",
+      "bytes": 156292,
+      "sha256": "462289c6bf1f81693602f82dad361eb0426e2e0905c44fdc3e07e69a1ac4538e"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-65.png",
+      "bytes": 162549,
+      "sha256": "9dddf0760bb6b6f861999f080bd4ce3e6129e41c2f1db3fa483eb1735d902f2d"
+    },
+    {
+      "url": "./manual-pages/ideal-max-heat2-228292-a11/page-66.png",
+      "bytes": 283155,
+      "sha256": "f77f6dbae5d87207aa065e859cf45799907a9bc17abd4f06622a95b6630f1597"
     }
   ],
-  "totalBytes": 362970040
+  "totalBytes": 408895240
 }
