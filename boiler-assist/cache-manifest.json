@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "2cfb90afeec7167b",
+  "buildId": "cd4bd1e5a9901d23",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.29-r69-full-annual-gas-oil",
+  "appVersion": "2026.11.29-r70-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 13998549,
-      "sha256": "2112db8465c9fa7ca58c21b4f84b10a7add5f7a9b9cb0c90b7693ed1c50fed46"
+      "bytes": 14196901,
+      "sha256": "efe4ac67e51142924784be410cbba0dd457ffd71c41ba0842a652d43f7ecad53"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "789e5433c6e1ba48716ee20ea1cfa44c51194a67433b78c2c81ed7fda6e5fe27"
+      "sha256": "3b7062a5c47bd60c3f5171930fd179c9fef23b65308e4f491d40eb9aa43e28a8"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "c4fc5cc08ef7d82faa629fcd81e2c4dacdddf07141f5faa49066c9d2d57cfbb9"
+      "sha256": "83edb0e3cc45f752315cbc0dfdcc0e4dde5634ab1b59f5abe69bb1f28c2f46ca"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 1863902,
-      "sha256": "c3d71e13cd1bcca8bd59cdfb4df73ed78155f05ad1ba588398d5b9595e64fa51"
+      "bytes": 2079302,
+      "sha256": "8925065dd7b02816639ab01054fd8b702625956ea6581d7e0e0cd195d0684288"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1411081,
-      "sha256": "d0338f70412da8b158e7c534d43e24bf75ddac087cd5f9886ba6838d5fc7d30d"
+      "bytes": 1592388,
+      "sha256": "a54716e12272dad30d81f1e2a1d7f3ddf15bdbb01ad175aba25c7d13e18daeb2"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -6549,7 +6549,272 @@
       "url": "./manual-pages/ideal-logic-plus-combi2-237662-a05-202511/page-70.png",
       "bytes": 456933,
       "sha256": "2b96740b53297ffa3c35229ed2549f4adada2b628208e4e647637cb0af23c736"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-4.png",
+      "bytes": 559542,
+      "sha256": "49469d0534c9ba65f743a90309a25482963c9a0b97787c1d0c466e23154ee0d8"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-5.png",
+      "bytes": 555301,
+      "sha256": "2f15d088e31d5b47ae6669ef1dab9cc92fb7cd3a5c471d1aa60902eedcbe6e0f"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-6.png",
+      "bytes": 483692,
+      "sha256": "1487ba3cebeb80c23f492d0ba151210659bf1c26103a79fcfd529174a3eb159b"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-7.png",
+      "bytes": 93989,
+      "sha256": "a6e8eb1070081119634f2ee29b91c41458017fc0aa085fdb259f5362c2a2a11d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-9.png",
+      "bytes": 331815,
+      "sha256": "55cdbcc304e56dd6a676323c3ce0125e0e6d34afae25136d3695150c8c391407"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-10.png",
+      "bytes": 438401,
+      "sha256": "6b1ed5e9c4522b5346c0f11de159009a3770d1c56406fcc37dadba0af45b134b"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-14.png",
+      "bytes": 456897,
+      "sha256": "a896cbf1c7f1f02ffe6f22e7998ffa67807d24ed8e09be39877264efe9737fad"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-37.png",
+      "bytes": 323588,
+      "sha256": "787dcf8bd86c51ff0c7bf68437c31118bfe03d3427bed6f1efd25d44bd555f66"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-38.png",
+      "bytes": 473579,
+      "sha256": "e3e59181feda6b6227401f035b8121404245f33f7410aaed2481fc751ef05400"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-39.png",
+      "bytes": 484335,
+      "sha256": "5b287be24bc4a010e13615b5d943b5898c49b7f14bad93b84ae9ed4a3fe05d74"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-40.png",
+      "bytes": 436638,
+      "sha256": "2f0315ba3cd0ea16fd6522a4c9b1f688d80125d936a5cf92c27890977e36cf26"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-41.png",
+      "bytes": 457362,
+      "sha256": "39190235f85c046a02907910977bf35b225366d73896353f875a4c929fa82041"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-42.png",
+      "bytes": 544139,
+      "sha256": "bae3741261a1b5313b285949cccdbf87b6aa4baba87ea00bffd984ad1044d4f1"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-43.png",
+      "bytes": 409377,
+      "sha256": "135e633c8010927dd9e76b3608873fc1bbadc941392654ffa42932d9c83bdf53"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-44.png",
+      "bytes": 464244,
+      "sha256": "ba3e914be81c1805b5584cf84f8f173b916db9b5b4b9384802e4e06c90b437b3"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-45.png",
+      "bytes": 455820,
+      "sha256": "a4e327cf84b22f53745643aa62c576fc8a54bdfa7e8abe5c8c7f64eb7ced60d8"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-46.png",
+      "bytes": 476014,
+      "sha256": "17cec4e4ae9c313a94ebfa40cdd0952aae4da187467a92e724744b22892ef06b"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-47.png",
+      "bytes": 463676,
+      "sha256": "b649ef49bcdc63a92e37ecea4b44f19fb86dc80857a068d5945a7dde59797ebe"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-53.png",
+      "bytes": 568798,
+      "sha256": "f54554d60ca3ebb09a851991c303ffddff14b56d39c907846a9c1989c9cbf1e0"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-54.png",
+      "bytes": 591414,
+      "sha256": "0aec2dd3e220a571dfba13f629938bdc2d8a555736634af3cf3e92510839a249"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-55.png",
+      "bytes": 548415,
+      "sha256": "3ec14a124984f8f64ee94a92a85a9391d36e84ea27d6d07fbc467438ae0b7b4a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-56.png",
+      "bytes": 425676,
+      "sha256": "4f3d98da33ad3602bd5bee3836f1c4753c302e60daf994e4fc4f40cc97c4f9c6"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-57.png",
+      "bytes": 577522,
+      "sha256": "c027fbd86546055a9ad012b6a2c3363cd72bff4876f2aa36256547a9597ab39e"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-58.png",
+      "bytes": 512969,
+      "sha256": "cba4d9ede8b76ebd9b9268bef55076b8f8b349b1461bf49ce89285945eb72259"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-60.png",
+      "bytes": 374652,
+      "sha256": "26b9239f9eb54ac27df285cd418a11535ceeb912fced5c783f952e29e8af27a7"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-61.png",
+      "bytes": 450732,
+      "sha256": "e3e1189f1403ed7af5b6cc39c6a3805a96883db356cb6624dc87eab09d78642a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-64.png",
+      "bytes": 533801,
+      "sha256": "486df72f774671f1673565d3ab7f5797d985df947848164a6a0082169b5076ef"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-65.png",
+      "bytes": 551843,
+      "sha256": "e793ef23153d845af8f96856521e5ddf6b29ba89579afefc8b4f9105fc247f69"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-66.png",
+      "bytes": 413434,
+      "sha256": "e75df84735a9fea20fdc24ff64851a3e7053b891f63bf625f66231073df716aa"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-67.png",
+      "bytes": 179861,
+      "sha256": "6810e2cf50f1add0d308c93be25bd0088f9cb552601c3b46883ea52f5f3b2c82"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-68.png",
+      "bytes": 286865,
+      "sha256": "38f9539d42ff283d34f1585637e0d9e80ef4e45b773ac899e771729a1cdccbb8"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-69.png",
+      "bytes": 367115,
+      "sha256": "8c7610e3e27d80c3d2741c290ac43895d1bad3e8905f3f3732be55060dd47a5a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-76.png",
+      "bytes": 256423,
+      "sha256": "4d9d5bcacb437dfadaabdd0dc8f207aae34478d937ba49521c87ff47cc5d5749"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-cs/page-95.png",
+      "bytes": 337911,
+      "sha256": "ddb41c0386202fcf60f0707467f3f55bdcfbe399a47ee9ad816a14e2d031353c"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-2.png",
+      "bytes": 263243,
+      "sha256": "03fefc87adb0e4ffa89b4334152c62e78f9e7011593c8ba6abe85743400f2546"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-14.png",
+      "bytes": 233161,
+      "sha256": "61a6b8b0142b792a2b1bcf8e50c5f234ffeb4c9ae2d23c3f77aa908f0254deee"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-18.png",
+      "bytes": 166921,
+      "sha256": "0855ae52308d89a8352c7ff2d9d2ad6a690335cc9a7b4f4f37e67e2edb0beb88"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-21.png",
+      "bytes": 164309,
+      "sha256": "2ec2718a6926f168ab17c9e41a911515838a50c344ef45868214880c47a5264b"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-35.png",
+      "bytes": 331380,
+      "sha256": "7979f25ed060e6b08ca03d518316c7e8d366a509cd051791ea451a9378368894"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-41.png",
+      "bytes": 62110,
+      "sha256": "927a997ac3a545761a3e3fc2991cda85f71a58d9ea9fd97814b8c7ec8e72e6df"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-42.png",
+      "bytes": 158175,
+      "sha256": "37d4e77031a0ad2a183efd8d0cef5d0c15fc49d358335b2d7b7e81ee47d619bc"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-43.png",
+      "bytes": 114750,
+      "sha256": "790e74342b9d9270d6d58d0426a41d47996e629bd599acb8fb202b4f2a008824"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-44.png",
+      "bytes": 216619,
+      "sha256": "4ef6fd0a92454be0a01197aed50b7be08047d8c7a690bd7ef66ceeea63451641"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-45.png",
+      "bytes": 206652,
+      "sha256": "44e2bb5832ea6f30795901b0dcaa207e7d9af9e27aca6c3aefa713aeb757e8b9"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-48.png",
+      "bytes": 289098,
+      "sha256": "c303d4117e70438f71aaeb3e63babaafc2c93938ad8c80bfc31f787c6f6f6a98"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-49.png",
+      "bytes": 249586,
+      "sha256": "4aaf844daac7cfb37d3dfb9c571815ee5d5ff618185eafffe6f98114e829769e"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-50.png",
+      "bytes": 261964,
+      "sha256": "3a9716748ee3d57976ce720c2fe5261709eb8c7614c2a62857ee791579a67951"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-51.png",
+      "bytes": 374074,
+      "sha256": "47c2a9a06ab98244b25b33ad3ab8290ffff7e255043e5291bb5cabe36993a166"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-55.png",
+      "bytes": 315260,
+      "sha256": "1352b83efdc5fe21da1101e6315ef7eaefe15c1ce97ecfc4d96a403bffeef1aa"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-56.png",
+      "bytes": 204868,
+      "sha256": "fee89cbcaa1399df2bcd623fcdd4788fbe026bc11d8eb0db6c28bd44c1a9960c"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-57.png",
+      "bytes": 220193,
+      "sha256": "5f4e095af58822c8ade846677364ca36dbdeb22f56a7bd26cab60eeae332d075"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-59.png",
+      "bytes": 152604,
+      "sha256": "13dfd163b966407f70f57436b8b0c2bebd1a868f7977ecbb8a044f30d6f44ee6"
+    },
+    {
+      "url": "./manual-pages/baxi-400-heat-7684223-01-2017/page-64.png",
+      "bytes": 112890,
+      "sha256": "2953b496698d0f9a09dc7a0c674ab3bd0c0840458ae609556b0e694de1937835"
     }
   ],
-  "totalBytes": 503261891
+  "totalBytes": 522840647
 }
