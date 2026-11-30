@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r78-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r79-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7265,6 +7265,134 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "UK DOC0128 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-combi-21-vtxcombi21",
+      "gcNumber": null,
+      "productNumber": "VTXCOMBI21",
+      "fuel": "Oil",
+      "servicingTasks": 19,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UK DOC0122 Rev3.1 February2024; 20139038(3),03/2018; PDF page=printed GB page+2 (cover PDF1)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-combi-26-vtxcombi26",
+      "gcNumber": null,
+      "productNumber": "VTXCOMBI26",
+      "fuel": "Oil",
+      "servicingTasks": 19,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UK DOC0122 Rev3.1 February2024; 20139038(3),03/2018; PDF page=printed GB page+2 (cover PDF1)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-combi-36-vtxcombi36",
+      "gcNumber": null,
+      "productNumber": "VTXCOMBI36",
+      "fuel": "Oil",
+      "servicingTasks": 19,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UK DOC0122 Rev3.1 February2024; 20139038(3),03/2018; PDF page=printed GB page+2 (cover PDF1)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-external-15-21-vtxomeco15-21",
+      "gcNumber": null,
+      "productNumber": "VTXOMECO15/21",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UK DOC0125 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-external-21-26-vtxomeco21-26",
+      "gcNumber": null,
+      "productNumber": "VTXOMECO21/26",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UK DOC0125 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-external-26-35-vtxomeco26-35",
+      "gcNumber": null,
+      "productNumber": "VTXOMECO26/35",
+      "fuel": "Oil",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "UK DOC0125 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-external-system-15-21-vtxsomeco15-21",
+      "gcNumber": null,
+      "productNumber": "VTXSOMECO15/21",
+      "fuel": "Oil",
+      "servicingTasks": 30,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UK DOC0125 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-external-system-21-26-vtxsomeco21-26",
+      "gcNumber": null,
+      "productNumber": "VTXSOMECO21/26",
+      "fuel": "Oil",
+      "servicingTasks": 30,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "UK DOC0125 Rev2.0 July2022",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -41507,6 +41635,1798 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-combi-21-vtxcombi21",
+      "model": "Vortex Pro Combi 21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 31,
+      "images": [
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 1,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "4bcdf2d8a04bb3bdc18c3e032b2ac699b0023d5d0b5c46fd943f27957a352cce",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-1.png",
+          "caption": "Grant internal Combi UK DOC0122 Rev3.1 February2024; confirm the actual appliance and revision."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 2,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "50a4ec725150867671d3cadf686642a04d076691102cde9a2cafdb4e539259eb",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-2.png",
+          "caption": "Internal Combi21/26/36 product identifiers740/741/742 only; XS and external variants are excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 7,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6cccd6c56196f5d879a0ec2a5c5f68aab5794f7b3342a14f90890286fffc8eaa",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-7.png",
+          "caption": "Use only the actual internal Combi21,26 or36 kerosene/output row and all table notes; never substitute a different model or older burner factory row."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 20,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8fcb8ce9a12895b3bdec6330547107bcc56de96e57513c3372048ab99d3a9e3e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-20.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page20; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 22,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "331bba88d8c02d11eb56178b093ba5e03b51b3efceceadee4f9b79d0102b0d43",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-22.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page22; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 23,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "07709ef5848cb6d5f61c5620045960d62dab422b0507bd6efaa06bd9f0495402",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-23.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page23; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 40,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "11c5247704295e268c3567374e1ef225f1a03f46d8c67281b9b9fcc5f264372a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-40.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page40; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 41,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "f4f3c35ba360c01b42aca42a6d7e8ea5e4a783989049ebf32be17fbb164e5633",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-41.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page41; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 42,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "be708260f2b876889ffd577f6db04d90e87a29f7382857c0255906b282b6b2c0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-42.png",
+          "caption": "Select the exact Combi21/26 orCombi36 electrode geometry; use the own diffuser gauge. The secondary-disc method applies toCombi21 only."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 43,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6309bdbb037b50d5c22d6a3c9da827ba31c9bdf68121e8d5b55b81f185be9d25",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-43.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page43; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 44,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a1c7057fda65f5e1e70b856a60a33957338a2a435e52755afc50ef3ff81e975a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-44.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page44; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 45,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "7297bac23c7b646399c49c0b92f9e18be8574e95d58e3defcedf84aef45c7e38",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-45.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page45; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 46,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "82c9882c3c09dd255f5921e5ec41920f58128a9ae33a837944e78472b4afb5b0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-46.png",
+          "caption": "Select ONLY the actualCombi21 Fig11-1,Combi26 Fig11-2 orCombi36 Fig11-3 baffles; restore vertical turbulator ends. XS arrangement is excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 47,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "d6f8a70f44807aa47e674ce0f41bc835405a072ca3b7bf1952298c598753edb8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-47.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page47; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 48,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8510cad7a099dcc7b2ce7776dafcc6c7e4ae3ea536569410f86523c89a496032",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-48.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page48; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 49,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8b10687ceba33c0c46df74c848d0fcb623e89ea7c416c3bddbe3032fb7939f84",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-49.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page49; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 56,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5e9f2626f9fcad22f46e7524301b2d67d1b31f9eba89e4f8e1bd3f5d6c3f026b",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-56.png",
+          "caption": "Component identification for the actual matching internal Combi RDB2.2BX assembly; confirm fitted model/revision before work."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 57,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5733de0768078f4bc0491d7c185d886086413599933ab938a5c5f602ad477581",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-57.png",
+          "caption": "InternalCombi21/26/36 component listing: confirm actual pump20030953 and filter/O-ring3020436 before component work; no replacement-pump interchange is implied."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 60,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6aade2659206dcef1bc9b07e1268380ec7e2a48755b375ef2818f9efbd1a6c11",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-60.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page60; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 65,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "28aedc2afcbcd77bd384026e9526fd8fce99dbf1454f1d6cd3f45eb3715e7ea8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-65.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page65; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 66,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "bab997f0dd940e6becf617304fe145e86d0af50f070477964348bfdd6b530f50",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-66.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page66; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 68,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "05a021b9969e6475e65b49a26dc6bc6e64a6a32bfc54e0b6c208135047f37b0e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-68.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page68; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 69,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a29f550f257d8f0567ceef077325f44ecf43ed2c90bd43dad834fcbf818c38dc",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-69.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page69; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 1,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c9458b7743e84e2f1841ed996e490059dce2e46c2e57dae5de97103bc781e984",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-1.png",
+          "caption": "Exact burner-code branches:Combi21 E15/21=20147321,Combi26 VC26=20147322,Combi36 VC36=20147350; other variants excluded."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 10,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "133861d689db886461b2f5d5658d4b8fd58931dd212343a26b701a7212934550",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-10.png",
+          "caption": "Confirm the exact fitted burner code and revision; generic burner technical ranges are not appliance settings."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 14,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "7524e8306d8d0959bfb0733d67526f84cdfa397765e333ceab714b88ebd063f7",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-14.png",
+          "caption": "Actual pump Fig9: suction1,return2,bypass3,pressure gauge4,adjuster5,vacuum6. Match the installed connections; no routine supply conversion."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 15,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "e1b7e1dae6470d5738a0b7801e1d5de8a73d23338eb11c6fe196d6331b8874cd",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-15.png",
+          "caption": "Select the actual two-pipe priming branch and prove return unobstructed; adjacent supply-design information is not an annual conversion instruction."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 16,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "afc3c6067b8955fa183762bbfbd64765166f3cdd1bb03397bd0da57bfef6f34a",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-16.png",
+          "caption": "Riello exact fitted-burner method and original figures, page16; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 17,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "2bc01fe7e89ff11abf36d89c8f95214e726f28ef4e374950613ca29881f10864",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-17.png",
+          "caption": "Riello exact fitted-burner method and original figures, page17; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 19,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "92d1166a8f026b2451580592fe94b842219acef3fa3bcdcff4ae41e4efb6d30c",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-19.png",
+          "caption": "Riello exact fitted-burner method and original figures, page19; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 20,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c8556213f73b919c254766c5e84a1e60ae563f85a42275ea007831631aa00ad2",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-20.png",
+          "caption": "Riello exact fitted-burner method and original figures, page20; use only the actual model branch."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-combi-26-vtxcombi26",
+      "model": "Vortex Pro Combi 26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 31,
+      "images": [
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 1,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "4bcdf2d8a04bb3bdc18c3e032b2ac699b0023d5d0b5c46fd943f27957a352cce",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-1.png",
+          "caption": "Grant internal Combi UK DOC0122 Rev3.1 February2024; confirm the actual appliance and revision."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 2,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "50a4ec725150867671d3cadf686642a04d076691102cde9a2cafdb4e539259eb",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-2.png",
+          "caption": "Internal Combi21/26/36 product identifiers740/741/742 only; XS and external variants are excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 7,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6cccd6c56196f5d879a0ec2a5c5f68aab5794f7b3342a14f90890286fffc8eaa",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-7.png",
+          "caption": "Use only the actual internal Combi21,26 or36 kerosene/output row and all table notes; never substitute a different model or older burner factory row."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 20,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8fcb8ce9a12895b3bdec6330547107bcc56de96e57513c3372048ab99d3a9e3e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-20.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page20; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 22,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "331bba88d8c02d11eb56178b093ba5e03b51b3efceceadee4f9b79d0102b0d43",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-22.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page22; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 23,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "07709ef5848cb6d5f61c5620045960d62dab422b0507bd6efaa06bd9f0495402",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-23.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page23; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 40,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "11c5247704295e268c3567374e1ef225f1a03f46d8c67281b9b9fcc5f264372a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-40.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page40; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 41,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "f4f3c35ba360c01b42aca42a6d7e8ea5e4a783989049ebf32be17fbb164e5633",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-41.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page41; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 42,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "be708260f2b876889ffd577f6db04d90e87a29f7382857c0255906b282b6b2c0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-42.png",
+          "caption": "Select the exact Combi21/26 orCombi36 electrode geometry; use the own diffuser gauge. The secondary-disc method applies toCombi21 only."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 43,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6309bdbb037b50d5c22d6a3c9da827ba31c9bdf68121e8d5b55b81f185be9d25",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-43.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page43; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 44,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a1c7057fda65f5e1e70b856a60a33957338a2a435e52755afc50ef3ff81e975a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-44.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page44; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 45,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "7297bac23c7b646399c49c0b92f9e18be8574e95d58e3defcedf84aef45c7e38",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-45.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page45; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 46,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "82c9882c3c09dd255f5921e5ec41920f58128a9ae33a837944e78472b4afb5b0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-46.png",
+          "caption": "Select ONLY the actualCombi21 Fig11-1,Combi26 Fig11-2 orCombi36 Fig11-3 baffles; restore vertical turbulator ends. XS arrangement is excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 47,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "d6f8a70f44807aa47e674ce0f41bc835405a072ca3b7bf1952298c598753edb8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-47.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page47; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 48,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8510cad7a099dcc7b2ce7776dafcc6c7e4ae3ea536569410f86523c89a496032",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-48.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page48; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 49,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8b10687ceba33c0c46df74c848d0fcb623e89ea7c416c3bddbe3032fb7939f84",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-49.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page49; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 56,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5e9f2626f9fcad22f46e7524301b2d67d1b31f9eba89e4f8e1bd3f5d6c3f026b",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-56.png",
+          "caption": "Component identification for the actual matching internal Combi RDB2.2BX assembly; confirm fitted model/revision before work."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 57,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5733de0768078f4bc0491d7c185d886086413599933ab938a5c5f602ad477581",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-57.png",
+          "caption": "InternalCombi21/26/36 component listing: confirm actual pump20030953 and filter/O-ring3020436 before component work; no replacement-pump interchange is implied."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 60,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6aade2659206dcef1bc9b07e1268380ec7e2a48755b375ef2818f9efbd1a6c11",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-60.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page60; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 65,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "28aedc2afcbcd77bd384026e9526fd8fce99dbf1454f1d6cd3f45eb3715e7ea8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-65.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page65; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 66,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "bab997f0dd940e6becf617304fe145e86d0af50f070477964348bfdd6b530f50",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-66.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page66; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 68,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "05a021b9969e6475e65b49a26dc6bc6e64a6a32bfc54e0b6c208135047f37b0e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-68.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page68; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 69,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a29f550f257d8f0567ceef077325f44ecf43ed2c90bd43dad834fcbf818c38dc",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-69.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page69; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 1,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c9458b7743e84e2f1841ed996e490059dce2e46c2e57dae5de97103bc781e984",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-1.png",
+          "caption": "Exact burner-code branches:Combi21 E15/21=20147321,Combi26 VC26=20147322,Combi36 VC36=20147350; other variants excluded."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 10,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "133861d689db886461b2f5d5658d4b8fd58931dd212343a26b701a7212934550",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-10.png",
+          "caption": "Confirm the exact fitted burner code and revision; generic burner technical ranges are not appliance settings."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 14,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "7524e8306d8d0959bfb0733d67526f84cdfa397765e333ceab714b88ebd063f7",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-14.png",
+          "caption": "Actual pump Fig9: suction1,return2,bypass3,pressure gauge4,adjuster5,vacuum6. Match the installed connections; no routine supply conversion."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 15,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "e1b7e1dae6470d5738a0b7801e1d5de8a73d23338eb11c6fe196d6331b8874cd",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-15.png",
+          "caption": "Select the actual two-pipe priming branch and prove return unobstructed; adjacent supply-design information is not an annual conversion instruction."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 16,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "afc3c6067b8955fa183762bbfbd64765166f3cdd1bb03397bd0da57bfef6f34a",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-16.png",
+          "caption": "Riello exact fitted-burner method and original figures, page16; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 17,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "2bc01fe7e89ff11abf36d89c8f95214e726f28ef4e374950613ca29881f10864",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-17.png",
+          "caption": "Riello exact fitted-burner method and original figures, page17; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 19,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "92d1166a8f026b2451580592fe94b842219acef3fa3bcdcff4ae41e4efb6d30c",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-19.png",
+          "caption": "Riello exact fitted-burner method and original figures, page19; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 20,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c8556213f73b919c254766c5e84a1e60ae563f85a42275ea007831631aa00ad2",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-20.png",
+          "caption": "Riello exact fitted-burner method and original figures, page20; use only the actual model branch."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-combi-36-vtxcombi36",
+      "model": "Vortex Pro Combi 36",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 31,
+      "images": [
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 1,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "4bcdf2d8a04bb3bdc18c3e032b2ac699b0023d5d0b5c46fd943f27957a352cce",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-1.png",
+          "caption": "Grant internal Combi UK DOC0122 Rev3.1 February2024; confirm the actual appliance and revision."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 2,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "50a4ec725150867671d3cadf686642a04d076691102cde9a2cafdb4e539259eb",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-2.png",
+          "caption": "Internal Combi21/26/36 product identifiers740/741/742 only; XS and external variants are excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 7,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6cccd6c56196f5d879a0ec2a5c5f68aab5794f7b3342a14f90890286fffc8eaa",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-7.png",
+          "caption": "Use only the actual internal Combi21,26 or36 kerosene/output row and all table notes; never substitute a different model or older burner factory row."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 20,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8fcb8ce9a12895b3bdec6330547107bcc56de96e57513c3372048ab99d3a9e3e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-20.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page20; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 22,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "331bba88d8c02d11eb56178b093ba5e03b51b3efceceadee4f9b79d0102b0d43",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-22.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page22; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 23,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "07709ef5848cb6d5f61c5620045960d62dab422b0507bd6efaa06bd9f0495402",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-23.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page23; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 40,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "11c5247704295e268c3567374e1ef225f1a03f46d8c67281b9b9fcc5f264372a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-40.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page40; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 41,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "f4f3c35ba360c01b42aca42a6d7e8ea5e4a783989049ebf32be17fbb164e5633",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-41.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page41; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 42,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "be708260f2b876889ffd577f6db04d90e87a29f7382857c0255906b282b6b2c0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-42.png",
+          "caption": "Select the exact Combi21/26 orCombi36 electrode geometry; use the own diffuser gauge. The secondary-disc method applies toCombi21 only."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 43,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6309bdbb037b50d5c22d6a3c9da827ba31c9bdf68121e8d5b55b81f185be9d25",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-43.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page43; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 44,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a1c7057fda65f5e1e70b856a60a33957338a2a435e52755afc50ef3ff81e975a",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-44.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page44; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 45,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "7297bac23c7b646399c49c0b92f9e18be8574e95d58e3defcedf84aef45c7e38",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-45.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page45; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 46,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "82c9882c3c09dd255f5921e5ec41920f58128a9ae33a837944e78472b4afb5b0",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-46.png",
+          "caption": "Select ONLY the actualCombi21 Fig11-1,Combi26 Fig11-2 orCombi36 Fig11-3 baffles; restore vertical turbulator ends. XS arrangement is excluded."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 47,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "d6f8a70f44807aa47e674ce0f41bc835405a072ca3b7bf1952298c598753edb8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-47.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page47; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 48,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8510cad7a099dcc7b2ce7776dafcc6c7e4ae3ea536569410f86523c89a496032",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-48.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page48; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 49,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "8b10687ceba33c0c46df74c848d0fcb623e89ea7c416c3bddbe3032fb7939f84",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-49.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page49; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 56,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5e9f2626f9fcad22f46e7524301b2d67d1b31f9eba89e4f8e1bd3f5d6c3f026b",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-56.png",
+          "caption": "Component identification for the actual matching internal Combi RDB2.2BX assembly; confirm fitted model/revision before work."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 57,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "5733de0768078f4bc0491d7c185d886086413599933ab938a5c5f602ad477581",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-57.png",
+          "caption": "InternalCombi21/26/36 component listing: confirm actual pump20030953 and filter/O-ring3020436 before component work; no replacement-pump interchange is implied."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 60,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "6aade2659206dcef1bc9b07e1268380ec7e2a48755b375ef2818f9efbd1a6c11",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-60.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page60; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 65,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "28aedc2afcbcd77bd384026e9526fd8fce99dbf1454f1d6cd3f45eb3715e7ea8",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-65.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page65; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 66,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "bab997f0dd940e6becf617304fe145e86d0af50f070477964348bfdd6b530f50",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-66.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page66; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 68,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "05a021b9969e6475e65b49a26dc6bc6e64a6a32bfc54e0b6c208135047f37b0e",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-68.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page68; use only the actual model branch."
+        },
+        {
+          "documentId": "grant-internal-combi-doc0122-rev31",
+          "page": 69,
+          "sourceSHA256": "a2db57bc3a723f753759efc948b25bfed8ed43b26032dcdf10025e8524393f89",
+          "sha256": "a29f550f257d8f0567ceef077325f44ecf43ed2c90bd43dad834fcbf818c38dc",
+          "asset": "manual-pages/grant-internal-combi-doc0122-rev31/page-69.png",
+          "caption": "Grant internal Combi annual procedure and original figures, page69; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 1,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c9458b7743e84e2f1841ed996e490059dce2e46c2e57dae5de97103bc781e984",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-1.png",
+          "caption": "Exact burner-code branches:Combi21 E15/21=20147321,Combi26 VC26=20147322,Combi36 VC36=20147350; other variants excluded."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 10,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "133861d689db886461b2f5d5658d4b8fd58931dd212343a26b701a7212934550",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-10.png",
+          "caption": "Confirm the exact fitted burner code and revision; generic burner technical ranges are not appliance settings."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 14,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "7524e8306d8d0959bfb0733d67526f84cdfa397765e333ceab714b88ebd063f7",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-14.png",
+          "caption": "Actual pump Fig9: suction1,return2,bypass3,pressure gauge4,adjuster5,vacuum6. Match the installed connections; no routine supply conversion."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 15,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "e1b7e1dae6470d5738a0b7801e1d5de8a73d23338eb11c6fe196d6331b8874cd",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-15.png",
+          "caption": "Select the actual two-pipe priming branch and prove return unobstructed; adjacent supply-design information is not an annual conversion instruction."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 16,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "afc3c6067b8955fa183762bbfbd64765166f3cdd1bb03397bd0da57bfef6f34a",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-16.png",
+          "caption": "Riello exact fitted-burner method and original figures, page16; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 17,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "2bc01fe7e89ff11abf36d89c8f95214e726f28ef4e374950613ca29881f10864",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-17.png",
+          "caption": "Riello exact fitted-burner method and original figures, page17; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 19,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "92d1166a8f026b2451580592fe94b842219acef3fa3bcdcff4ae41e4efb6d30c",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-19.png",
+          "caption": "Riello exact fitted-burner method and original figures, page19; use only the actual model branch."
+        },
+        {
+          "documentId": "riello-rdb22bx-20139038-3-201803",
+          "page": 20,
+          "sourceSHA256": "1c34cd4ee640ab82656a73dc21635bc653589bc410eb32f50760f7fa3c3a7d7b",
+          "sha256": "c8556213f73b919c254766c5e84a1e60ae563f85a42275ea007831631aa00ad2",
+          "asset": "manual-pages/riello-rdb22bx-20139038-3-201803/page-20.png",
+          "caption": "Riello exact fitted-burner method and original figures, page20; use only the actual model branch."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-external-15-21-vtxomeco15-21",
+      "model": "Vortex Eco External 15/21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 4,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+          "caption": "Original Eco External appliance and system scope; match the actual installed arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 5,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+          "caption": "Original external boiler controls. The boiler switch is not complete electrical isolation."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 6,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+          "caption": "Original boiler and sealed-system technical data; factory charge is not a universal installed setting."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 7,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+          "caption": "Original exact-model and configured-output burner settings. Use only this matched row and kerosene."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 11,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+          "caption": "Original burner removal and oil-supply connection prerequisites; match actual single/two-pipe supply."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 12,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+          "caption": "Original oil-pump ports. Pressure gauge port4 and pressure adjuster5 are distinct from bypass screw3."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 20,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+          "caption": "Original float-sealed condensate trap, location and hose/cap arrangements."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 21,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+          "caption": "Original condensate trap removal, cleaning and restoration sequence."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 22,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+          "caption": "Original sealed-system requirements and actual vessel/gauge/relief-valve arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 23,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+          "caption": "Original cold filling, vessel-pressure measurement, PRV operation and actual pump-vent branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 25,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+          "caption": "Original electrical isolation and cover restoration requirements; no wiring change is instructed."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 36,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+          "caption": "Original Eco External controls and casing access."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 37,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+          "caption": "Original pre-live checklist and RDB2.2BX nozzle/diffuser assembly."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 38,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+          "caption": "Original electrode geometry and diffuser gauge. Select the exact model/output branch."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 39,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+          "caption": "Original small-model air disc and start/pressure-test closure. These External models use conventional flues; the generic balanced-flue hose clause is not approval for them."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 40,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+          "caption": "Original combustion and air adjustment. Own External scope is conventional flue only: door for CO2/smoke, correct conventional point for temperature/draught; exclude generic balanced-flue branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 41,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+          "caption": "Original annual checks, external dismantling, fuel-hose intervals, boiler and condensate cleaning."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 42,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+          "caption": "Original baffles: Figure11-1 for15/21 and21/26;Figure11-2 for26/35. Turbulator ends must be vertical."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 43,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+          "caption": "Original RDB2.2BX annual nozzle, electrode, photocell, fan and pump-filter service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 44,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+          "caption": "Original diffuser gauge procedure and mandatory recommissioning after service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 45,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+          "caption": "Original RDB2.2BX component identifiers. Pump-pressure adjuster6 is not the air-damper screw2."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 53,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+          "caption": "Original material and kerosene handling precautions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-external-21-26-vtxomeco21-26",
+      "model": "Vortex Eco External 21/26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 4,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+          "caption": "Original Eco External appliance and system scope; match the actual installed arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 5,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+          "caption": "Original external boiler controls. The boiler switch is not complete electrical isolation."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 6,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+          "caption": "Original boiler and sealed-system technical data; factory charge is not a universal installed setting."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 7,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+          "caption": "Original exact-model and configured-output burner settings. Use only this matched row and kerosene."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 11,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+          "caption": "Original burner removal and oil-supply connection prerequisites; match actual single/two-pipe supply."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 12,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+          "caption": "Original oil-pump ports. Pressure gauge port4 and pressure adjuster5 are distinct from bypass screw3."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 20,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+          "caption": "Original float-sealed condensate trap, location and hose/cap arrangements."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 21,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+          "caption": "Original condensate trap removal, cleaning and restoration sequence."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 22,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+          "caption": "Original sealed-system requirements and actual vessel/gauge/relief-valve arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 23,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+          "caption": "Original cold filling, vessel-pressure measurement, PRV operation and actual pump-vent branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 25,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+          "caption": "Original electrical isolation and cover restoration requirements; no wiring change is instructed."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 36,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+          "caption": "Original Eco External controls and casing access."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 37,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+          "caption": "Original pre-live checklist and RDB2.2BX nozzle/diffuser assembly."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 38,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+          "caption": "Original electrode geometry and diffuser gauge. Select the exact model/output branch."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 39,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+          "caption": "Original small-model air disc and start/pressure-test closure. These External models use conventional flues; the generic balanced-flue hose clause is not approval for them."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 40,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+          "caption": "Original combustion and air adjustment. Own External scope is conventional flue only: door for CO2/smoke, correct conventional point for temperature/draught; exclude generic balanced-flue branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 41,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+          "caption": "Original annual checks, external dismantling, fuel-hose intervals, boiler and condensate cleaning."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 42,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+          "caption": "Original baffles: Figure11-1 for15/21 and21/26;Figure11-2 for26/35. Turbulator ends must be vertical."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 43,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+          "caption": "Original RDB2.2BX annual nozzle, electrode, photocell, fan and pump-filter service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 44,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+          "caption": "Original diffuser gauge procedure and mandatory recommissioning after service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 45,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+          "caption": "Original RDB2.2BX component identifiers. Pump-pressure adjuster6 is not the air-damper screw2."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 53,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+          "caption": "Original material and kerosene handling precautions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-external-26-35-vtxomeco26-35",
+      "model": "Vortex Eco External 26/35",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 4,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+          "caption": "Original Eco External appliance and system scope; match the actual installed arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 5,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+          "caption": "Original external boiler controls. The boiler switch is not complete electrical isolation."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 6,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+          "caption": "Original boiler and sealed-system technical data; factory charge is not a universal installed setting."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 7,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+          "caption": "Original exact-model and configured-output burner settings. Use only this matched row and kerosene."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 11,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+          "caption": "Original burner removal and oil-supply connection prerequisites; match actual single/two-pipe supply."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 12,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+          "caption": "Original oil-pump ports. Pressure gauge port4 and pressure adjuster5 are distinct from bypass screw3."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 20,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+          "caption": "Original float-sealed condensate trap, location and hose/cap arrangements."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 21,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+          "caption": "Original condensate trap removal, cleaning and restoration sequence."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 22,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+          "caption": "Original sealed-system requirements and actual vessel/gauge/relief-valve arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 23,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+          "caption": "Original cold filling, vessel-pressure measurement, PRV operation and actual pump-vent branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 25,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+          "caption": "Original electrical isolation and cover restoration requirements; no wiring change is instructed."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 36,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+          "caption": "Original Eco External controls and casing access."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 37,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+          "caption": "Original pre-live checklist and RDB2.2BX nozzle/diffuser assembly."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 38,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+          "caption": "Original electrode geometry and diffuser gauge. Select the exact model/output branch."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 39,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+          "caption": "Original small-model air disc and start/pressure-test closure. These External models use conventional flues; the generic balanced-flue hose clause is not approval for them."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 40,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+          "caption": "Original combustion and air adjustment. Own External scope is conventional flue only: door for CO2/smoke, correct conventional point for temperature/draught; exclude generic balanced-flue branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 41,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+          "caption": "Original annual checks, external dismantling, fuel-hose intervals, boiler and condensate cleaning."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 42,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+          "caption": "Original baffles: Figure11-1 for15/21 and21/26;Figure11-2 for26/35. Turbulator ends must be vertical."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 43,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+          "caption": "Original RDB2.2BX annual nozzle, electrode, photocell, fan and pump-filter service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 44,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+          "caption": "Original diffuser gauge procedure and mandatory recommissioning after service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 45,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+          "caption": "Original RDB2.2BX component identifiers. Pump-pressure adjuster6 is not the air-damper screw2."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 53,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+          "caption": "Original material and kerosene handling precautions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-external-system-15-21-vtxsomeco15-21",
+      "model": "Vortex Eco External System 15/21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 4,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+          "caption": "Original Eco External appliance and system scope; match the actual installed arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 5,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+          "caption": "Original external boiler controls. The boiler switch is not complete electrical isolation."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 6,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+          "caption": "Original boiler and sealed-system technical data; factory charge is not a universal installed setting."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 7,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+          "caption": "Original exact-model and configured-output burner settings. Use only this matched row and kerosene."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 11,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+          "caption": "Original burner removal and oil-supply connection prerequisites; match actual single/two-pipe supply."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 12,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+          "caption": "Original oil-pump ports. Pressure gauge port4 and pressure adjuster5 are distinct from bypass screw3."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 20,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+          "caption": "Original float-sealed condensate trap, location and hose/cap arrangements."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 21,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+          "caption": "Original condensate trap removal, cleaning and restoration sequence."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 22,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+          "caption": "Original sealed-system requirements and actual vessel/gauge/relief-valve arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 23,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+          "caption": "Original cold filling, vessel-pressure measurement, PRV operation and actual pump-vent branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 24,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3794ed08898ebf5bddec2fb9540f477b32b63d274e34e048d85c2f984e0d4572",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-24.png",
+          "caption": "Original System-model vessel and pump arrangement; do not transfer integral components to standard models."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 25,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+          "caption": "Original electrical isolation and cover restoration requirements; no wiring change is instructed."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 36,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+          "caption": "Original Eco External controls and casing access."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 37,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+          "caption": "Original pre-live checklist and RDB2.2BX nozzle/diffuser assembly."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 38,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+          "caption": "Original electrode geometry and diffuser gauge. Select the exact model/output branch."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 39,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+          "caption": "Original small-model air disc and start/pressure-test closure. These External models use conventional flues; the generic balanced-flue hose clause is not approval for them."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 40,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+          "caption": "Original combustion and air adjustment. Own External scope is conventional flue only: door for CO2/smoke, correct conventional point for temperature/draught; exclude generic balanced-flue branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 41,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+          "caption": "Original annual checks, external dismantling, fuel-hose intervals, boiler and condensate cleaning."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 42,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+          "caption": "Original baffles: Figure11-1 for15/21 and21/26;Figure11-2 for26/35. Turbulator ends must be vertical."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 43,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+          "caption": "Original RDB2.2BX annual nozzle, electrode, photocell, fan and pump-filter service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 44,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+          "caption": "Original diffuser gauge procedure and mandatory recommissioning after service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 45,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+          "caption": "Original RDB2.2BX component identifiers. Pump-pressure adjuster6 is not the air-damper screw2."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 53,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+          "caption": "Original material and kerosene handling precautions."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 58,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "352c6a8f3a6e0e7817de57f0e0a8c55715a8d1fa4b110179b0d43659f9085020",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-58.png",
+          "caption": "Original Wilo-PARA25-130/7-50/SC-6#GRA identity and operating-button diagram; exact fitted pump only."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 59,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "535952db5c98e71bdf9ee3e786fe9d33573b18a91983e337bca19e0ab1b690cf",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-59.png",
+          "caption": "Original Wilo3second pump venting and10minute cycle. This does not vent the heating system."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 60,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b6db421c8df4c5d619c74f110fef5909824deeef1e53571885418f849b40f50c",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-60.png",
+          "caption": "Original Wilo fault/restart and lock distinctions; no routine setting reset or automatic physical verdict."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-external-system-21-26-vtxsomeco21-26",
+      "model": "Vortex Eco External System 21/26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 26,
+      "images": [
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 4,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+          "caption": "Original Eco External appliance and system scope; match the actual installed arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 5,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+          "caption": "Original external boiler controls. The boiler switch is not complete electrical isolation."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 6,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+          "caption": "Original boiler and sealed-system technical data; factory charge is not a universal installed setting."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 7,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+          "caption": "Original exact-model and configured-output burner settings. Use only this matched row and kerosene."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 11,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+          "caption": "Original burner removal and oil-supply connection prerequisites; match actual single/two-pipe supply."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 12,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+          "caption": "Original oil-pump ports. Pressure gauge port4 and pressure adjuster5 are distinct from bypass screw3."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 20,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+          "caption": "Original float-sealed condensate trap, location and hose/cap arrangements."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 21,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+          "caption": "Original condensate trap removal, cleaning and restoration sequence."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 22,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+          "caption": "Original sealed-system requirements and actual vessel/gauge/relief-valve arrangement."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 23,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+          "caption": "Original cold filling, vessel-pressure measurement, PRV operation and actual pump-vent branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 24,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "3794ed08898ebf5bddec2fb9540f477b32b63d274e34e048d85c2f984e0d4572",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-24.png",
+          "caption": "Original System-model vessel and pump arrangement; do not transfer integral components to standard models."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 25,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+          "caption": "Original electrical isolation and cover restoration requirements; no wiring change is instructed."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 36,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+          "caption": "Original Eco External controls and casing access."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 37,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+          "caption": "Original pre-live checklist and RDB2.2BX nozzle/diffuser assembly."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 38,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+          "caption": "Original electrode geometry and diffuser gauge. Select the exact model/output branch."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 39,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+          "caption": "Original small-model air disc and start/pressure-test closure. These External models use conventional flues; the generic balanced-flue hose clause is not approval for them."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 40,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+          "caption": "Original combustion and air adjustment. Own External scope is conventional flue only: door for CO2/smoke, correct conventional point for temperature/draught; exclude generic balanced-flue branches."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 41,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+          "caption": "Original annual checks, external dismantling, fuel-hose intervals, boiler and condensate cleaning."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 42,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+          "caption": "Original baffles: Figure11-1 for15/21 and21/26;Figure11-2 for26/35. Turbulator ends must be vertical."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 43,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+          "caption": "Original RDB2.2BX annual nozzle, electrode, photocell, fan and pump-filter service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 44,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+          "caption": "Original diffuser gauge procedure and mandatory recommissioning after service."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 45,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+          "caption": "Original RDB2.2BX component identifiers. Pump-pressure adjuster6 is not the air-damper screw2."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 53,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+          "caption": "Original material and kerosene handling precautions."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 58,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "352c6a8f3a6e0e7817de57f0e0a8c55715a8d1fa4b110179b0d43659f9085020",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-58.png",
+          "caption": "Original Wilo-PARA25-130/7-50/SC-6#GRA identity and operating-button diagram; exact fitted pump only."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 59,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "535952db5c98e71bdf9ee3e786fe9d33573b18a91983e337bca19e0ab1b690cf",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-59.png",
+          "caption": "Original Wilo3second pump venting and10minute cycle. This does not vent the heating system."
+        },
+        {
+          "documentId": "grant-eco-external-doc0125-2022",
+          "page": 60,
+          "sourceSHA256": "b68fb9112d024d237b9234002721a792201569c249fbcb609004bdd2fc29cef9",
+          "sha256": "b6db421c8df4c5d619c74f110fef5909824deeef1e53571885418f849b40f50c",
+          "asset": "manual-pages/grant-eco-external-doc0125-2022/page-60.png",
+          "caption": "Original Wilo fault/restart and lock distinctions; no routine setting reset or automatic physical verdict."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -41703,7 +43623,8 @@
     "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 2 exact-model annual guides from 0 to 60 tasks, with 1025 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 2 exact-model annual guides from 0 to 60 tasks, with 1025 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 8 exact-model annual guides from 0 to 200 tasks, with 1082 total original source-page images. 8 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 8 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1717 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

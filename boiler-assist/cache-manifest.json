@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "a08183691a8c99cc",
+  "buildId": "9f2233dc66e6ccde",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r78-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r79-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14641389,
-      "sha256": "1029d9c4b7ee9fd3583b3824c341ec77578b321ba8b2e8130496e11a26cf2ff8"
+      "bytes": 14793293,
+      "sha256": "094ae89777ba46df7a62a0c280070eca4d9b6c7959bec020ef1a112c05c028b1"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "d614a8cdaa6125fd1ed6150bd61e04c6839500747245cb84ff2698cf02d01a3f"
+      "sha256": "14135ad39dc6ca7354e7cd65b11eb9993654286871d110ed2ef9157555eb5d39"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "a03f5666b2132102566f141bd88a3206be338b7a47cc9a31a708e0f1cbee06f4"
+      "sha256": "0e05dfc8254084a673b7b93ab10f93d2993a9533ad16c6b9c05336aaf83858d4"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2400004,
-      "sha256": "4475ed682894a79d5f14d2ef6172f57d226dd38fdd435315413ef1fe462d104d"
+      "bytes": 2513476,
+      "sha256": "2661bad15a4f446677143996dcf724afd10e8c5898282cf03d60fa648d49e7b1"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1872531,
-      "sha256": "12deb0e63d4e9f823a1bfaff914ce5c8cd2b8d8754982a92cb10e2a2d17067e4"
+      "bytes": 1971114,
+      "sha256": "83b4a1cadcd6614f8b78c4c30fc1b093123ea821856871c252ab2b704c9061d2"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7609,7 +7609,292 @@
       "url": "./manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-57.png",
       "bytes": 413649,
       "sha256": "eb760a0a37b6273ebe9ba435d0f1b12a3b6ae49e82c601dbed2b2cf237c7e31e"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-1.png",
+      "bytes": 259751,
+      "sha256": "4bcdf2d8a04bb3bdc18c3e032b2ac699b0023d5d0b5c46fd943f27957a352cce"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-2.png",
+      "bytes": 593217,
+      "sha256": "50a4ec725150867671d3cadf686642a04d076691102cde9a2cafdb4e539259eb"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-7.png",
+      "bytes": 226012,
+      "sha256": "6cccd6c56196f5d879a0ec2a5c5f68aab5794f7b3342a14f90890286fffc8eaa"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-20.png",
+      "bytes": 604956,
+      "sha256": "8fcb8ce9a12895b3bdec6330547107bcc56de96e57513c3372048ab99d3a9e3e"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-22.png",
+      "bytes": 410370,
+      "sha256": "331bba88d8c02d11eb56178b093ba5e03b51b3efceceadee4f9b79d0102b0d43"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-23.png",
+      "bytes": 504608,
+      "sha256": "07709ef5848cb6d5f61c5620045960d62dab422b0507bd6efaa06bd9f0495402"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-40.png",
+      "bytes": 356196,
+      "sha256": "11c5247704295e268c3567374e1ef225f1a03f46d8c67281b9b9fcc5f264372a"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-41.png",
+      "bytes": 461712,
+      "sha256": "f4f3c35ba360c01b42aca42a6d7e8ea5e4a783989049ebf32be17fbb164e5633"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-42.png",
+      "bytes": 431468,
+      "sha256": "be708260f2b876889ffd577f6db04d90e87a29f7382857c0255906b282b6b2c0"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-43.png",
+      "bytes": 561542,
+      "sha256": "6309bdbb037b50d5c22d6a3c9da827ba31c9bdf68121e8d5b55b81f185be9d25"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-44.png",
+      "bytes": 549189,
+      "sha256": "a1c7057fda65f5e1e70b856a60a33957338a2a435e52755afc50ef3ff81e975a"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-45.png",
+      "bytes": 564620,
+      "sha256": "7297bac23c7b646399c49c0b92f9e18be8574e95d58e3defcedf84aef45c7e38"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-46.png",
+      "bytes": 355248,
+      "sha256": "82c9882c3c09dd255f5921e5ec41920f58128a9ae33a837944e78472b4afb5b0"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-47.png",
+      "bytes": 480683,
+      "sha256": "d6f8a70f44807aa47e674ce0f41bc835405a072ca3b7bf1952298c598753edb8"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-48.png",
+      "bytes": 303478,
+      "sha256": "8510cad7a099dcc7b2ce7776dafcc6c7e4ae3ea536569410f86523c89a496032"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-49.png",
+      "bytes": 250437,
+      "sha256": "8b10687ceba33c0c46df74c848d0fcb623e89ea7c416c3bddbe3032fb7939f84"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-56.png",
+      "bytes": 373444,
+      "sha256": "5e9f2626f9fcad22f46e7524301b2d67d1b31f9eba89e4f8e1bd3f5d6c3f026b"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-57.png",
+      "bytes": 158995,
+      "sha256": "5733de0768078f4bc0491d7c185d886086413599933ab938a5c5f602ad477581"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-60.png",
+      "bytes": 389334,
+      "sha256": "6aade2659206dcef1bc9b07e1268380ec7e2a48755b375ef2818f9efbd1a6c11"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-65.png",
+      "bytes": 436447,
+      "sha256": "28aedc2afcbcd77bd384026e9526fd8fce99dbf1454f1d6cd3f45eb3715e7ea8"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-66.png",
+      "bytes": 567157,
+      "sha256": "bab997f0dd940e6becf617304fe145e86d0af50f070477964348bfdd6b530f50"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-68.png",
+      "bytes": 458688,
+      "sha256": "05a021b9969e6475e65b49a26dc6bc6e64a6a32bfc54e0b6c208135047f37b0e"
+    },
+    {
+      "url": "./manual-pages/grant-internal-combi-doc0122-rev31/page-69.png",
+      "bytes": 539596,
+      "sha256": "a29f550f257d8f0567ceef077325f44ecf43ed2c90bd43dad834fcbf818c38dc"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-1.png",
+      "bytes": 90639,
+      "sha256": "c9458b7743e84e2f1841ed996e490059dce2e46c2e57dae5de97103bc781e984"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-10.png",
+      "bytes": 300784,
+      "sha256": "133861d689db886461b2f5d5658d4b8fd58931dd212343a26b701a7212934550"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-14.png",
+      "bytes": 427814,
+      "sha256": "7524e8306d8d0959bfb0733d67526f84cdfa397765e333ceab714b88ebd063f7"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-15.png",
+      "bytes": 270029,
+      "sha256": "e1b7e1dae6470d5738a0b7801e1d5de8a73d23338eb11c6fe196d6331b8874cd"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-16.png",
+      "bytes": 262131,
+      "sha256": "afc3c6067b8955fa183762bbfbd64765166f3cdd1bb03397bd0da57bfef6f34a"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-17.png",
+      "bytes": 300294,
+      "sha256": "2bc01fe7e89ff11abf36d89c8f95214e726f28ef4e374950613ca29881f10864"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-19.png",
+      "bytes": 280045,
+      "sha256": "92d1166a8f026b2451580592fe94b842219acef3fa3bcdcff4ae41e4efb6d30c"
+    },
+    {
+      "url": "./manual-pages/riello-rdb22bx-20139038-3-201803/page-20.png",
+      "bytes": 223986,
+      "sha256": "c8556213f73b919c254766c5e84a1e60ae563f85a42275ea007831631aa00ad2"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-4.png",
+      "bytes": 423736,
+      "sha256": "63460bb067e8f932fa0834f4a0407f75bcf6104ec1ef2f6353779d030dee7f83"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-5.png",
+      "bytes": 376887,
+      "sha256": "491dfe1108ee2e9fab9ff4fe54ee1f62435f269802f16f686a570399aac51600"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-6.png",
+      "bytes": 245490,
+      "sha256": "c91be1b2b8d0ab89b3bab41964800371307d19bd25b624819504dac584f92da3"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-7.png",
+      "bytes": 297276,
+      "sha256": "0de3fe0d9f8a462e5cdbdcf61d419fa8bda6a2e479475f6f7b73c3d247fa2328"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-11.png",
+      "bytes": 328454,
+      "sha256": "37e379d84380838cbefabc1f39f7cc66fd64cf686b7d675cdcc08e1703d2f162"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-12.png",
+      "bytes": 289505,
+      "sha256": "3f1a8700374831b2ce814bbe47695955fc3ffcc7c37ac39178467473516ca91f"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-20.png",
+      "bytes": 367474,
+      "sha256": "ba5d8afc91e533adabf24dd3a90c6bcd2789e7f970461abefddeb8a109ce5a33"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-21.png",
+      "bytes": 266225,
+      "sha256": "58c7028ee60aaa9bc2940c61df037b1131ad3fc48bb9ba06ae49cd281d3e4e20"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-22.png",
+      "bytes": 280664,
+      "sha256": "386966103a5ec8ce0c901de46c72c23e67411ddb287e1e1e692eea66edbb3549"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-23.png",
+      "bytes": 463209,
+      "sha256": "7a467f21e57205b319874f693625f00e0def754ad3f6acbd542d72c6f26c890e"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-24.png",
+      "bytes": 307626,
+      "sha256": "3794ed08898ebf5bddec2fb9540f477b32b63d274e34e048d85c2f984e0d4572"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-25.png",
+      "bytes": 440649,
+      "sha256": "1f9a00526fe646ce428dcc6cb856833ee8fce187cdb2598aa911a4716164cf83"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-36.png",
+      "bytes": 264920,
+      "sha256": "c94886adbad247b0233633573dc8b9915aff913b257bfa1cb0d704f42928ea14"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-37.png",
+      "bytes": 443991,
+      "sha256": "45826febe5cd0c8ccc279cfd4cf0653b3b2bba529fe5bc088f93fc2c6b6eaf68"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-38.png",
+      "bytes": 388890,
+      "sha256": "cdfd883b208dbe1df60e145f97473e2100f5c1e6d47ce823bc0ed8048898c02e"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-39.png",
+      "bytes": 425779,
+      "sha256": "669f18b4fd493804183b67616320759cb16f705a18de628d9e43d087f5ce0735"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-40.png",
+      "bytes": 464105,
+      "sha256": "d463295dee4a27abf7aa706d7f33715e63b7bbadec4ccb3a56ebad2f2db1f002"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-41.png",
+      "bytes": 539662,
+      "sha256": "b74333394d1b68f80d14f5bd9654827024b21c16b7493d3fcb61d8fc8a45a071"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-42.png",
+      "bytes": 227774,
+      "sha256": "06d4577b7cf01e169184d31375e36018e869804457d96bdd92749fb72960a37e"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-43.png",
+      "bytes": 425465,
+      "sha256": "ea0e6d94e325fcec4d0191b764972a4a20f27a8b30fed3bb716c64b419b7dae5"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-44.png",
+      "bytes": 285923,
+      "sha256": "34ad7067a1b5575abc386fa90b5f75879edd585491c147d3fb66ab34a2b82937"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-45.png",
+      "bytes": 198778,
+      "sha256": "7d303355d10658bbd094f01e9b72fded860f36562ab38b1e6dd883c6178ca641"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-53.png",
+      "bytes": 344834,
+      "sha256": "95cdd38026b71c6543a05063ad0761e5a7688d69cbbf87ea7cddfddd51d835bc"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-58.png",
+      "bytes": 429583,
+      "sha256": "352c6a8f3a6e0e7817de57f0e0a8c55715a8d1fa4b110179b0d43659f9085020"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-59.png",
+      "bytes": 491347,
+      "sha256": "535952db5c98e71bdf9ee3e786fe9d33573b18a91983e337bca19e0ab1b690cf"
+    },
+    {
+      "url": "./manual-pages/grant-eco-external-doc0125-2022/page-60.png",
+      "bytes": 275979,
+      "sha256": "b6db421c8df4c5d619c74f110fef5909824deeef1e53571885418f849b40f50c"
     }
   ],
-  "totalBytes": 577530992
+  "totalBytes": 599182046
 }
