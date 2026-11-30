@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.11.29-r71-full-annual-gas-oil",
-  "preparedOn": "2026-11-29",
+  "appVersion": "2026.11.30-r72-full-annual-gas-oil",
+  "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
   "gasFires": 43,
@@ -6881,6 +6881,102 @@
       "newConditionalTasks": 10,
       "status": "complete",
       "sourceReference": "833786 GB44 official file; PDF imprint833786 GB43 11/2005 / R3",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-412-0010021220",
+      "gcNumber": "41-694-13",
+      "productNumber": "0010021220",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-415-0010021221",
+      "gcNumber": "41-694-14",
+      "productNumber": "0010021221",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-418-0010021222",
+      "gcNumber": "41-694-15",
+      "productNumber": "0010021222",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-424-0010021223",
+      "gcNumber": "41-694-16",
+      "productNumber": "0010021223",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-430-0010021224",
+      "gcNumber": "41-694-17",
+      "productNumber": "0010021224",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-plus-435-0010015674",
+      "gcNumber": "41-044-76",
+      "productNumber": "0010015674",
+      "fuel": "Natural Gas",
+      "servicingTasks": 31,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "0020238195_08 / 08 (date unavailable)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -37979,6 +38075,804 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-412-0010021220",
+      "model": "ecoTEC plus 412",
+      "gcNumber": "41-694-13",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-415-0010021221",
+      "model": "ecoTEC plus 415",
+      "gcNumber": "41-694-14",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-418-0010021222",
+      "model": "ecoTEC plus 418",
+      "gcNumber": "41-694-15",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-424-0010021223",
+      "model": "ecoTEC plus 424",
+      "gcNumber": "41-694-16",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-430-0010021224",
+      "model": "ecoTEC plus 430",
+      "gcNumber": "41-694-17",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-plus-435-0010015674",
+      "model": "ecoTEC plus 435",
+      "gcNumber": "41-044-76",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-4.png",
+          "sha256": "703a41fba599db257f7cb3c03fbd14f9a46af70034bb4f8c6003d63a94d43dfd",
+          "documentId": "vaillant-plus-ov",
+          "page": 4,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Electrical isolation, cooling and safe casing/trap requirements."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-16.png",
+          "sha256": "70a122b67b56907db6777951488e6bead37ae5c2548bdfb8a48277bf02ab51ff",
+          "documentId": "vaillant-plus-ov",
+          "page": 16,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own front-casing and one-side-only panel removal/refitting figures."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-24.png",
+          "sha256": "d7b5448a0e36fa337d8abe7de6d4178ae0b8dcb82dd8a5778c65360e6a42b37d",
+          "documentId": "vaillant-plus-ov",
+          "page": 24,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own installer access and operating controls; no cross-generation menu."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-25.png",
+          "sha256": "e51535f92df81a9d4242da3d02458ea4197af1ae0436914bb5aa4a73eab1a76a",
+          "documentId": "vaillant-plus-ov",
+          "page": 25,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Heating-water quality, aluminium compatibility and output/system-volume treatment table."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-26.png",
+          "sha256": "427ea41741b6b2f58574e87c191e32620507cced234727a2046e8ad03bdfb872",
+          "documentId": "vaillant-plus-ov",
+          "page": 26,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap filling/float and initial operating provisions; follow the exact applicable subsection."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-27.png",
+          "sha256": "74e67343b307da2da960a168ed59a24e210ef5261a345f56ed35cd454a0cb3fa",
+          "documentId": "vaillant-plus-ov",
+          "page": 27,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own filling and gas-rate procedure; casing fitted and other appliances off for gas rate."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-28.png",
+          "sha256": "49e8d8977541786bcdeed839d1a7a208debc91ffceb61ab9941e7e1043319719",
+          "documentId": "vaillant-plus-ov",
+          "page": 28,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own H-gas rate table, inlet pressure test point and distinct operating/closure conditions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-29.png",
+          "sha256": "3f7ccd654e79f821a9b1725ee818a6660b802043bc44383d2c66ebb6f3a7c1a2",
+          "documentId": "vaillant-plus-ov",
+          "page": 29,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own full-load checking table, analysis point, leak checks and heating functional test."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-30.png",
+          "sha256": "90c11f1d64f178438b4ea5061036b8582d5739622037546be8130d75303dfe2a",
+          "documentId": "vaillant-plus-ov",
+          "page": 30,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "User handover and documentation requirements; anti-cycling tables are not annual adjustment instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-31.png",
+          "sha256": "efcac363595ebb444d5f429c398c7512b5c8733f5b615e4e7fa20bc6ce73d6cb",
+          "documentId": "vaillant-plus-ov",
+          "page": 31,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air removal start and separate combustion checking/setting procedures; retain each context."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-32.png",
+          "sha256": "2f0800509bead53d4a9c30b450b09f5929c8810445631885d121fa3cfbd19b02",
+          "documentId": "vaillant-plus-ov",
+          "page": 32,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own gas-air/burner removal diagrams, exchanger and electrode service illustrations."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-33.png",
+          "sha256": "b8c5a281f2e12f7f374b9fb73879bf84176aabbb65c017dbadea7d478bf7e246",
+          "documentId": "vaillant-plus-ov",
+          "page": 33,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Own trap/float, burner refit, draining, final checks and fault-memory instructions."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-36.png",
+          "sha256": "cedb51d20d3fa199470fd644434a5d7d0d94a10a9d36f9dc19ea0f9aa46ecfde",
+          "documentId": "vaillant-plus-ov",
+          "page": 36,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Manufacturer annual and periodic inspection/service requirements, Appendix A1–27."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-37.png",
+          "sha256": "eb2b6624b37d56428df87eaa3455f87d0e36a254f2d53b8b8a8f5654410b6207",
+          "documentId": "vaillant-plus-ov",
+          "page": 37,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Annual restoration/completion rows28–33 and own installer test-programme overview."
+        },
+        {
+          "asset": "manual-pages/vaillant-plus-ov-0020238195-08/page-51.png",
+          "sha256": "12f0d7479c7db85f59f3681b3ef6a80dc3e5a47ee1bdd1c83e8addc2b0d1463c",
+          "documentId": "vaillant-plus-ov",
+          "page": 51,
+          "sourceSHA256": "80baeb52907eff7b87344af14627c185a625cc89efa25544ccc570935056827e",
+          "caption": "Original commissioning flowchart: analyser setup, flue integrity, MAX/MIN and no-commission outcomes; distinct from tighter annual checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -38168,7 +39062,8 @@
     "Expands 3 exact-model annual guides from 0 to 96 tasks, with 779 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 84 tasks, with 813 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 15 exact-model annual guides from 140 to 363 tasks, with 866 total original source-page images. 15 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 15 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1710 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
