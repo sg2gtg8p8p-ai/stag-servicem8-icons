@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r77-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r78-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7233,6 +7233,38 @@
       "newConditionalTasks": 4,
       "status": "complete",
       "sourceReference": "221893B.04.02",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-boilerhouse-15-26-1bdc6cf1",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Oil",
+      "servicingTasks": 30,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0128 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-boilerhouse-26-46-df695d07",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Oil",
+      "servicingTasks": 30,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0128 Rev2.0 July2022",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -41129,6 +41161,352 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-boilerhouse-15-26-1bdc6cf1",
+      "model": "Vortex Boilerhouse 15/26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 2,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "87399df31b356347d72585c26b59461885963e6ed0a914ff1a15c8825e26ac09",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-2.png",
+          "caption": "UK DOC0128 Rev2.0 July2022: match the Boilerhouse appliance and fitted burner before selecting an output branch."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 7,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "d8684bd6903427004ab7fb855173dffb30d4c123eb0596a85cb58b54beefad02",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-7.png",
+          "caption": "Table2-2: use only this guide’s exact15/26 or26/46 RDB2.2 BX kerosene/output row. The46/70 RDB3.2 row is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 12,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "5123c86219582b3ee8e24c501595b0948412bb56b1eedfde1ae658dacb552c4f",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-12.png",
+          "caption": "Own pump Fig3-5: pressure gauge port4 and adjustment5; confirm the actual pump and connections. Oil-supply conversion is not an annual task."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 13,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "439351be31878951350bdd2fe63cc4e05c67fcf0928570d3e2e532a575956229",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-13.png",
+          "caption": "UPPER Fig3-6 RDB2.2 BX only: burner mounting, pressure adjustment6 and gauge extension7. LOWER RDB3.2 figure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 18,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "7c42f94b9cc486177c717482889bd7f21da4cc63b2bcfd36a5cfa02b525f0452",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-18.png",
+          "caption": "Small-model thermostat-phial pockets and retention:15/26 side pockets or26/46 flow-pipe pockets. The46/70 pipe connection is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 20,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "e29429d2d4743de607ea6de7306d897324bc07da86cbe4d6c8fb480f01d200b6",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-20.png",
+          "caption": "Own float condensate trap, removable float/bowl and actual overflow-cap branch. No borrowed refill volume."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 21,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "fa2d7fa4d7b7c73f8d5e22f5ee6f4f156d209bd1c66b65214a28b88d983eb426",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-21.png",
+          "caption": "Conditional external sealed-system arrangement and vessel/gauge/relief connections; do not assume integral boiler components."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 22,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "bb80f334f288774c701db150d4eb1dfbdb82b9aacedbe8ef11704eca85540303",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-22.png",
+          "caption": "Own sealed-system cold filling, vessel-charge and pressure-relief test method; select the actual system branch."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 36,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "b594f64771c9cdd8fbae8e30f72e12b4961c0bd202ae1b0522082d599e9517cf",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-36.png",
+          "caption": "Pre-commissioning access, heavy cleaning door, vertical turbulator ends, phial checks and water/air prerequisites."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 37,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "c171fdaad5d9cdb6e6c68c2703741e1ad0bd08bdebfbb3b5cf294826dc5956c0",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-37.png",
+          "caption": "RDB2.2 BX head, nozzle/diffuser access and model-specific electrode Fig10-6 ONLY."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 38,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "68838eb1fc3d1d3daedf7d26907fd9ca5d7ce90fd269af74995c3591bd51eea6",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-38.png",
+          "caption": "LEFT RDB2.2 BX diffuser-distance gauge and adjustment ONLY. RIGHT RDB3.2 procedure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 39,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "2c48ac097f7174b20f42263976f1eec3a61204d0dea931791b376eb3cfebee5a",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-39.png",
+          "caption": "RIGHT small-model air-adjuster disc positioning ONLY. LEFT RDB3.2 head setting is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 40,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "483adf8a9e149038fa3fb1eb87e0149be87cbdb04032ba1554dcbee5d8897c1b",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-40.png",
+          "caption": "Own commissioning, oil priming, measured pressure, smoke/CO2 correction and separate flue temperature test points."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 41,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "e86637184cd88ba5ffdb37a7b23742fc36bcf342b64309ab946d08586606420c",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-41.png",
+          "caption": "Own final checks, controls, service records, handover and shutdown/frost precautions."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 42,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "b7a0a32d59b956790d988f156a84ea4aac62593afb22283208b44d5a44c28bbb",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-42.png",
+          "caption": "Annual initial checks, safe isolation, fuel hoses, boiler cleaning, condensate drain and trap."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 43,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "46819504e0af3b61a727420226f1ffd416dc54a9652c07a307a71d0fe509065f",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-43.png",
+          "caption": "Fig11-1 for15/26 or Fig11-2 for26/46 ONLY. Fig11-3 large46/70 baffles are excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 44,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "c81c570829cd78635038ddb248383f60208c43bef2503131a2bd527ce10ea5b3",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-44.png",
+          "caption": "Annual small RDB2.2 BX nozzle renewal, electrode restoration and measured diffuser-distance method."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 45,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "a73747da9c481524ec028fe545a786c3efb8eeb970dd530c09edb5577c0b2e06",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-45.png",
+          "caption": "RIGHT all-model photocell, air inlet/fan housing, pump-filter and recommissioning instructions ONLY. LEFT RDB3.2 head procedure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 46,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "d33c0b3df0fbcecf8831018b237fdd30e32130293043022e08f3cd901e777db9",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-46.png",
+          "caption": "RDB2.2 BX component illustration: match actual pressure adjuster6, gauge extension7, air control2 and other fitted connections."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 57,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "eb760a0a37b6273ebe9ba435d0f1b12a3b6ae49e82c601dbed2b2cf237c7e31e",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-57.png",
+          "caption": "Work precautions for insulation dust, sealants and oil: handling, gloves, eye/face protection and hygiene."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-boilerhouse-26-46-df695d07",
+      "model": "Vortex Boilerhouse 26/46",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 2,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "87399df31b356347d72585c26b59461885963e6ed0a914ff1a15c8825e26ac09",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-2.png",
+          "caption": "UK DOC0128 Rev2.0 July2022: match the Boilerhouse appliance and fitted burner before selecting an output branch."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 7,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "d8684bd6903427004ab7fb855173dffb30d4c123eb0596a85cb58b54beefad02",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-7.png",
+          "caption": "Table2-2: use only this guide’s exact15/26 or26/46 RDB2.2 BX kerosene/output row. The46/70 RDB3.2 row is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 12,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "5123c86219582b3ee8e24c501595b0948412bb56b1eedfde1ae658dacb552c4f",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-12.png",
+          "caption": "Own pump Fig3-5: pressure gauge port4 and adjustment5; confirm the actual pump and connections. Oil-supply conversion is not an annual task."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 13,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "439351be31878951350bdd2fe63cc4e05c67fcf0928570d3e2e532a575956229",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-13.png",
+          "caption": "UPPER Fig3-6 RDB2.2 BX only: burner mounting, pressure adjustment6 and gauge extension7. LOWER RDB3.2 figure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 18,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "7c42f94b9cc486177c717482889bd7f21da4cc63b2bcfd36a5cfa02b525f0452",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-18.png",
+          "caption": "Small-model thermostat-phial pockets and retention:15/26 side pockets or26/46 flow-pipe pockets. The46/70 pipe connection is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 20,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "e29429d2d4743de607ea6de7306d897324bc07da86cbe4d6c8fb480f01d200b6",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-20.png",
+          "caption": "Own float condensate trap, removable float/bowl and actual overflow-cap branch. No borrowed refill volume."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 21,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "fa2d7fa4d7b7c73f8d5e22f5ee6f4f156d209bd1c66b65214a28b88d983eb426",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-21.png",
+          "caption": "Conditional external sealed-system arrangement and vessel/gauge/relief connections; do not assume integral boiler components."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 22,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "bb80f334f288774c701db150d4eb1dfbdb82b9aacedbe8ef11704eca85540303",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-22.png",
+          "caption": "Own sealed-system cold filling, vessel-charge and pressure-relief test method; select the actual system branch."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 36,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "b594f64771c9cdd8fbae8e30f72e12b4961c0bd202ae1b0522082d599e9517cf",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-36.png",
+          "caption": "Pre-commissioning access, heavy cleaning door, vertical turbulator ends, phial checks and water/air prerequisites."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 37,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "c171fdaad5d9cdb6e6c68c2703741e1ad0bd08bdebfbb3b5cf294826dc5956c0",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-37.png",
+          "caption": "RDB2.2 BX head, nozzle/diffuser access and model-specific electrode Fig10-6 ONLY."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 38,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "68838eb1fc3d1d3daedf7d26907fd9ca5d7ce90fd269af74995c3591bd51eea6",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-38.png",
+          "caption": "LEFT RDB2.2 BX diffuser-distance gauge and adjustment ONLY. RIGHT RDB3.2 procedure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 39,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "2c48ac097f7174b20f42263976f1eec3a61204d0dea931791b376eb3cfebee5a",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-39.png",
+          "caption": "RIGHT small-model air-adjuster disc positioning ONLY. LEFT RDB3.2 head setting is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 40,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "483adf8a9e149038fa3fb1eb87e0149be87cbdb04032ba1554dcbee5d8897c1b",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-40.png",
+          "caption": "Own commissioning, oil priming, measured pressure, smoke/CO2 correction and separate flue temperature test points."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 41,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "e86637184cd88ba5ffdb37a7b23742fc36bcf342b64309ab946d08586606420c",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-41.png",
+          "caption": "Own final checks, controls, service records, handover and shutdown/frost precautions."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 42,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "b7a0a32d59b956790d988f156a84ea4aac62593afb22283208b44d5a44c28bbb",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-42.png",
+          "caption": "Annual initial checks, safe isolation, fuel hoses, boiler cleaning, condensate drain and trap."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 43,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "46819504e0af3b61a727420226f1ffd416dc54a9652c07a307a71d0fe509065f",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-43.png",
+          "caption": "Fig11-1 for15/26 or Fig11-2 for26/46 ONLY. Fig11-3 large46/70 baffles are excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 44,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "c81c570829cd78635038ddb248383f60208c43bef2503131a2bd527ce10ea5b3",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-44.png",
+          "caption": "Annual small RDB2.2 BX nozzle renewal, electrode restoration and measured diffuser-distance method."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 45,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "a73747da9c481524ec028fe545a786c3efb8eeb970dd530c09edb5577c0b2e06",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-45.png",
+          "caption": "RIGHT all-model photocell, air inlet/fan housing, pump-filter and recommissioning instructions ONLY. LEFT RDB3.2 head procedure is excluded."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 46,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "d33c0b3df0fbcecf8831018b237fdd30e32130293043022e08f3cd901e777db9",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-46.png",
+          "caption": "RDB2.2 BX component illustration: match actual pressure adjuster6, gauge extension7, air control2 and other fitted connections."
+        },
+        {
+          "documentId": "grant-boilerhouse-doc0128-rev2-2022",
+          "page": 57,
+          "sourceSHA256": "649cf4f6ed91a4dd51fbac6b551cec224c78acd01ba351f255979cd4e1875129",
+          "sha256": "eb760a0a37b6273ebe9ba435d0f1b12a3b6ae49e82c601dbed2b2cf237c7e31e",
+          "asset": "manual-pages/grant-boilerhouse-doc0128-rev2-2022/page-57.png",
+          "caption": "Work precautions for insulation dust, sealants and oil: handling, gloves, eye/face protection and hygiene."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -41324,7 +41702,8 @@
     "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 2 exact-model annual guides from 0 to 60 tasks, with 1025 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
