@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r75-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r76-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7137,6 +7137,54 @@
       "newConditionalTasks": 7,
       "status": "complete",
       "sourceReference": "Part No.1.038436—D352;0615/D352",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-greenstar-heatslave-ii-external-combi-12-18-7731600263",
+      "gcNumber": null,
+      "productNumber": "7731600263",
+      "fuel": "Oil",
+      "servicingTasks": 38,
+      "previousServicingTasks": 25,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "6721843980 (2022/01); external2022+ only",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-greenstar-heatslave-ii-external-combi-18-25-7731600264",
+      "gcNumber": null,
+      "productNumber": "7731600264",
+      "fuel": "Oil",
+      "servicingTasks": 38,
+      "previousServicingTasks": 25,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "6721843980 (2022/01); external2022+ only",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-greenstar-heatslave-ii-external-combi-25-32-7731600265",
+      "gcNumber": null,
+      "productNumber": "7731600265",
+      "fuel": "Oil",
+      "servicingTasks": 38,
+      "previousServicingTasks": 25,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "6721843980 (2022/01); external2022+ only",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -40235,6 +40283,453 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-greenstar-heatslave-ii-external-combi-12-18-7731600263",
+      "model": "Greenstar Heatslave II External combi 12/18",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 17,
+      "images": [
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 5,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "79e442207702c03614d3f819eecd0ebef3343ff435d34a68686e65fae3e5a8bb",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-5.png",
+          "caption": "Original External2022+ technical data; apply only the exact model and configured output."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 7,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "e5327c765972f6bb5c7b1874fc2d55343c5e0c5ee709fa80209e9e67481833ef",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-7.png",
+          "caption": "Original External component layout; use the matching actual fitted arrangement with the page8 legend."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 8,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "530c0a9becbc4385d67c365e3f7adc4aa21618e5b4d1d8acfabb4a1a0afac04c",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-8.png",
+          "caption": "Left-column component legend only: CH pressure-relief valve5/45 is distinct from DHW valve38. Adjacent installation-flushing text is not a routine annual drain/flush instruction."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 14,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "be2e99be53570d7c641a62f9db697ce8d6c2bb61a18aa79bd722d77d53da5d66",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-14.png",
+          "caption": "Section4.5 and Fig.15 only: pressure-relief discharge routing and safe outlet. Other flue-clearance diagrams are installation context."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 33,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "5a6b29e1ce579b2ee9b285caf351503d672f000adc31b5852960d84443cd8153",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-33.png",
+          "caption": "Original vessel Schrader valve, system-dependent charge table and controlled no-demand diverter/filling prerequisites."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 34,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "a6500f6ce9cffe9868371215fa464d4ad14a7b8a5931ba4bdd593b8fec74543e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-34.png",
+          "caption": "Actual water/pump venting and oil-supply priming, Fig.59: bleed/gauge port1, vacuum2 and pressure adjuster3."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 35,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "c0f3402a2b9849ea32a49766ec64b0dcb5faa6ca0539f5ace2866dd73059ddb7",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-35.png",
+          "caption": "Own actual burner/configured-output table and head-setting geometry; do not substitute another model, nozzle, output or burner generation."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 36,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "26651cef1503b30b0fcb2473d18d23ac897d00d5c05a556bbbbda535d18c64cc",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-36.png",
+          "caption": "Original boiler ON/OFF and CH/DHW temperature controls; restore the actual user settings after tests."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 37,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "36f9f94825e156e799e0490ecbcbc6ce08dfdba89e63ecb2ed34cf81a0db0264",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-37.png",
+          "caption": "Original External service-menu selection and safe control context; only documented functions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 38,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "03a13128afabbf1addb3cde40f843e3e7ba46d77ceba4863d2997f779c1c893e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-38.png",
+          "caption": "Original External documented service options; no unused test option, linked control or inferred diagnostic repair."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 39,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ec012e411504575caa4e30a2bf36ccdba4d81fd3277458da2fd6a68feafc55c5",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-39.png",
+          "caption": "Own measured oil-pressure, smoke, CO2 and flue-temperature commissioning checks, identified air-shutter adjustment and gauge/plug/leak restoration."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 40,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "6ae48f68c380ed6ac3e1343ffe0e21c64f5917db8c7e73c342c984e55fedf711",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-40.png",
+          "caption": "Original annual inhibitor/pH checks and actual primary/secondary/heat-bank drain and vent points, Figs.77–78."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 41,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ae71996ba59789ef1fe3284f646f28cfe7c10297ef3bd540f68d593d924f1278",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-41.png",
+          "caption": "Left-column closure and handover only: compressed top seal, corner screws and keyed front-panel latches; right-column guarantee terms are not service instructions."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 42,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "41af8133c6597a426335b0f7e65b910c9fd2f0698096501d7dc55de5a1ff18bd",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-42.png",
+          "caption": "Own annual isolation/access, vessel/support-bracket movement, fan/air path and nozzle removal; external230V/weather precautions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 43,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "54195fdaf2cef797b9aaf55397065abffe35996912e4d4d03cb63f8a563c9a18",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-43.png",
+          "caption": "Original electrode views, pump-filter/hose service, secondary exchanger and500ml trap fill/discharge check."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 44,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "9fe39ed93941193e375fd88f9cdc1776af0cbf3be4b98e03f25b33837820a420",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-44.png",
+          "caption": "Exact model-specific primary baffles, door seal, fire-valve sensor and burner-restoration scope."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 45,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "3d3d67d5f5940c39bdbd07bdb07c443fa934c42ce783fd1f3a1669bd1dfbab0d",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-45.png",
+          "caption": "Own level burner/O-ring, safe hose routing, duct/lead/vessel restoration and post-service combustion/gauge closure sequence."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-greenstar-heatslave-ii-external-combi-18-25-7731600264",
+      "model": "Greenstar Heatslave II External combi 18/25",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 17,
+      "images": [
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 5,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "79e442207702c03614d3f819eecd0ebef3343ff435d34a68686e65fae3e5a8bb",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-5.png",
+          "caption": "Original External2022+ technical data; apply only the exact model and configured output."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 7,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "e5327c765972f6bb5c7b1874fc2d55343c5e0c5ee709fa80209e9e67481833ef",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-7.png",
+          "caption": "Original External component layout; use the matching actual fitted arrangement with the page8 legend."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 8,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "530c0a9becbc4385d67c365e3f7adc4aa21618e5b4d1d8acfabb4a1a0afac04c",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-8.png",
+          "caption": "Left-column component legend only: CH pressure-relief valve5/45 is distinct from DHW valve38. Adjacent installation-flushing text is not a routine annual drain/flush instruction."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 14,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "be2e99be53570d7c641a62f9db697ce8d6c2bb61a18aa79bd722d77d53da5d66",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-14.png",
+          "caption": "Section4.5 and Fig.15 only: pressure-relief discharge routing and safe outlet. Other flue-clearance diagrams are installation context."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 33,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "5a6b29e1ce579b2ee9b285caf351503d672f000adc31b5852960d84443cd8153",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-33.png",
+          "caption": "Original vessel Schrader valve, system-dependent charge table and controlled no-demand diverter/filling prerequisites."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 34,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "a6500f6ce9cffe9868371215fa464d4ad14a7b8a5931ba4bdd593b8fec74543e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-34.png",
+          "caption": "Actual water/pump venting and oil-supply priming, Fig.59: bleed/gauge port1, vacuum2 and pressure adjuster3."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 35,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "c0f3402a2b9849ea32a49766ec64b0dcb5faa6ca0539f5ace2866dd73059ddb7",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-35.png",
+          "caption": "Own actual burner/configured-output table and head-setting geometry; do not substitute another model, nozzle, output or burner generation."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 36,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "26651cef1503b30b0fcb2473d18d23ac897d00d5c05a556bbbbda535d18c64cc",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-36.png",
+          "caption": "Original boiler ON/OFF and CH/DHW temperature controls; restore the actual user settings after tests."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 37,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "36f9f94825e156e799e0490ecbcbc6ce08dfdba89e63ecb2ed34cf81a0db0264",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-37.png",
+          "caption": "Original External service-menu selection and safe control context; only documented functions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 38,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "03a13128afabbf1addb3cde40f843e3e7ba46d77ceba4863d2997f779c1c893e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-38.png",
+          "caption": "Original External documented service options; no unused test option, linked control or inferred diagnostic repair."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 39,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ec012e411504575caa4e30a2bf36ccdba4d81fd3277458da2fd6a68feafc55c5",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-39.png",
+          "caption": "Own measured oil-pressure, smoke, CO2 and flue-temperature commissioning checks, identified air-shutter adjustment and gauge/plug/leak restoration."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 40,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "6ae48f68c380ed6ac3e1343ffe0e21c64f5917db8c7e73c342c984e55fedf711",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-40.png",
+          "caption": "Original annual inhibitor/pH checks and actual primary/secondary/heat-bank drain and vent points, Figs.77–78."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 41,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ae71996ba59789ef1fe3284f646f28cfe7c10297ef3bd540f68d593d924f1278",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-41.png",
+          "caption": "Left-column closure and handover only: compressed top seal, corner screws and keyed front-panel latches; right-column guarantee terms are not service instructions."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 42,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "41af8133c6597a426335b0f7e65b910c9fd2f0698096501d7dc55de5a1ff18bd",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-42.png",
+          "caption": "Own annual isolation/access, vessel/support-bracket movement, fan/air path and nozzle removal; external230V/weather precautions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 43,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "54195fdaf2cef797b9aaf55397065abffe35996912e4d4d03cb63f8a563c9a18",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-43.png",
+          "caption": "Original electrode views, pump-filter/hose service, secondary exchanger and500ml trap fill/discharge check."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 44,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "9fe39ed93941193e375fd88f9cdc1776af0cbf3be4b98e03f25b33837820a420",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-44.png",
+          "caption": "Exact model-specific primary baffles, door seal, fire-valve sensor and burner-restoration scope."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 45,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "3d3d67d5f5940c39bdbd07bdb07c443fa934c42ce783fd1f3a1669bd1dfbab0d",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-45.png",
+          "caption": "Own level burner/O-ring, safe hose routing, duct/lead/vessel restoration and post-service combustion/gauge closure sequence."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-greenstar-heatslave-ii-external-combi-25-32-7731600265",
+      "model": "Greenstar Heatslave II External combi 25/32",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 17,
+      "images": [
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 5,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "79e442207702c03614d3f819eecd0ebef3343ff435d34a68686e65fae3e5a8bb",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-5.png",
+          "caption": "Original External2022+ technical data; apply only the exact model and configured output."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 7,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "e5327c765972f6bb5c7b1874fc2d55343c5e0c5ee709fa80209e9e67481833ef",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-7.png",
+          "caption": "Original External component layout; use the matching actual fitted arrangement with the page8 legend."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 8,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "530c0a9becbc4385d67c365e3f7adc4aa21618e5b4d1d8acfabb4a1a0afac04c",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-8.png",
+          "caption": "Left-column component legend only: CH pressure-relief valve5/45 is distinct from DHW valve38. Adjacent installation-flushing text is not a routine annual drain/flush instruction."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 14,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "be2e99be53570d7c641a62f9db697ce8d6c2bb61a18aa79bd722d77d53da5d66",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-14.png",
+          "caption": "Section4.5 and Fig.15 only: pressure-relief discharge routing and safe outlet. Other flue-clearance diagrams are installation context."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 33,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "5a6b29e1ce579b2ee9b285caf351503d672f000adc31b5852960d84443cd8153",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-33.png",
+          "caption": "Original vessel Schrader valve, system-dependent charge table and controlled no-demand diverter/filling prerequisites."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 34,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "a6500f6ce9cffe9868371215fa464d4ad14a7b8a5931ba4bdd593b8fec74543e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-34.png",
+          "caption": "Actual water/pump venting and oil-supply priming, Fig.59: bleed/gauge port1, vacuum2 and pressure adjuster3."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 35,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "c0f3402a2b9849ea32a49766ec64b0dcb5faa6ca0539f5ace2866dd73059ddb7",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-35.png",
+          "caption": "Own actual burner/configured-output table and head-setting geometry; do not substitute another model, nozzle, output or burner generation."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 36,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "26651cef1503b30b0fcb2473d18d23ac897d00d5c05a556bbbbda535d18c64cc",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-36.png",
+          "caption": "Original boiler ON/OFF and CH/DHW temperature controls; restore the actual user settings after tests."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 37,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "36f9f94825e156e799e0490ecbcbc6ce08dfdba89e63ecb2ed34cf81a0db0264",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-37.png",
+          "caption": "Original External service-menu selection and safe control context; only documented functions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 38,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "03a13128afabbf1addb3cde40f843e3e7ba46d77ceba4863d2997f779c1c893e",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-38.png",
+          "caption": "Original External documented service options; no unused test option, linked control or inferred diagnostic repair."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 39,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ec012e411504575caa4e30a2bf36ccdba4d81fd3277458da2fd6a68feafc55c5",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-39.png",
+          "caption": "Own measured oil-pressure, smoke, CO2 and flue-temperature commissioning checks, identified air-shutter adjustment and gauge/plug/leak restoration."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 40,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "6ae48f68c380ed6ac3e1343ffe0e21c64f5917db8c7e73c342c984e55fedf711",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-40.png",
+          "caption": "Original annual inhibitor/pH checks and actual primary/secondary/heat-bank drain and vent points, Figs.77–78."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 41,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "ae71996ba59789ef1fe3284f646f28cfe7c10297ef3bd540f68d593d924f1278",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-41.png",
+          "caption": "Left-column closure and handover only: compressed top seal, corner screws and keyed front-panel latches; right-column guarantee terms are not service instructions."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 42,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "41af8133c6597a426335b0f7e65b910c9fd2f0698096501d7dc55de5a1ff18bd",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-42.png",
+          "caption": "Own annual isolation/access, vessel/support-bracket movement, fan/air path and nozzle removal; external230V/weather precautions apply."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 43,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "54195fdaf2cef797b9aaf55397065abffe35996912e4d4d03cb63f8a563c9a18",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-43.png",
+          "caption": "Original electrode views, pump-filter/hose service, secondary exchanger and500ml trap fill/discharge check."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 44,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "9fe39ed93941193e375fd88f9cdc1776af0cbf3be4b98e03f25b33837820a420",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-44.png",
+          "caption": "Exact model-specific primary baffles, door seal, fire-valve sensor and burner-restoration scope."
+        },
+        {
+          "documentId": "worcester-heatslave-ii-external-6721843980-202201",
+          "page": 45,
+          "sourceSHA256": "08b807bfa6954ebb32f199c5babd91ab21c0876dcb7849f2962fa58c04ea63f7",
+          "sha256": "3d3d67d5f5940c39bdbd07bdb07c443fa934c42ce783fd1f3a1669bd1dfbab0d",
+          "asset": "manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-45.png",
+          "caption": "Own level burner/O-ring, safe hose routing, duct/lead/vessel restoration and post-service combustion/gauge closure sequence."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -40428,7 +40923,8 @@
     "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

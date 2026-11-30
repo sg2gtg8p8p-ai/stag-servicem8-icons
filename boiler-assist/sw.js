@@ -1,6 +1,6 @@
 'use strict';
-const EXPECTED_BUILD_ID='a6e451c29bf91577';
-const EXPECTED_MANIFEST_SHA256='f326d2e2da190c1838367c84100e78f6a75bc83e39ab7eae7e7f05e5009e6931';
+const EXPECTED_BUILD_ID='2e0e999ed460b27d';
+const EXPECTED_MANIFEST_SHA256='bae4c9e64d6b1989cd4c6db7690a7a8ff7038eef4449048b8369cbf8dcd8bfb7';
 const OWNER='stag-boiler-assist-offline-v1:';
 const digest=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');
 const base=new URL(self.registration.scope),url=name=>new URL(name,base).href;

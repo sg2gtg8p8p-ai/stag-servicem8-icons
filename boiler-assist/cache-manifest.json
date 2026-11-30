@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "a6e451c29bf91577",
+  "buildId": "2e0e999ed460b27d",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r75-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r76-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14540537,
-      "sha256": "c853c8f271aa8dffaff4cea53efd261e9b5533aec6873690f41ecd51721e937b"
+      "bytes": 14571985,
+      "sha256": "04e7b4fcd67dbd470575f7e9c224940e49c26b25f5b73f89baeed68c36ff8ca5"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "456b3ee0ef073567357d8353fe2f487278e3b3c559b1d576adb9414498032aaa"
+      "sha256": "ec1acd8b2f483dc01fe4279cf2863107eb6d9ea55f6f7fd4591717567a3406a4"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "583853cdcb84fd883be8adaf97c40459c6e74916ab9d72d13465c136af1a578d"
+      "sha256": "18925c7228bd5f16ab65a447bc16c037eb2de280da68d49b825430740d1bdb4d"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2321326,
-      "sha256": "de1a2090df9ae19f76106121044a86302d584ea2a2ba3774ef15572a49983b14"
+      "bytes": 2353274,
+      "sha256": "ddd34317d10f04bd77fdba0e738fe1e72e175161be9798946236d92a9a829a1d"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1803176,
-      "sha256": "ed077b2ae0b3d9bed019956192a1f44f4cd78b021351d7f80f30c2b44f8318f2"
+      "bytes": 1832015,
+      "sha256": "3f2e2fa0d6a4c0401b572753c7418a6eae99033651dd27e6c10ff2fdd9e619f4"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7289,7 +7289,92 @@
       "url": "./manual-pages/alpha-cdr-d352-0615/page-47.png",
       "bytes": 321644,
       "sha256": "fb4f17b2d6539fa38fb69a8001816e96e5cd618926aed92a2c1482cd060698cc"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-5.png",
+      "bytes": 341355,
+      "sha256": "79e442207702c03614d3f819eecd0ebef3343ff435d34a68686e65fae3e5a8bb"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-7.png",
+      "bytes": 599935,
+      "sha256": "e5327c765972f6bb5c7b1874fc2d55343c5e0c5ee709fa80209e9e67481833ef"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-8.png",
+      "bytes": 433698,
+      "sha256": "530c0a9becbc4385d67c365e3f7adc4aa21618e5b4d1d8acfabb4a1a0afac04c"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-14.png",
+      "bytes": 316010,
+      "sha256": "be2e99be53570d7c641a62f9db697ce8d6c2bb61a18aa79bd722d77d53da5d66"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-33.png",
+      "bytes": 481575,
+      "sha256": "5a6b29e1ce579b2ee9b285caf351503d672f000adc31b5852960d84443cd8153"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-34.png",
+      "bytes": 531804,
+      "sha256": "a6500f6ce9cffe9868371215fa464d4ad14a7b8a5931ba4bdd593b8fec74543e"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-35.png",
+      "bytes": 510379,
+      "sha256": "c0f3402a2b9849ea32a49766ec64b0dcb5faa6ca0539f5ace2866dd73059ddb7"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-36.png",
+      "bytes": 448348,
+      "sha256": "26651cef1503b30b0fcb2473d18d23ac897d00d5c05a556bbbbda535d18c64cc"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-37.png",
+      "bytes": 208869,
+      "sha256": "36f9f94825e156e799e0490ecbcbc6ce08dfdba89e63ecb2ed34cf81a0db0264"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-38.png",
+      "bytes": 239602,
+      "sha256": "03a13128afabbf1addb3cde40f843e3e7ba46d77ceba4863d2997f779c1c893e"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-39.png",
+      "bytes": 150182,
+      "sha256": "ec012e411504575caa4e30a2bf36ccdba4d81fd3277458da2fd6a68feafc55c5"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-40.png",
+      "bytes": 412506,
+      "sha256": "6ae48f68c380ed6ac3e1343ffe0e21c64f5917db8c7e73c342c984e55fedf711"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-41.png",
+      "bytes": 413747,
+      "sha256": "ae71996ba59789ef1fe3284f646f28cfe7c10297ef3bd540f68d593d924f1278"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-42.png",
+      "bytes": 419302,
+      "sha256": "41af8133c6597a426335b0f7e65b910c9fd2f0698096501d7dc55de5a1ff18bd"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-43.png",
+      "bytes": 345736,
+      "sha256": "54195fdaf2cef797b9aaf55397065abffe35996912e4d4d03cb63f8a563c9a18"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-44.png",
+      "bytes": 346522,
+      "sha256": "9fe39ed93941193e375fd88f9cdc1776af0cbf3be4b98e03f25b33837820a420"
+    },
+    {
+      "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-45.png",
+      "bytes": 315610,
+      "sha256": "3d3d67d5f5940c39bdbd07bdb07c443fa934c42ce783fd1f3a1669bd1dfbab0d"
     }
   ],
-  "totalBytes": 551778947
+  "totalBytes": 558386362
 }
