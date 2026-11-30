@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "2e0e999ed460b27d",
+  "buildId": "3896d3a29e6de2d2",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r76-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r77-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14571985,
-      "sha256": "04e7b4fcd67dbd470575f7e9c224940e49c26b25f5b73f89baeed68c36ff8ca5"
+      "bytes": 14611257,
+      "sha256": "ab7a6f34c7f0bf978fdaf9853e613cad7ea0b994333ea35e3d8a1f96afe04f4c"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "ec1acd8b2f483dc01fe4279cf2863107eb6d9ea55f6f7fd4591717567a3406a4"
+      "sha256": "36c615978fcf089cc2a7b5deea41e567230d94e8cea6f07a26643e4e7937f8df"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "18925c7228bd5f16ab65a447bc16c037eb2de280da68d49b825430740d1bdb4d"
+      "sha256": "5ec803032e52cd642dde1c5a299f2981fa0f15cc22aa8ee5374809ed99acea92"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2353274,
-      "sha256": "ddd34317d10f04bd77fdba0e738fe1e72e175161be9798946236d92a9a829a1d"
+      "bytes": 2377022,
+      "sha256": "bffa05c7f8c987e679efa2a5b5cb7d201a4d5384fb3dd87273e575125555fbdc"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1832015,
-      "sha256": "3f2e2fa0d6a4c0401b572753c7418a6eae99033651dd27e6c10ff2fdd9e619f4"
+      "bytes": 1852729,
+      "sha256": "f76704f46b02538bd9fbb50dce90582e465aa52e2fcc532dcb58d7d7e2ebe975"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7374,7 +7374,142 @@
       "url": "./manual-pages/worcester-heatslave-ii-external-6721843980-202201/page-45.png",
       "bytes": 315610,
       "sha256": "3d3d67d5f5940c39bdbd07bdb07c443fa934c42ce783fd1f3a1669bd1dfbab0d"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-1.png",
+      "bytes": 517911,
+      "sha256": "e23d5f82abc56e69488e5176c60cb66535d635a352edcb1dae9fafdacfb95c87"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-5.png",
+      "bytes": 208458,
+      "sha256": "0c350e10bb86ec300f63dcd96fd04c6687b2be9c59bf305fd29dcbd311118e7a"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-14.png",
+      "bytes": 242733,
+      "sha256": "56f4b8d1bdf57d779c5fbaa933f718ea1db756c356654fe15e98aa9b5dd2b1e8"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-20.png",
+      "bytes": 388442,
+      "sha256": "22468c3022138f3c807ee87e762ee36dc808854c430a1e8395e3610d341a6820"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-21.png",
+      "bytes": 402240,
+      "sha256": "0804a553c056cce8853712bddfa6ba8e397be2df544d98e11c35714abb67de2f"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-22.png",
+      "bytes": 360272,
+      "sha256": "fb0924475de0a678cfe220ba1bf051534b29c21b24788ec4e5a3034a5c2676c7"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-23.png",
+      "bytes": 214280,
+      "sha256": "ce90e80d7f03f74b459776f4edcb6eb3a251e0078cacfc717579c02327990b8e"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-24.png",
+      "bytes": 121719,
+      "sha256": "707cdbc247116431e9132eb7d189f739fa72e2dd84e36f0862bb95552492e264"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-25.png",
+      "bytes": 389771,
+      "sha256": "861f50929ac0dea765f4a47809749e6385bfa06ccfc9a4a398023b48883746c1"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-26.png",
+      "bytes": 403248,
+      "sha256": "504aa871539605b93217711bee9bf90a533e84fdf4876ca9b95efa28640b8d67"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-27.png",
+      "bytes": 257785,
+      "sha256": "7a296daaab506dff7717f9464404ff44ceca9ffd1fb7fab03189f05e6b0d7118"
+    },
+    {
+      "url": "./manual-pages/vaillant-turbomax-pro-833792-gb41/page-28.png",
+      "bytes": 285979,
+      "sha256": "5832e2df0bbc89e6b3d2785e425b2b5b4e3999c72152c0dc66240eb871eec6a1"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-2.png",
+      "bytes": 293167,
+      "sha256": "e9b229f67bd24e8dc2671554ac132fe5bfc4a70a7497cfbbd20e0a4d2748ab15"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-5.png",
+      "bytes": 469073,
+      "sha256": "b1ad1d1d6d64df6ce1e5c306ef1d0bd78d721f9e1c25318b15962ad9388dec15"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-6.png",
+      "bytes": 326196,
+      "sha256": "d9b1e3f9973b641934cf66267d9ba65b7e48bf00eed6f9bb39a89252bf3fa7e5"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-7.png",
+      "bytes": 287406,
+      "sha256": "680238b0a73a74b9880bfd21ab3eda7616509b1062be4fdfff73fccda1bea607"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-8.png",
+      "bytes": 356633,
+      "sha256": "aa2af1a83b1891dd7296aae4bb45997cfa9161f576c029a286cd652fece9a657"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-10.png",
+      "bytes": 488351,
+      "sha256": "0b05b3817016b5513469bcd0a70d53c10bc666adefe1787de9484bc30599b960"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-11.png",
+      "bytes": 294036,
+      "sha256": "af090abec679608bda7630175edd334ac8bbddeba1e205d35df42eaae6b57df6"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-12.png",
+      "bytes": 243520,
+      "sha256": "62ed533e5d741839450c492cfddc844b584e1964f7420c7254da038d81da2d34"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-20.png",
+      "bytes": 394362,
+      "sha256": "e863997d2cced654c0408e3a7c603272d35c6cc301fb382ffb74832725c31f04"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-21.png",
+      "bytes": 261904,
+      "sha256": "cf24f19a81ac16c895efea4c6c701a93b1d1053b385037b4b6e06f468d148cdf"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-22.png",
+      "bytes": 456185,
+      "sha256": "5c364253c361095cd947dbf64ad2b4b839ba7ad330e2bce492e82d216b4211fa"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-23.png",
+      "bytes": 425767,
+      "sha256": "fc3df7ad799c34783de117bb1c490bdba3a444ab053b5aaf004a9179648b597c"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-24.png",
+      "bytes": 350894,
+      "sha256": "4c4fd26be88feea709a387fe65925674894e417a456d8bda28559339f35e0cca"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-25.png",
+      "bytes": 460103,
+      "sha256": "fd141783c8391504e54c18af4f5f629380f2a885905c9d7c794b63737c06a935"
+    },
+    {
+      "url": "./manual-pages/glowworm-compact-80e-221893b-0402/page-26.png",
+      "bytes": 419622,
+      "sha256": "135832d6b83cbc040835cd879a64c659f84fb920e1bd69300b5794125fad5be7"
     }
   ],
-  "totalBytes": 558386362
+  "totalBytes": 567790153
 }

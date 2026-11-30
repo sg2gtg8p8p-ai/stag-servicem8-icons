@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r76-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r77-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7185,6 +7185,54 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "6721843980 (2022/01); external2022+ only",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-turbomax-pro-24-2-e-c299658f",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "833792GB41;01/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-turbomax-pro-28-2-e-a0137386",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "833792GB41;01/2005",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-compact-80e-47-047-07a",
+      "gcNumber": "47-047-07A",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 4,
+      "status": "complete",
+      "sourceReference": "221893B.04.02",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -40730,6 +40778,357 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-turbomax-pro-24-2-e-c299658f",
+      "model": "turboMAX pro 24/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 1,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "e23d5f82abc56e69488e5176c60cb66535d635a352edcb1dae9fafdacfb95c87",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-1.png",
+          "caption": "Original turboMAX pro24/2E and28/2E UK manual,833792GB41; match exact Natural Gas appliance and revision."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 5,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "0c350e10bb86ec300f63dcd96fd04c6687b2be9c59bf305fd29dcbd311118e7a",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-5.png",
+          "caption": "Original model-specific technical data; retain the exact Natural Gas and24/2E versus28/2E context."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 14,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "56f4b8d1bdf57d779c5fbaa933f718ea1db756c356654fe15e98aa9b5dd2b1e8",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-14.png",
+          "caption": "Section5.6/Fig.5.5 casing-release method and actual gas-service-cock location; boiler-hanging/flue-installation work is outside annual servicing."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 20,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "22468c3022138f3c807ee87e762ee36dc808854c430a1e8395e3610d341a6820",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-20.png",
+          "caption": "Original electrical/gas checks, actual filling/automatic-vent/relief-valve method and DHW purging, Fig.6.1. Initial cold flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 21,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "0804a553c056cce8853712bddfa6ba8e397be2df544d98e11c35714abb67de2f",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-21.png",
+          "caption": "Natural Gas inlet P.IN check and factory-set burner-pressure test only; use the correct separate points. Adjacent LPG connection is excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 22,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "fb0924475de0a678cfe220ba1bf051534b29c21b24788ec4e5a3034a5c2676c7",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-22.png",
+          "caption": "Use only the original Natural Gas burner-pressure check continuation and test-point resealing. Separate CH range-rating work is not part of this annual guide."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 23,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "ce90e80d7f03f74b459776f4edcb6eb3a251e0078cacfc717579c02327990b8e",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-23.png",
+          "caption": "Natural Gas G20 rows ONLY: exact model/output burner pressure and gas-rate tables. Adjacent G30/G31 LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 24,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "707cdbc247116431e9132eb7d189f739fa72e2dd84e36f0862bb95552492e264",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-24.png",
+          "caption": "Original sealed combustion-cover and casing restoration, including top locations, lower clips and90°control fasteners."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 25,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "861f50929ac0dea765f4a47809749e6385bfa06ccfc9a4a398023b48883746c1",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-25.png",
+          "caption": "Actual DHW/CH functional sequence, flame picture and diagnostic lights, Figs.8.1–8.2."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 26,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "504aa871539605b93217711bee9bf90a533e84fdf4876ca9b95efa28640b8d67",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-26.png",
+          "caption": "Original pump-position caveat and final system-pressure/handover instructions; commissioning hot flushing is not an automatic annual drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 27,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "7a296daaab506dff7717f9464404ff44ceca9ffd1fb7fab03189f05e6b0d7118",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-27.png",
+          "caption": "Annual initial inspection, suitable combustion-analysis point, safe isolation and mandatory soundness/electrical/function checks."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 28,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "5832e2df0bbc89e6b3d2785e425b2b5b4e3999c72152c0dc66240eb871eec6a1",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-28.png",
+          "caption": "Own combustion-cover/fan/front access, soft-brush burner/exchanger inspection/cleaning and reverse reassembly. No laterecoTEC or turboMAXplus manual transfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-turbomax-pro-28-2-e-a0137386",
+      "model": "turboMAX pro 28/2 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 1,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "e23d5f82abc56e69488e5176c60cb66535d635a352edcb1dae9fafdacfb95c87",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-1.png",
+          "caption": "Original turboMAX pro24/2E and28/2E UK manual,833792GB41; match exact Natural Gas appliance and revision."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 5,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "0c350e10bb86ec300f63dcd96fd04c6687b2be9c59bf305fd29dcbd311118e7a",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-5.png",
+          "caption": "Original model-specific technical data; retain the exact Natural Gas and24/2E versus28/2E context."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 14,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "56f4b8d1bdf57d779c5fbaa933f718ea1db756c356654fe15e98aa9b5dd2b1e8",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-14.png",
+          "caption": "Section5.6/Fig.5.5 casing-release method and actual gas-service-cock location; boiler-hanging/flue-installation work is outside annual servicing."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 20,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "22468c3022138f3c807ee87e762ee36dc808854c430a1e8395e3610d341a6820",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-20.png",
+          "caption": "Original electrical/gas checks, actual filling/automatic-vent/relief-valve method and DHW purging, Fig.6.1. Initial cold flushing is commissioning context."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 21,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "0804a553c056cce8853712bddfa6ba8e397be2df544d98e11c35714abb67de2f",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-21.png",
+          "caption": "Natural Gas inlet P.IN check and factory-set burner-pressure test only; use the correct separate points. Adjacent LPG connection is excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 22,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "fb0924475de0a678cfe220ba1bf051534b29c21b24788ec4e5a3034a5c2676c7",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-22.png",
+          "caption": "Use only the original Natural Gas burner-pressure check continuation and test-point resealing. Separate CH range-rating work is not part of this annual guide."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 23,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "ce90e80d7f03f74b459776f4edcb6eb3a251e0078cacfc717579c02327990b8e",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-23.png",
+          "caption": "Natural Gas G20 rows ONLY: exact model/output burner pressure and gas-rate tables. Adjacent G30/G31 LPG rows are excluded."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 24,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "707cdbc247116431e9132eb7d189f739fa72e2dd84e36f0862bb95552492e264",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-24.png",
+          "caption": "Original sealed combustion-cover and casing restoration, including top locations, lower clips and90°control fasteners."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 25,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "861f50929ac0dea765f4a47809749e6385bfa06ccfc9a4a398023b48883746c1",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-25.png",
+          "caption": "Actual DHW/CH functional sequence, flame picture and diagnostic lights, Figs.8.1–8.2."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 26,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "504aa871539605b93217711bee9bf90a533e84fdf4876ca9b95efa28640b8d67",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-26.png",
+          "caption": "Original pump-position caveat and final system-pressure/handover instructions; commissioning hot flushing is not an automatic annual drain."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 27,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "7a296daaab506dff7717f9464404ff44ceca9ffd1fb7fab03189f05e6b0d7118",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-27.png",
+          "caption": "Annual initial inspection, suitable combustion-analysis point, safe isolation and mandatory soundness/electrical/function checks."
+        },
+        {
+          "documentId": "vaillant-turbomax-pro-833792-gb41",
+          "page": 28,
+          "sourceSHA256": "e63e5b5b20820d3bac6ae7d1f8d31d75f447ff447a9a8012c1e266fa18f19b55",
+          "sha256": "5832e2df0bbc89e6b3d2785e425b2b5b4e3999c72152c0dc66240eb871eec6a1",
+          "asset": "manual-pages/vaillant-turbomax-pro-833792-gb41/page-28.png",
+          "caption": "Own combustion-cover/fan/front access, soft-brush burner/exchanger inspection/cleaning and reverse reassembly. No laterecoTEC or turboMAXplus manual transfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-compact-80e-47-047-07a",
+      "model": "Compact 80e",
+      "gcNumber": "47-047-07A",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 2,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "e9b229f67bd24e8dc2671554ac132fe5bfc4a70a7497cfbbd20e0a4d2748ab15",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-2.png",
+          "caption": "Original safety, parts and contents information; use the exact applicable instructions."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 5,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "b1ad1d1d6d64df6ce1e5c306ef1d0bd78d721f9e1c25318b15962ad9388dec15",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-5.png",
+          "caption": "Original Compact80e operation, water/gas isolation positions and maintenance advice."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 6,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "d9b1e3f9973b641934cf66267d9ba65b7e48bf00eed6f9bb39a89252bf3fa7e5",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-6.png",
+          "caption": "Original Compact80e fascia controls and indicators. External electrical isolation is separate from B shutdown."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 7,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "680238b0a73a74b9880bfd21ab3eda7616509b1062be4fdfff73fccda1bea607",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-7.png",
+          "caption": "Original G20 appliance and sealed-system data; distinguish cold-fill design from temporary filling pressure."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 8,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "aa2af1a83b1891dd7296aae4bb45997cfa9161f576c029a286cd652fece9a657",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-8.png",
+          "caption": "Original Compact80e data label and supply requirements; burner, inlet and water pressures are different contexts."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 10,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "0b05b3817016b5513469bcd0a70d53c10bc666adefe1787de9484bc30599b960",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-10.png",
+          "caption": "Original flue and terminal arrangements; use the actual fitted flue and current installation requirements."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 11,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "af090abec679608bda7630175edd334ac8bbddeba1e205d35df42eaae6b57df6",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-11.png",
+          "caption": "Original sealed-system, expansion and filling/draining context; no universal vessel-setting method is implied."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 12,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "62ed533e5d741839450c492cfddc844b584e1964f7420c7254da038d81da2d34",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-12.png",
+          "caption": "Original filling arrangements and water-circuit diagrams; match the actual installed arrangement."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 20,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "e863997d2cced654c0408e3a7c603272d35c6cc301fb382ffb74832725c31f04",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-20.png",
+          "caption": "Original fascia access, electrical connection and preliminary electrical checks."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 21,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "cf24f19a81ac16c895efea4c6c701a93b1d1053b385037b4b6e06f468d148cdf",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-21.png",
+          "caption": "Original alternative control circuits; reference only, not a request to change the installed wiring."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 22,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "5c364253c361095cd947dbf64ad2b4b839ba7ad330e2bce492e82d216b4211fa",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-22.png",
+          "caption": "Original commissioning, burner test point and separate PCB pressure adjusters; exposed mains precautions apply."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 23,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "fc3df7ad799c34783de117bb1c490bdba3a444ab053b5aaf004a9179648b597c",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-23.png",
+          "caption": "Original heating/ignition checks and test-point closure; correction is conditional, not routine tuning."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 24,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "4c4fd26be88feea709a387fe65925674894e417a456d8bda28559339f35e0cca",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-24.png",
+          "caption": "Original casing restoration and user handover sequence."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 25,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "fd141783c8391504e54c18af4f5f629380f2a885905c9d7c794b63737c06a935",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-25.png",
+          "caption": "Original Compact80e service access and reassembly instruction; use the fitted rear/top flue branch."
+        },
+        {
+          "documentId": "glowworm-compact-80e-221893b-0402",
+          "page": 26,
+          "sourceSHA256": "9271f393f2c0f285cebf32cc12fc06a78309c98abc25faf6276e525426e0c08b",
+          "sha256": "135832d6b83cbc040835cd879a64c659f84fb920e1bd69300b5794125fad5be7",
+          "asset": "manual-pages/glowworm-compact-80e-221893b-0402/page-26.png",
+          "caption": "Original burner/exchanger cleaning and component-condition figures; damaged-component repair requires exact instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -40924,7 +41323,8 @@
     "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
