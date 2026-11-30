@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r72-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r73-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -6977,6 +6977,70 @@
       "newConditionalTasks": 6,
       "status": "complete",
       "sourceReference": "0020238195_08 / 08 (date unavailable)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-vu-142-1-e-1bd1063c",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "833051_00,06/1998 (manual revision, not production period)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-vu-182-1-e-4c1af382",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "833051_00,06/1998 (manual revision, not production period)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-vu-242-1-e-f1deb30a",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "833051_00,06/1998 (manual revision, not production period)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-thermocompact-vu-282-1-e-1bbca394",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 8,
+      "status": "complete",
+      "sourceReference": "833051_00,06/1998 (manual revision, not production period)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -38873,6 +38937,506 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-vu-142-1-e-1bd1063c",
+      "model": "THERMOcompact VU 142/1 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 1,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "85155556c3c64205687927dfaa35066aafa6fb7a73a063e5bec33856bf872454",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-1.png",
+          "caption": "Original THERMOcompact VU142/182/242/282 /1 E manual; confirm exact UK Natural Gas appliance."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 4,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "38c525a060b84c8313b5f65cf1ac08570900749bd7603ddab57a4fe185a74a68",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-4.png",
+          "caption": "Original model-specific technical and gas-rate table; use the exact NG column and units."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 11,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "939cfac3f92c101fd61339376618ecdf0ff6106f1ac976bae0ec2a436f2958b4",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-11.png",
+          "caption": "Own separate filling connection, backflow prevention and temporary-hose removal, Fig.6."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 23,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "cddc7123703439bb97dce739ef14d363bb9827e7490af2bafff31e58466acdf1",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-23.png",
+          "caption": "Electrical checks and actual gas / CH service-valve locations, Fig.31."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 24,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "eb01558268c8b100255ef2e85a43eea9d422d6f4f1b1580c3a24592fa23b3489",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-24.png",
+          "caption": "Own radiator/pump/automatic-vent filling method, Fig.32; cold flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 25,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "35f87e1771ff2afdfcafb99432bd32160d94d72e658d6870ac5ac7bb2a14296b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-25.png",
+          "caption": "Own initial lighting controls, sealed chamber and safe water/service-valve prerequisites, Fig.33."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 26,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ff6812137edb15f07da177022b25f8501566582ae694f1fdad062ac7388b2553",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-26.png",
+          "caption": "Own inlet-pressure and differential burner-pressure connections; factory burner setting is not an adjustment instruction."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 27,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "df4fa552a2349b542cd20a763de7413fb9c6e00131d3e79178b763fd98584cec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-27.png",
+          "caption": "Optional CH range rating only: original potentiometer/tool/direction and exact model pressure table."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 28,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ced88e89b865b723a235393f7fdf9fb022ff3819653a3fd7d279008f2529ef9f",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-28.png",
+          "caption": "Own diagnostic indicator sequence for power, demand, fan, ignition, flame and lockout."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 29,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "e69bd883a7eb9f4cee456d6cdab258fb780892d7f0049c0a5cc2f5b865d135ec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-29.png",
+          "caption": "Exact flame-supervision test and case/door restoration figures; hot flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 30,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "0abf5781eac0f747b3f09f7e356b8d7ddf84149c287e6fbd3a1f65d8401d1486",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-30.png",
+          "caption": "Annual initial inspection, isolation, analyser point and user handover requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 31,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "f2defe4d3a84c4142d562c1d3e56eec009e78e6d86836dfb2b6e5574b7d5de0b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-31.png",
+          "caption": "Own casing/chamber/exchanger access and soft-brush routine maintenance figures."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 32,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "d5c0283fcbc2140cd0d324ba6b3d57fb6268ad8f4c0fc8bfdf710cd8ea8d154e",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-32.png",
+          "caption": "Own periodic vessel charge check and annual reassembly/recommissioning requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 33,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "5d092680fa72513d6bcd1e9e5ad28d1fe37cce04cb57270a2a0d3fe84f84b30d",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-33.png",
+          "caption": "Own boiler pressure-release drain points and protection of electrical covers, Fig.48; not a component-repair guide."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-vu-182-1-e-4c1af382",
+      "model": "THERMOcompact VU 182/1 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 1,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "85155556c3c64205687927dfaa35066aafa6fb7a73a063e5bec33856bf872454",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-1.png",
+          "caption": "Original THERMOcompact VU142/182/242/282 /1 E manual; confirm exact UK Natural Gas appliance."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 4,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "38c525a060b84c8313b5f65cf1ac08570900749bd7603ddab57a4fe185a74a68",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-4.png",
+          "caption": "Original model-specific technical and gas-rate table; use the exact NG column and units."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 11,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "939cfac3f92c101fd61339376618ecdf0ff6106f1ac976bae0ec2a436f2958b4",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-11.png",
+          "caption": "Own separate filling connection, backflow prevention and temporary-hose removal, Fig.6."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 23,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "cddc7123703439bb97dce739ef14d363bb9827e7490af2bafff31e58466acdf1",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-23.png",
+          "caption": "Electrical checks and actual gas / CH service-valve locations, Fig.31."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 24,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "eb01558268c8b100255ef2e85a43eea9d422d6f4f1b1580c3a24592fa23b3489",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-24.png",
+          "caption": "Own radiator/pump/automatic-vent filling method, Fig.32; cold flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 25,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "35f87e1771ff2afdfcafb99432bd32160d94d72e658d6870ac5ac7bb2a14296b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-25.png",
+          "caption": "Own initial lighting controls, sealed chamber and safe water/service-valve prerequisites, Fig.33."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 26,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ff6812137edb15f07da177022b25f8501566582ae694f1fdad062ac7388b2553",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-26.png",
+          "caption": "Own inlet-pressure and differential burner-pressure connections; factory burner setting is not an adjustment instruction."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 27,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "df4fa552a2349b542cd20a763de7413fb9c6e00131d3e79178b763fd98584cec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-27.png",
+          "caption": "Optional CH range rating only: original potentiometer/tool/direction and exact model pressure table."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 28,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ced88e89b865b723a235393f7fdf9fb022ff3819653a3fd7d279008f2529ef9f",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-28.png",
+          "caption": "Own diagnostic indicator sequence for power, demand, fan, ignition, flame and lockout."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 29,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "e69bd883a7eb9f4cee456d6cdab258fb780892d7f0049c0a5cc2f5b865d135ec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-29.png",
+          "caption": "Exact flame-supervision test and case/door restoration figures; hot flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 30,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "0abf5781eac0f747b3f09f7e356b8d7ddf84149c287e6fbd3a1f65d8401d1486",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-30.png",
+          "caption": "Annual initial inspection, isolation, analyser point and user handover requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 31,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "f2defe4d3a84c4142d562c1d3e56eec009e78e6d86836dfb2b6e5574b7d5de0b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-31.png",
+          "caption": "Own casing/chamber/exchanger access and soft-brush routine maintenance figures."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 32,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "d5c0283fcbc2140cd0d324ba6b3d57fb6268ad8f4c0fc8bfdf710cd8ea8d154e",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-32.png",
+          "caption": "Own periodic vessel charge check and annual reassembly/recommissioning requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 33,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "5d092680fa72513d6bcd1e9e5ad28d1fe37cce04cb57270a2a0d3fe84f84b30d",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-33.png",
+          "caption": "Own boiler pressure-release drain points and protection of electrical covers, Fig.48; not a component-repair guide."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-vu-242-1-e-f1deb30a",
+      "model": "THERMOcompact VU 242/1 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 1,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "85155556c3c64205687927dfaa35066aafa6fb7a73a063e5bec33856bf872454",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-1.png",
+          "caption": "Original THERMOcompact VU142/182/242/282 /1 E manual; confirm exact UK Natural Gas appliance."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 4,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "38c525a060b84c8313b5f65cf1ac08570900749bd7603ddab57a4fe185a74a68",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-4.png",
+          "caption": "Original model-specific technical and gas-rate table; use the exact NG column and units."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 11,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "939cfac3f92c101fd61339376618ecdf0ff6106f1ac976bae0ec2a436f2958b4",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-11.png",
+          "caption": "Own separate filling connection, backflow prevention and temporary-hose removal, Fig.6."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 23,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "cddc7123703439bb97dce739ef14d363bb9827e7490af2bafff31e58466acdf1",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-23.png",
+          "caption": "Electrical checks and actual gas / CH service-valve locations, Fig.31."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 24,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "eb01558268c8b100255ef2e85a43eea9d422d6f4f1b1580c3a24592fa23b3489",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-24.png",
+          "caption": "Own radiator/pump/automatic-vent filling method, Fig.32; cold flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 25,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "35f87e1771ff2afdfcafb99432bd32160d94d72e658d6870ac5ac7bb2a14296b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-25.png",
+          "caption": "Own initial lighting controls, sealed chamber and safe water/service-valve prerequisites, Fig.33."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 26,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ff6812137edb15f07da177022b25f8501566582ae694f1fdad062ac7388b2553",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-26.png",
+          "caption": "Own inlet-pressure and differential burner-pressure connections; factory burner setting is not an adjustment instruction."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 27,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "df4fa552a2349b542cd20a763de7413fb9c6e00131d3e79178b763fd98584cec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-27.png",
+          "caption": "Optional CH range rating only: original potentiometer/tool/direction and exact model pressure table."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 28,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ced88e89b865b723a235393f7fdf9fb022ff3819653a3fd7d279008f2529ef9f",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-28.png",
+          "caption": "Own diagnostic indicator sequence for power, demand, fan, ignition, flame and lockout."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 29,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "e69bd883a7eb9f4cee456d6cdab258fb780892d7f0049c0a5cc2f5b865d135ec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-29.png",
+          "caption": "Exact flame-supervision test and case/door restoration figures; hot flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 30,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "0abf5781eac0f747b3f09f7e356b8d7ddf84149c287e6fbd3a1f65d8401d1486",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-30.png",
+          "caption": "Annual initial inspection, isolation, analyser point and user handover requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 31,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "f2defe4d3a84c4142d562c1d3e56eec009e78e6d86836dfb2b6e5574b7d5de0b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-31.png",
+          "caption": "Own casing/chamber/exchanger access and soft-brush routine maintenance figures."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 32,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "d5c0283fcbc2140cd0d324ba6b3d57fb6268ad8f4c0fc8bfdf710cd8ea8d154e",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-32.png",
+          "caption": "Own periodic vessel charge check and annual reassembly/recommissioning requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 33,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "5d092680fa72513d6bcd1e9e5ad28d1fe37cce04cb57270a2a0d3fe84f84b30d",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-33.png",
+          "caption": "Own boiler pressure-release drain points and protection of electrical covers, Fig.48; not a component-repair guide."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-thermocompact-vu-282-1-e-1bbca394",
+      "model": "THERMOcompact VU 282/1 E",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 1,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "85155556c3c64205687927dfaa35066aafa6fb7a73a063e5bec33856bf872454",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-1.png",
+          "caption": "Original THERMOcompact VU142/182/242/282 /1 E manual; confirm exact UK Natural Gas appliance."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 4,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "38c525a060b84c8313b5f65cf1ac08570900749bd7603ddab57a4fe185a74a68",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-4.png",
+          "caption": "Original model-specific technical and gas-rate table; use the exact NG column and units."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 11,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "939cfac3f92c101fd61339376618ecdf0ff6106f1ac976bae0ec2a436f2958b4",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-11.png",
+          "caption": "Own separate filling connection, backflow prevention and temporary-hose removal, Fig.6."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 23,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "cddc7123703439bb97dce739ef14d363bb9827e7490af2bafff31e58466acdf1",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-23.png",
+          "caption": "Electrical checks and actual gas / CH service-valve locations, Fig.31."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 24,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "eb01558268c8b100255ef2e85a43eea9d422d6f4f1b1580c3a24592fa23b3489",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-24.png",
+          "caption": "Own radiator/pump/automatic-vent filling method, Fig.32; cold flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 25,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "35f87e1771ff2afdfcafb99432bd32160d94d72e658d6870ac5ac7bb2a14296b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-25.png",
+          "caption": "Own initial lighting controls, sealed chamber and safe water/service-valve prerequisites, Fig.33."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 26,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ff6812137edb15f07da177022b25f8501566582ae694f1fdad062ac7388b2553",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-26.png",
+          "caption": "Own inlet-pressure and differential burner-pressure connections; factory burner setting is not an adjustment instruction."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 27,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "df4fa552a2349b542cd20a763de7413fb9c6e00131d3e79178b763fd98584cec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-27.png",
+          "caption": "Optional CH range rating only: original potentiometer/tool/direction and exact model pressure table."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 28,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "ced88e89b865b723a235393f7fdf9fb022ff3819653a3fd7d279008f2529ef9f",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-28.png",
+          "caption": "Own diagnostic indicator sequence for power, demand, fan, ignition, flame and lockout."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 29,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "e69bd883a7eb9f4cee456d6cdab258fb780892d7f0049c0a5cc2f5b865d135ec",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-29.png",
+          "caption": "Exact flame-supervision test and case/door restoration figures; hot flush is commissioning context."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 30,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "0abf5781eac0f747b3f09f7e356b8d7ddf84149c287e6fbd3a1f65d8401d1486",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-30.png",
+          "caption": "Annual initial inspection, isolation, analyser point and user handover requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 31,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "f2defe4d3a84c4142d562c1d3e56eec009e78e6d86836dfb2b6e5574b7d5de0b",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-31.png",
+          "caption": "Own casing/chamber/exchanger access and soft-brush routine maintenance figures."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 32,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "d5c0283fcbc2140cd0d324ba6b3d57fb6268ad8f4c0fc8bfdf710cd8ea8d154e",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-32.png",
+          "caption": "Own periodic vessel charge check and annual reassembly/recommissioning requirements."
+        },
+        {
+          "documentId": "vaillant-thermocompact-vu-833051-00",
+          "page": 33,
+          "sourceSHA256": "b9480ef135c3108a537cc519386e00abb3aebb8846736720d3899f64ef33bfe5",
+          "sha256": "5d092680fa72513d6bcd1e9e5ad28d1fe37cce04cb57270a2a0d3fe84f84b30d",
+          "asset": "manual-pages/vaillant-thermocompact-vu-833051-00/page-33.png",
+          "caption": "Own boiler pressure-release drain points and protection of electrical covers, Fig.48; not a component-repair guide."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -39063,7 +39627,8 @@
     "Expands 3 exact-model annual guides from 0 to 84 tasks, with 813 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 15 exact-model annual guides from 140 to 363 tasks, with 866 total original source-page images. 15 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 15 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1710 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
