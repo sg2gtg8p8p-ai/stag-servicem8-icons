@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r73-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r74-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7041,6 +7041,54 @@
       "newConditionalTasks": 8,
       "status": "complete",
       "sourceReference": "833051_00,06/1998 (manual revision, not production period)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-e-tec-15r-41-532-49",
+      "gcNumber": "41-532-49",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 25,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "Part No.1.043481—D410;0220/D410",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-e-tec-20r-41-532-50",
+      "gcNumber": "41-532-50",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 25,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "Part No.1.043481—D410;0220/D410",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-e-tec-25r-41-532-51",
+      "gcNumber": "41-532-51",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 25,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "Part No.1.043481—D410;0220/D410",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -39437,6 +39485,405 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-e-tec-15r-41-532-49",
+      "model": "E-Tec 15R",
+      "gcNumber": "41-532-49",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 1,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6ec807b75fef5638df618b6c3413d3aac549740e88847ba6c6a40dd66b628e60",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-1.png",
+          "caption": "Alpha E-Tec 15R, 20R and 25R original manual; confirm the exact Natural Gas model."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 5,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "fa4be4546b66c7feab11ecad5ef79d62afd6e7f1a342db4b396aaaf47d0716a0",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-5.png",
+          "caption": "Original model-specific technical table: use only the Natural Gas column and the applicable CH, DHW-kit or minimum-output context."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 8,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6790cb2845d552b446bc0404c1e1e7661afd0c37159e8b79d04b1f2ac9acc40f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-8.png",
+          "caption": "Original E-Tec R component layout for locating the fitted appliance parts."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 14,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b0ad9f355e83f8459c35f93493b9cb16d1eea4cd4073434411b363d103c0b50f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-14.png",
+          "caption": "Actual sealed-system filling connection and annual inhibitor check; sealed-system kit and external system requirements apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 26,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "38523f120ac98cec1a202ef52cfb88a0e6b115d5c13e97dcb82dd24f7b7757a3",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-26.png",
+          "caption": "Original boiler controls, water/trap/pump filling and gas-tightness test-point procedure, Fig.6.1."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 27,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b722a566ade3b0977a0c7805d4ad7c1c7cffa7a3ab5575d9fe831a0747c87d1a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-27.png",
+          "caption": "Actual Winter/Summer and optional cylinder-control branches; standard Y/S plans must remain in Winter."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 28,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "239062f5d19f48e3652549f6219e768b9b3e9f66525f0a63c893b91c105ee2a1",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-28.png",
+          "caption": "Original operation and chimney-sweep control method; standard Y/S checking uses maximum CH, not the DHW-kit maximum."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 29,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "9ef8207a0de0d95997f74a688fd1fe18e81fd85ea8d12b2d0918af3f2a887279",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-29.png",
+          "caption": "Original final assembly, user handover and information menu; only the fitted control/cylinder options apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 30,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "cdb46cda1d3ebc0605bdd99b6f805d4552642f40dafaf63858dd40ed8b95598a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-30.png",
+          "caption": "Use Natural Gas section6.12 and Figs.6.2–6.3 only: exact gas-valve adjusters and analyser points. Adjacent section6.11 LPG conversion is excluded."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 33,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4a2cb2b602698eb68aa97b41a42619a3eaa7c7710573fac208296a8e151bc917",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-33.png",
+          "caption": "Annual inspection, analyser-led full-cleaning decision and mandatory post-service integrity/combustion checks."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 34,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "3dc0f511d9d47595b9a5895b7170d7726c5b9e926ef38d9028bbb5f8d3c985bd",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-34.png",
+          "caption": "Original isolated casing/chamber and front-assembly access, Figs.7.1–7.2. The trap cross-reference is corrected to actual section8.10 on page38."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 35,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "8fef43667d3a05913ad2bcee0b245462179c06cc2cbf48c466eba9fcf5a90e98",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-35.png",
+          "caption": "Original burner/electrode/fan and exchanger cleaning, Fig.7.3 geometry, and at-least200cc coil priming before front-assembly refit."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 36,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4841c3cc0638bd2fc2eba541ab18dcfdec4d088e5f2428a0d77a6299de1df301",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-36.png",
+          "caption": "Original component locations and assembly fixings, Fig.7.4."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 38,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "67ea4d8120fc2e8a37ae6fb436330d4d9316ced6e5dee74903eee27cfb51d25b",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-38.png",
+          "caption": "Use section8.10 condensate-trap removal, cleaning and partial refill only. Other component-replacement sections on this page are outside this annual procedure."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 51,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "97cac3fbf1744cf98ff51cb9c11702831df834322a0574968fe10673364856bc",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-51.png",
+          "caption": "Original service/interim-work record for actual combustion, gas-rate, inhibitor and work findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-e-tec-20r-41-532-50",
+      "model": "E-Tec 20R",
+      "gcNumber": "41-532-50",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 1,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6ec807b75fef5638df618b6c3413d3aac549740e88847ba6c6a40dd66b628e60",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-1.png",
+          "caption": "Alpha E-Tec 15R, 20R and 25R original manual; confirm the exact Natural Gas model."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 5,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "fa4be4546b66c7feab11ecad5ef79d62afd6e7f1a342db4b396aaaf47d0716a0",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-5.png",
+          "caption": "Original model-specific technical table: use only the Natural Gas column and the applicable CH, DHW-kit or minimum-output context."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 8,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6790cb2845d552b446bc0404c1e1e7661afd0c37159e8b79d04b1f2ac9acc40f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-8.png",
+          "caption": "Original E-Tec R component layout for locating the fitted appliance parts."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 14,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b0ad9f355e83f8459c35f93493b9cb16d1eea4cd4073434411b363d103c0b50f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-14.png",
+          "caption": "Actual sealed-system filling connection and annual inhibitor check; sealed-system kit and external system requirements apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 26,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "38523f120ac98cec1a202ef52cfb88a0e6b115d5c13e97dcb82dd24f7b7757a3",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-26.png",
+          "caption": "Original boiler controls, water/trap/pump filling and gas-tightness test-point procedure, Fig.6.1."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 27,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b722a566ade3b0977a0c7805d4ad7c1c7cffa7a3ab5575d9fe831a0747c87d1a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-27.png",
+          "caption": "Actual Winter/Summer and optional cylinder-control branches; standard Y/S plans must remain in Winter."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 28,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "239062f5d19f48e3652549f6219e768b9b3e9f66525f0a63c893b91c105ee2a1",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-28.png",
+          "caption": "Original operation and chimney-sweep control method; standard Y/S checking uses maximum CH, not the DHW-kit maximum."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 29,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "9ef8207a0de0d95997f74a688fd1fe18e81fd85ea8d12b2d0918af3f2a887279",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-29.png",
+          "caption": "Original final assembly, user handover and information menu; only the fitted control/cylinder options apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 30,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "cdb46cda1d3ebc0605bdd99b6f805d4552642f40dafaf63858dd40ed8b95598a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-30.png",
+          "caption": "Use Natural Gas section6.12 and Figs.6.2–6.3 only: exact gas-valve adjusters and analyser points. Adjacent section6.11 LPG conversion is excluded."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 33,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4a2cb2b602698eb68aa97b41a42619a3eaa7c7710573fac208296a8e151bc917",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-33.png",
+          "caption": "Annual inspection, analyser-led full-cleaning decision and mandatory post-service integrity/combustion checks."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 34,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "3dc0f511d9d47595b9a5895b7170d7726c5b9e926ef38d9028bbb5f8d3c985bd",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-34.png",
+          "caption": "Original isolated casing/chamber and front-assembly access, Figs.7.1–7.2. The trap cross-reference is corrected to actual section8.10 on page38."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 35,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "8fef43667d3a05913ad2bcee0b245462179c06cc2cbf48c466eba9fcf5a90e98",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-35.png",
+          "caption": "Original burner/electrode/fan and exchanger cleaning, Fig.7.3 geometry, and at-least200cc coil priming before front-assembly refit."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 36,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4841c3cc0638bd2fc2eba541ab18dcfdec4d088e5f2428a0d77a6299de1df301",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-36.png",
+          "caption": "Original component locations and assembly fixings, Fig.7.4."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 38,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "67ea4d8120fc2e8a37ae6fb436330d4d9316ced6e5dee74903eee27cfb51d25b",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-38.png",
+          "caption": "Use section8.10 condensate-trap removal, cleaning and partial refill only. Other component-replacement sections on this page are outside this annual procedure."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 51,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "97cac3fbf1744cf98ff51cb9c11702831df834322a0574968fe10673364856bc",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-51.png",
+          "caption": "Original service/interim-work record for actual combustion, gas-rate, inhibitor and work findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-e-tec-25r-41-532-51",
+      "model": "E-Tec 25R",
+      "gcNumber": "41-532-51",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 15,
+      "images": [
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 1,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6ec807b75fef5638df618b6c3413d3aac549740e88847ba6c6a40dd66b628e60",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-1.png",
+          "caption": "Alpha E-Tec 15R, 20R and 25R original manual; confirm the exact Natural Gas model."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 5,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "fa4be4546b66c7feab11ecad5ef79d62afd6e7f1a342db4b396aaaf47d0716a0",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-5.png",
+          "caption": "Original model-specific technical table: use only the Natural Gas column and the applicable CH, DHW-kit or minimum-output context."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 8,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "6790cb2845d552b446bc0404c1e1e7661afd0c37159e8b79d04b1f2ac9acc40f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-8.png",
+          "caption": "Original E-Tec R component layout for locating the fitted appliance parts."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 14,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b0ad9f355e83f8459c35f93493b9cb16d1eea4cd4073434411b363d103c0b50f",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-14.png",
+          "caption": "Actual sealed-system filling connection and annual inhibitor check; sealed-system kit and external system requirements apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 26,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "38523f120ac98cec1a202ef52cfb88a0e6b115d5c13e97dcb82dd24f7b7757a3",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-26.png",
+          "caption": "Original boiler controls, water/trap/pump filling and gas-tightness test-point procedure, Fig.6.1."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 27,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "b722a566ade3b0977a0c7805d4ad7c1c7cffa7a3ab5575d9fe831a0747c87d1a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-27.png",
+          "caption": "Actual Winter/Summer and optional cylinder-control branches; standard Y/S plans must remain in Winter."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 28,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "239062f5d19f48e3652549f6219e768b9b3e9f66525f0a63c893b91c105ee2a1",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-28.png",
+          "caption": "Original operation and chimney-sweep control method; standard Y/S checking uses maximum CH, not the DHW-kit maximum."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 29,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "9ef8207a0de0d95997f74a688fd1fe18e81fd85ea8d12b2d0918af3f2a887279",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-29.png",
+          "caption": "Original final assembly, user handover and information menu; only the fitted control/cylinder options apply."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 30,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "cdb46cda1d3ebc0605bdd99b6f805d4552642f40dafaf63858dd40ed8b95598a",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-30.png",
+          "caption": "Use Natural Gas section6.12 and Figs.6.2–6.3 only: exact gas-valve adjusters and analyser points. Adjacent section6.11 LPG conversion is excluded."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 33,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4a2cb2b602698eb68aa97b41a42619a3eaa7c7710573fac208296a8e151bc917",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-33.png",
+          "caption": "Annual inspection, analyser-led full-cleaning decision and mandatory post-service integrity/combustion checks."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 34,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "3dc0f511d9d47595b9a5895b7170d7726c5b9e926ef38d9028bbb5f8d3c985bd",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-34.png",
+          "caption": "Original isolated casing/chamber and front-assembly access, Figs.7.1–7.2. The trap cross-reference is corrected to actual section8.10 on page38."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 35,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "8fef43667d3a05913ad2bcee0b245462179c06cc2cbf48c466eba9fcf5a90e98",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-35.png",
+          "caption": "Original burner/electrode/fan and exchanger cleaning, Fig.7.3 geometry, and at-least200cc coil priming before front-assembly refit."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 36,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "4841c3cc0638bd2fc2eba541ab18dcfdec4d088e5f2428a0d77a6299de1df301",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-36.png",
+          "caption": "Original component locations and assembly fixings, Fig.7.4."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 38,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "67ea4d8120fc2e8a37ae6fb436330d4d9316ced6e5dee74903eee27cfb51d25b",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-38.png",
+          "caption": "Use section8.10 condensate-trap removal, cleaning and partial refill only. Other component-replacement sections on this page are outside this annual procedure."
+        },
+        {
+          "documentId": "alpha-etec-r-1043481-d410",
+          "page": 51,
+          "sourceSHA256": "729c6bb3f0372655edcf8dfd8c098615b2ef420fd9fcdb9fc8cd23c67cf5ff85",
+          "sha256": "97cac3fbf1744cf98ff51cb9c11702831df834322a0574968fe10673364856bc",
+          "asset": "manual-pages/alpha-etec-r-1043481-d410/page-51.png",
+          "caption": "Original service/interim-work record for actual combustion, gas-rate, inhibitor and work findings."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -39628,7 +40075,8 @@
     "Expands 15 exact-model annual guides from 140 to 363 tasks, with 866 total original source-page images. 15 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 15 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1710 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "44184c9ce87d20b9",
+  "buildId": "74877c90e58a11e9",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r73-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r74-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14457233,
-      "sha256": "42006c59a780b46908ad72472ed6be2c4f603b6337a29169cfdc74f1528af377"
+      "bytes": 14499485,
+      "sha256": "14a87784ba9e2ef1bb1f99b72b399bbd1aefff55bf37e950d04a9f01b7f37235"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "705c90a9b8289bd15cd99bc5ef6c0c133a10d1447bd380e0db5b868157d73b3c"
+      "sha256": "b9c9a8ae92c12d7074e9c574c40f859c99e9e8ed84c1d25cbe08bd8524f82148"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "1c0028e68d931233eff41940e13da89b23d9a5ce287ec8aed9c32c5ab43a24db"
+      "sha256": "72ef348f0b7fdfd9eaa1469d34d028870b77104aceeee39dffd99babf09bfe3c"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2275776,
-      "sha256": "8c3276d522a8f81b665a4a0a51d16aeb7ca2c8354cb7854c22e41fd938b8f3ba"
+      "bytes": 2301605,
+      "sha256": "cb2632d9de8083a127d4828369226a5ae30b3df7f33b4b33983ea1546ccb464e"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1763423,
-      "sha256": "34d5a8b5c6ee50d8c958f468f9e20c31a7ba5767fb8fb5067eb5ab4b1a63d525"
+      "bytes": 1786094,
+      "sha256": "51b23d633868c5c5a25f741a7b33716c4cb2ec964f4e81870be0615726d278fc"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7159,7 +7159,82 @@
       "url": "./manual-pages/vaillant-thermocompact-vu-833051-00/page-33.png",
       "bytes": 266345,
       "sha256": "5d092680fa72513d6bcd1e9e5ad28d1fe37cce04cb57270a2a0d3fe84f84b30d"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-1.png",
+      "bytes": 196556,
+      "sha256": "6ec807b75fef5638df618b6c3413d3aac549740e88847ba6c6a40dd66b628e60"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-5.png",
+      "bytes": 365161,
+      "sha256": "fa4be4546b66c7feab11ecad5ef79d62afd6e7f1a342db4b396aaaf47d0716a0"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-8.png",
+      "bytes": 160109,
+      "sha256": "6790cb2845d552b446bc0404c1e1e7661afd0c37159e8b79d04b1f2ac9acc40f"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-14.png",
+      "bytes": 540417,
+      "sha256": "b0ad9f355e83f8459c35f93493b9cb16d1eea4cd4073434411b363d103c0b50f"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-26.png",
+      "bytes": 303274,
+      "sha256": "38523f120ac98cec1a202ef52cfb88a0e6b115d5c13e97dcb82dd24f7b7757a3"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-27.png",
+      "bytes": 549812,
+      "sha256": "b722a566ade3b0977a0c7805d4ad7c1c7cffa7a3ab5575d9fe831a0747c87d1a"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-28.png",
+      "bytes": 517180,
+      "sha256": "239062f5d19f48e3652549f6219e768b9b3e9f66525f0a63c893b91c105ee2a1"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-29.png",
+      "bytes": 380830,
+      "sha256": "9ef8207a0de0d95997f74a688fd1fe18e81fd85ea8d12b2d0918af3f2a887279"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-30.png",
+      "bytes": 467504,
+      "sha256": "cdb46cda1d3ebc0605bdd99b6f805d4552642f40dafaf63858dd40ed8b95598a"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-33.png",
+      "bytes": 480659,
+      "sha256": "4a2cb2b602698eb68aa97b41a42619a3eaa7c7710573fac208296a8e151bc917"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-34.png",
+      "bytes": 341634,
+      "sha256": "3dc0f511d9d47595b9a5895b7170d7726c5b9e926ef38d9028bbb5f8d3c985bd"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-35.png",
+      "bytes": 437280,
+      "sha256": "8fef43667d3a05913ad2bcee0b245462179c06cc2cbf48c466eba9fcf5a90e98"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-36.png",
+      "bytes": 365976,
+      "sha256": "4841c3cc0638bd2fc2eba541ab18dcfdec4d088e5f2428a0d77a6299de1df301"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-38.png",
+      "bytes": 472019,
+      "sha256": "67ea4d8120fc2e8a37ae6fb436330d4d9316ced6e5dee74903eee27cfb51d25b"
+    },
+    {
+      "url": "./manual-pages/alpha-etec-r-1043481-d410/page-51.png",
+      "bytes": 481430,
+      "sha256": "97cac3fbf1744cf98ff51cb9c11702831df834322a0574968fe10673364856bc"
     }
   ],
-  "totalBytes": 542076609
+  "totalBytes": 548227202
 }
