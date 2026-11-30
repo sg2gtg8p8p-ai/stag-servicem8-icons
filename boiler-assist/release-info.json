@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.11.30-r74-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r75-full-annual-gas-oil",
   "preparedOn": "2026-11-30",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7089,6 +7089,54 @@
       "newConditionalTasks": 6,
       "status": "complete",
       "sourceReference": "Part No.1.043481—D410;0220/D410",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cd-13r-ng-41-532-05",
+      "gcNumber": "41-532-05",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "Part No.1.038436—D352;0615/D352",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cd-18r-ng-41-532-03",
+      "gcNumber": "41-532-03",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "Part No.1.038436—D352;0615/D352",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cd-24r-ng-41-532-04",
+      "gcNumber": "41-532-04",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "Part No.1.038436—D352;0615/D352",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -39884,6 +39932,309 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cd-13r-ng-41-532-05",
+      "model": "CD 13R (NG)",
+      "gcNumber": "41-532-05",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 1,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8967f4a443d808af886edf5a12548b22d0df842de06ccfb6e40c37077595aa1d",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-1.png",
+          "caption": "Original Alpha CD13R,18R and24R manual; match the exact UK Natural Gas model and installed revision."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 4,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "6be344c02a972be53040fa22435cb2f5b95c3cc6219f026918e30068d8c49432",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-4.png",
+          "caption": "Original Natural Gas technical table and model-specific differential burner pressures; the factory setting is a check, not a valve-adjustment instruction."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 7,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "5d43e61f054021b2db123a0134b08418098c313e0012e99db59dd6a2a214afd8",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-7.png",
+          "caption": "Original CD R component and flue-sampling-point locations, Fig.2.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 13,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "28f6ae6acdf110ea13e07c5e7a7e0ae48b5de77b983e2aa491ab20b2569c92af",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-13.png",
+          "caption": "Actual sealed-kit filling connection and approved system treatment; installation flushing is distinct from annual servicing."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 23,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "75ffc367bdafd089e5e7b5ab5d4a86a30383f55a6630b354185a26d9029e23b9",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-23.png",
+          "caption": "Original selector/thermostat controls, water/pump filling and differential-pressure test preparation, Fig.5.1."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 24,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "57165eabaaa059b7787d4ee1381fc0726c70bd4ac7023a67eda4b84dd881237f",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-24.png",
+          "caption": "Exact P1(+)/P2(−), flue F and inlet gas-pressure connections, Figs.5.2–5.3; factory-setting/contact-Alpha policy and handover."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 25,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8dfed17a097ff4f99e6585567e4b12e0bc82e068c8263ab99e2c130313a48d78",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-25.png",
+          "caption": "Own CD R operating sequence, selector positions, indicator neons and power-dependent frost/pump protection."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 26,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "a069685bda1bcbdf7774908b7eb6ebccbafb9af573eeb8946bd097aeeb597adb",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-26.png",
+          "caption": "Annual analyser-led visual/full-clean branches, mandatory integrity/working-pressure/combustion checks and no-analyser cleaning path."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 27,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b6be5b1c55de6b94b55356195a8a2592b664ec9c50f7f33beb4b7d785ce7b9ef",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-27.png",
+          "caption": "Own casing/front-assembly access and exchanger, injector, burner, electrode and trap cleaning, sections7.2–7.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 28,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b5fb4e83fa152c955f58ed785633a23bb8d3c22ee2c7671f965a5b08f405d25b",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-28.png",
+          "caption": "Original electrode geometry, burner/front-assembly restoration and at-least200cc coil priming BEFORE front-assembly refit."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 47,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "fb4f17b2d6539fa38fb69a8001816e96e5cd618926aed92a2c1482cd060698cc",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-47.png",
+          "caption": "Original service record: actual maximum combustion and minimum where possible; do not invent a forced minimum test mode."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cd-18r-ng-41-532-03",
+      "model": "CD 18R (NG)",
+      "gcNumber": "41-532-03",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 1,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8967f4a443d808af886edf5a12548b22d0df842de06ccfb6e40c37077595aa1d",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-1.png",
+          "caption": "Original Alpha CD13R,18R and24R manual; match the exact UK Natural Gas model and installed revision."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 4,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "6be344c02a972be53040fa22435cb2f5b95c3cc6219f026918e30068d8c49432",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-4.png",
+          "caption": "Original Natural Gas technical table and model-specific differential burner pressures; the factory setting is a check, not a valve-adjustment instruction."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 7,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "5d43e61f054021b2db123a0134b08418098c313e0012e99db59dd6a2a214afd8",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-7.png",
+          "caption": "Original CD R component and flue-sampling-point locations, Fig.2.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 13,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "28f6ae6acdf110ea13e07c5e7a7e0ae48b5de77b983e2aa491ab20b2569c92af",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-13.png",
+          "caption": "Actual sealed-kit filling connection and approved system treatment; installation flushing is distinct from annual servicing."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 23,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "75ffc367bdafd089e5e7b5ab5d4a86a30383f55a6630b354185a26d9029e23b9",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-23.png",
+          "caption": "Original selector/thermostat controls, water/pump filling and differential-pressure test preparation, Fig.5.1."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 24,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "57165eabaaa059b7787d4ee1381fc0726c70bd4ac7023a67eda4b84dd881237f",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-24.png",
+          "caption": "Exact P1(+)/P2(−), flue F and inlet gas-pressure connections, Figs.5.2–5.3; factory-setting/contact-Alpha policy and handover."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 25,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8dfed17a097ff4f99e6585567e4b12e0bc82e068c8263ab99e2c130313a48d78",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-25.png",
+          "caption": "Own CD R operating sequence, selector positions, indicator neons and power-dependent frost/pump protection."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 26,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "a069685bda1bcbdf7774908b7eb6ebccbafb9af573eeb8946bd097aeeb597adb",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-26.png",
+          "caption": "Annual analyser-led visual/full-clean branches, mandatory integrity/working-pressure/combustion checks and no-analyser cleaning path."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 27,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b6be5b1c55de6b94b55356195a8a2592b664ec9c50f7f33beb4b7d785ce7b9ef",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-27.png",
+          "caption": "Own casing/front-assembly access and exchanger, injector, burner, electrode and trap cleaning, sections7.2–7.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 28,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b5fb4e83fa152c955f58ed785633a23bb8d3c22ee2c7671f965a5b08f405d25b",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-28.png",
+          "caption": "Original electrode geometry, burner/front-assembly restoration and at-least200cc coil priming BEFORE front-assembly refit."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 47,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "fb4f17b2d6539fa38fb69a8001816e96e5cd618926aed92a2c1482cd060698cc",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-47.png",
+          "caption": "Original service record: actual maximum combustion and minimum where possible; do not invent a forced minimum test mode."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cd-24r-ng-41-532-04",
+      "model": "CD 24R (NG)",
+      "gcNumber": "41-532-04",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 1,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8967f4a443d808af886edf5a12548b22d0df842de06ccfb6e40c37077595aa1d",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-1.png",
+          "caption": "Original Alpha CD13R,18R and24R manual; match the exact UK Natural Gas model and installed revision."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 4,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "6be344c02a972be53040fa22435cb2f5b95c3cc6219f026918e30068d8c49432",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-4.png",
+          "caption": "Original Natural Gas technical table and model-specific differential burner pressures; the factory setting is a check, not a valve-adjustment instruction."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 7,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "5d43e61f054021b2db123a0134b08418098c313e0012e99db59dd6a2a214afd8",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-7.png",
+          "caption": "Original CD R component and flue-sampling-point locations, Fig.2.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 13,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "28f6ae6acdf110ea13e07c5e7a7e0ae48b5de77b983e2aa491ab20b2569c92af",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-13.png",
+          "caption": "Actual sealed-kit filling connection and approved system treatment; installation flushing is distinct from annual servicing."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 23,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "75ffc367bdafd089e5e7b5ab5d4a86a30383f55a6630b354185a26d9029e23b9",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-23.png",
+          "caption": "Original selector/thermostat controls, water/pump filling and differential-pressure test preparation, Fig.5.1."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 24,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "57165eabaaa059b7787d4ee1381fc0726c70bd4ac7023a67eda4b84dd881237f",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-24.png",
+          "caption": "Exact P1(+)/P2(−), flue F and inlet gas-pressure connections, Figs.5.2–5.3; factory-setting/contact-Alpha policy and handover."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 25,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "8dfed17a097ff4f99e6585567e4b12e0bc82e068c8263ab99e2c130313a48d78",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-25.png",
+          "caption": "Own CD R operating sequence, selector positions, indicator neons and power-dependent frost/pump protection."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 26,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "a069685bda1bcbdf7774908b7eb6ebccbafb9af573eeb8946bd097aeeb597adb",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-26.png",
+          "caption": "Annual analyser-led visual/full-clean branches, mandatory integrity/working-pressure/combustion checks and no-analyser cleaning path."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 27,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b6be5b1c55de6b94b55356195a8a2592b664ec9c50f7f33beb4b7d785ce7b9ef",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-27.png",
+          "caption": "Own casing/front-assembly access and exchanger, injector, burner, electrode and trap cleaning, sections7.2–7.3."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 28,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "b5fb4e83fa152c955f58ed785633a23bb8d3c22ee2c7671f965a5b08f405d25b",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-28.png",
+          "caption": "Original electrode geometry, burner/front-assembly restoration and at-least200cc coil priming BEFORE front-assembly refit."
+        },
+        {
+          "documentId": "alpha-cdr-d352-0615",
+          "page": 47,
+          "sourceSHA256": "e95056827491504778cab704c5966622bf30d322768033e9a1cb36f36e68a8a0",
+          "sha256": "fb4f17b2d6539fa38fb69a8001816e96e5cd618926aed92a2c1482cd060698cc",
+          "asset": "manual-pages/alpha-cdr-d352-0615/page-47.png",
+          "caption": "Original service record: actual maximum combustion and minimum where possible; do not invent a forced minimum test mode."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -40076,7 +40427,8 @@
     "Expands 11 exact-model annual guides from 85 to 240 tasks, with 906 total original source-page images. 11 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 11 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1714 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 60 to 186 tasks, with 921 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1719 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 96 tasks, with 935 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 0 to 75 tasks, with 950 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 0 to 72 tasks, with 961 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "74877c90e58a11e9",
+  "buildId": "a6e451c29bf91577",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r74-full-annual-gas-oil",
+  "appVersion": "2026.11.30-r75-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14499485,
-      "sha256": "14a87784ba9e2ef1bb1f99b72b399bbd1aefff55bf37e950d04a9f01b7f37235"
+      "bytes": 14540537,
+      "sha256": "c853c8f271aa8dffaff4cea53efd261e9b5533aec6873690f41ecd51721e937b"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "b9c9a8ae92c12d7074e9c574c40f859c99e9e8ed84c1d25cbe08bd8524f82148"
+      "sha256": "456b3ee0ef073567357d8353fe2f487278e3b3c559b1d576adb9414498032aaa"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "72ef348f0b7fdfd9eaa1469d34d028870b77104aceeee39dffd99babf09bfe3c"
+      "sha256": "583853cdcb84fd883be8adaf97c40459c6e74916ab9d72d13465c136af1a578d"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2301605,
-      "sha256": "cb2632d9de8083a127d4828369226a5ae30b3df7f33b4b33983ea1546ccb464e"
+      "bytes": 2321326,
+      "sha256": "de1a2090df9ae19f76106121044a86302d584ea2a2ba3774ef15572a49983b14"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1786094,
-      "sha256": "51b23d633868c5c5a25f741a7b33716c4cb2ec964f4e81870be0615726d278fc"
+      "bytes": 1803176,
+      "sha256": "ed077b2ae0b3d9bed019956192a1f44f4cd78b021351d7f80f30c2b44f8318f2"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7234,7 +7234,62 @@
       "url": "./manual-pages/alpha-etec-r-1043481-d410/page-51.png",
       "bytes": 481430,
       "sha256": "97cac3fbf1744cf98ff51cb9c11702831df834322a0574968fe10673364856bc"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-1.png",
+      "bytes": 222898,
+      "sha256": "8967f4a443d808af886edf5a12548b22d0df842de06ccfb6e40c37077595aa1d"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-4.png",
+      "bytes": 210557,
+      "sha256": "6be344c02a972be53040fa22435cb2f5b95c3cc6219f026918e30068d8c49432"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-7.png",
+      "bytes": 150563,
+      "sha256": "5d43e61f054021b2db123a0134b08418098c313e0012e99db59dd6a2a214afd8"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-13.png",
+      "bytes": 427538,
+      "sha256": "28f6ae6acdf110ea13e07c5e7a7e0ae48b5de77b983e2aa491ab20b2569c92af"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-23.png",
+      "bytes": 314119,
+      "sha256": "75ffc367bdafd089e5e7b5ab5d4a86a30383f55a6630b354185a26d9029e23b9"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-24.png",
+      "bytes": 407018,
+      "sha256": "57165eabaaa059b7787d4ee1381fc0726c70bd4ac7023a67eda4b84dd881237f"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-25.png",
+      "bytes": 274679,
+      "sha256": "8dfed17a097ff4f99e6585567e4b12e0bc82e068c8263ab99e2c130313a48d78"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-26.png",
+      "bytes": 459573,
+      "sha256": "a069685bda1bcbdf7774908b7eb6ebccbafb9af573eeb8946bd097aeeb597adb"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-27.png",
+      "bytes": 463561,
+      "sha256": "b6be5b1c55de6b94b55356195a8a2592b664ec9c50f7f33beb4b7d785ce7b9ef"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-28.png",
+      "bytes": 221740,
+      "sha256": "b5fb4e83fa152c955f58ed785633a23bb8d3c22ee2c7671f965a5b08f405d25b"
+    },
+    {
+      "url": "./manual-pages/alpha-cdr-d352-0615/page-47.png",
+      "bytes": 321644,
+      "sha256": "fb4f17b2d6539fa38fb69a8001816e96e5cd618926aed92a2c1482cd060698cc"
     }
   ],
-  "totalBytes": 548227202
+  "totalBytes": 551778947
 }
