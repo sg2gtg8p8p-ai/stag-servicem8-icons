@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "926033867a379635",
+  "buildId": "99cd2ea4b4f26492",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r84-full-annual-gas",
+  "appVersion": "2026.12.01-r85-full-annual-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15076665,
-      "sha256": "ba3f98ba2911a62fbe27e6d0cb29bff379cfa61dcef4ee31b5315a07fbfe243b"
+      "bytes": 15209509,
+      "sha256": "49d29d61880a1e6fd0103ffb3cccaf2727c7580f827d806e4b8f654faf6125c8"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "4c3091842b69dd6ecf519c07de4ca6b860b6897c82f8f7493cdd0f413d508664"
+      "sha256": "337513c701dbdb3e7904b413a2fde6810bc3f39b5ce07b4de0dce6915af4a9ac"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "835203487d5dbda2e060bfe18991224ef7102190a1371393c97b9535264a2541"
+      "sha256": "ebebbe832e0b3666c06cacaeefd7c289edab8ab013a4cb932eb6decb1e8da113"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2716987,
-      "sha256": "4799ebd872a5b248bdaf7975807c6a25763772522ab6c6b5ccd1e438796c57ef"
+      "bytes": 2828760,
+      "sha256": "21108497b08b8a3e7c2a904abb602349bca528a4064c87db8cedac364f149e59"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2145981,
-      "sha256": "655e4f01d716b0d32cb5f9afbeb86743063797e8ae0ec50914ccea5a86bc4424"
+      "bytes": 2249425,
+      "sha256": "2a96a9668fb036f98bf2dd958d9f26486a88a4e2e54810a7dee55d2c92531603"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -8654,7 +8654,122 @@
       "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-50.png",
       "bytes": 132852,
       "sha256": "5cca6cfcbd6ff65b8f1284e43ced40689e2bdebf297e96bdc339828eae6c134c"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-1.png",
+      "bytes": 561971,
+      "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-2.png",
+      "bytes": 1408383,
+      "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-6.png",
+      "bytes": 1326028,
+      "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-22.png",
+      "bytes": 1671479,
+      "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-23.png",
+      "bytes": 875326,
+      "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-24.png",
+      "bytes": 755649,
+      "sha256": "759d6f21c387db768b0a52caa488a16389977da166964eaaa3a4efced01de656"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+      "bytes": 797825,
+      "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+      "bytes": 499080,
+      "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+      "bytes": 1259761,
+      "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+      "bytes": 894695,
+      "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2"
+    },
+    {
+      "url": "./manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+      "bytes": 423760,
+      "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912"
+    },
+    {
+      "url": "./manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+      "bytes": 758983,
+      "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b"
+    },
+    {
+      "url": "./manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+      "bytes": 534749,
+      "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac"
+    },
+    {
+      "url": "./manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+      "bytes": 1317147,
+      "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+      "bytes": 867654,
+      "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+      "bytes": 1067433,
+      "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+      "bytes": 714693,
+      "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+      "bytes": 697340,
+      "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+      "bytes": 758825,
+      "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+      "bytes": 1514077,
+      "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+      "bytes": 1017669,
+      "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+      "bytes": 1634900,
+      "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b"
+    },
+    {
+      "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-25.png",
+      "bytes": 781586,
+      "sha256": "9cc9a7a610b994f67b5ead07b2a7cad36b750ba5a1d21d477090c1e6765e7633"
     }
   ],
-  "totalBytes": 668970901
+  "totalBytes": 691457975
 }

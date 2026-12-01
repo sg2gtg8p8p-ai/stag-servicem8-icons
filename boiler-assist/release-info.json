@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r84-full-annual-gas",
+  "appVersion": "2026.12.01-r85-full-annual-oil",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7697,6 +7697,150 @@
       "newConditionalTasks": 7,
       "status": "complete",
       "sourceReference": "0020193968_03 /20.10.2017",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-12-14-7716100071",
+      "gcNumber": null,
+      "productNumber": "7716100071",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 1,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-12-14-7716100069",
+      "gcNumber": null,
+      "productNumber": "7716100069",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 1,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-15-19-7716100029",
+      "gcNumber": null,
+      "productNumber": "7716100029",
+      "fuel": "Oil",
+      "servicingTasks": 27,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-15-19-7716100031",
+      "gcNumber": null,
+      "productNumber": "7716100031",
+      "fuel": "Oil",
+      "servicingTasks": 27,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-20-25-7716100080",
+      "gcNumber": null,
+      "productNumber": "7716100080",
+      "fuel": "Oil",
+      "servicingTasks": 27,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-20-25-7716100078",
+      "gcNumber": null,
+      "productNumber": "7716100078",
+      "fuel": "Oil",
+      "servicingTasks": 27,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-26-32-7716100010",
+      "gcNumber": null,
+      "productNumber": "7716100010",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 1,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-26-32-7716100009",
+      "gcNumber": null,
+      "productNumber": "7716100009",
+      "fuel": "Oil",
+      "servicingTasks": 28,
+      "previousServicingTasks": 1,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-50-70-7716100087",
+      "gcNumber": null,
+      "productNumber": "7716100087",
+      "fuel": "Oil",
+      "servicingTasks": 26,
+      "previousServicingTasks": 23,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -46778,6 +46922,1638 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-12-14-7716100071",
+      "model": "Danesmoor 12/14",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-12-14-7716100069",
+      "model": "Danesmoor 12/14",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-15-19-7716100029",
+      "model": "Danesmoor 15/19",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 24,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "759d6f21c387db768b0a52caa488a16389977da166964eaaa3a4efced01de656",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-24.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-15-19-7716100031",
+      "model": "Danesmoor 15/19",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 24,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "759d6f21c387db768b0a52caa488a16389977da166964eaaa3a4efced01de656",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-24.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-20-25-7716100080",
+      "model": "Danesmoor 20/25",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 24,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "759d6f21c387db768b0a52caa488a16389977da166964eaaa3a4efced01de656",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-24.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-20-25-7716100078",
+      "model": "Danesmoor 20/25",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 24,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "759d6f21c387db768b0a52caa488a16389977da166964eaaa3a4efced01de656",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-24.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-26-32-7716100010",
+      "model": "Danesmoor 26/32",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 25,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9cc9a7a610b994f67b5ead07b2a7cad36b750ba5a1d21d477090c1e6765e7633",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-25.png",
+          "caption": "TOP Fig24 only: exact Electro Oil Sterling26/32 burner, gauge/pressure/air controls and head geometry. DimensionA and adjacent0mm electrode reference are separate; LOWER Fig25 B20C32/50 is not applicable to this selected branch."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-26-32-7716100009",
+      "model": "Danesmoor 26/32",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 25,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9cc9a7a610b994f67b5ead07b2a7cad36b750ba5a1d21d477090c1e6765e7633",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-25.png",
+          "caption": "TOP Fig24 only: exact Electro Oil Sterling26/32 burner, gauge/pressure/air controls and head geometry. DimensionA and adjacent0mm electrode reference are separate; LOWER Fig25 B20C32/50 is not applicable to this selected branch."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-50-70-7716100087",
+      "model": "Danesmoor 50/70",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 1,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "153c1f0a8133156c6d38c8f5a7a6299f6f1f6dd3ce474f5899032c367ba254d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-1.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 2,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "68f24ad31da260fcbc5ff5fdae985ebbbb368376a781ba4cdcaf7e425592e538",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-2.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 3,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "db120a2142d826d8c25ae3644caae1c5b3556afb5eea9ade5eaf50f9418d4ebd",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-3.png",
+          "caption": "Own Kitchen model/fuel/output table context only; match the actual configured row and complete source notes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 4,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "223ef2457f22b27ac1af3d4151c1dc5cfe441622722c80d9e2b4b4292664da6b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-4.png",
+          "caption": "Own Kitchen exact fuel/output/nozzle/pressure/head table context; its burner-figure cross-references must be checked against the actual captioned burner."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 5,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "9e3fc4bc9b81b94fdb72289f957a78986f75e6f4134ccb562c765b9ce79f3687",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-5.png",
+          "caption": "Own Kitchen configured-output continuation and original notes; nominal/reference values are not automatic acceptance criteria."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 6,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2ead7ee78bc578d892c215d48404ec9d590cd88d73be1d481fedff08b4b57827",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-6.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 7,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "574f9aa89c9454e4652dd922ca66f8240a74115601673539dbd4469862bad795",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-7.png",
+          "caption": "CF/LLD Kitchen casing, burner seal, controls and three thermostat phials. Do not use this as the RS burner-box diagram."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 8,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "733c619668b98140d332629306f30586109715c098a9a3293b429dc3a75a6b54",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-8.png",
+          "caption": "RS Kitchen burner box, air ducts, grommet/seal and three thermostat phials. Confirm actual flue type rather than inferring from paired product codes."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 12,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "cb4aa278d64f5f8599326946bb3487a9a4be8aa44fb7e19050ed5a3707e57e59",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-12.png",
+          "caption": "Match actual DanfossBFP41/BFP11 or SuntecAS47C pump: bleed/gauge3, vacuum4 and pressure adjustment5 in Fig9. Conversion/pipe-sizing instructions are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 16,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "29c91086fc3e4f2a86d13cde6331abaa5543b064e401f295c97ca74bd0385e05",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-16.png",
+          "caption": "Actual open-vent versus separately sealed heating/water circuit and original load/venting context; no universal sealed-system recharge or fill setting."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 21,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "2dca02012bfb3fa5f908889e956b98deae0257ceb8c8c6bd493396d1abadaa7b",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-21.png",
+          "caption": "Only burner plug/5mm-key two-M6 mounting release and existing-system refill/vent/leak check. New installation, oil-pipe conversion and frost wiring are separate work."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 22,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "b3a87131404117df91f6a5a8e176b58037b23ef8bf416191de5a665260fd29ba",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-22.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 23,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "124bdb622e920f75f4b423dc3019f3f93b27441ffecf58e09ed473738f647c93",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-23.png"
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 26,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5d706a48010e05dbf27457479aeba13b1dafaa96e9c0e4ce02caaac64bc40743",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-26.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 27,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "5354d84d513edd7dc3afb18172a0bfeeb07316f75902d7db5d300ebdaab62906",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-27.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 28,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "f7e881963c723762babf6b8134c57c104acbd3d6e777385628c01131ff5121aa",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-28.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danesmoor-kitchen-service-8716104436",
+          "page": 29,
+          "sourceSHA256": "202bac8297aac6f18b89396f5e12e355990242c95fbb1772b1178b5af1c3d9d3",
+          "sha256": "58c412bcfaf164671d92bc2681bd4a3ec7d4ed6ca44976fe46611037580ae3d2",
+          "asset": "manual-pages/danesmoor-kitchen-service-8716104436/page-29.png",
+          "caption": "Only the exact own burner/model/flue branch named in this card applies. Adjacent other-output burner/baffle figures and component repair branches are not adopted."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -46980,7 +48756,8 @@
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1160 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1195 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
