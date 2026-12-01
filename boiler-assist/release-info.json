@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r88-full-annual-gas",
+  "appVersion": "2026.12.01-r89-full-annual-gas",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8065,6 +8065,22 @@
       "newConditionalTasks": 7,
       "status": "complete",
       "sourceReference": "UIN 236468 A03 (04/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-hideaway-60b-41-313-12",
+      "gcNumber": "41-313-12",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 8,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "221693B.12.00",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -51120,6 +51136,131 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-hideaway-60b-41-313-12",
+      "model": "Hideaway 60B",
+      "gcNumber": "41-313-12",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 3,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "3775140f41649a346687991aa846d46eba61cece7f74687d60824a64df737189",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-3.png",
+          "caption": "Original Hideaway 60B gas-control symbols, pilot viewing window and electrical supply context."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 4,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "372dc8b3b0ad492a3a860f7bfeffe47b7b0798111466075b56dc9ee7a92b2de4",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-4.png",
+          "caption": "Original pilot lighting, shutdown, mandatory waiting and exterior-care instructions."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 5,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "45a2dd876ef292c1a7d17f9673d2084641704b517c7bf70825a7113523a4565f",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-5.png",
+          "caption": "Original 60B range-rating table. Gross input, output and HOT burner pressure are different quantities."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 6,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "55f82a87a9f074e459e54a8f6e4398aa33d5d5ad4d92b9dac58b5d2201da915f",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-6.png",
+          "caption": "Original supply, electrical-isolation and clearance requirements."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 7,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "aefeb3e461efd9d6f9d89239d9a85c9b00e31a71381bebfa91aa6dc4cf59417b",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-7.png",
+          "caption": "Original OPEN-VENTED cistern-fed water system and service clearances; sealed systems are prohibited."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 8,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "08e0e3db60fddbbcb7faddac4c52bec8107fc01c7f2f55237699dc2af008a935",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-8.png",
+          "caption": "Original open-water circulation, pump and balanced-flue context."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 9,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "0ebf0e9b1f126ae8fbf9bc17aacc5d326b7ea5acf1493a15e1f2d39d45dbae0b",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-9.png",
+          "caption": "Original balanced-flue terminal and compartment ventilation requirements."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 12,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "da0ae384aebbdd7710d858ad86eea69d1d77ebea4c68026e1529a090024e9cd9",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-12.png",
+          "caption": "Original casing/vent-grille and balanced-flue assembly context."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 13,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "bd25b5da6867d3bbd28ff27db7530ab970d352182e086077bc6e8f8f03c31960",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-13.png",
+          "caption": "Original side/top casing or retaining-strap engagement diagrams."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 14,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "c8475691ea07ad715af394de371a201057d02226b32724d21d4e5b344c268bd2",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-14.png",
+          "caption": "Original electrical connector, cable protection and safety-check reference."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 15,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "58100f6c0f6cd1510a6cbe1cc33849cdef657444f3f67767fccceecc10b7ecf0",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-15.png",
+          "caption": "Original burner-pressure point G, adjuster F, gas control and commissioning sequence."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 16,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "294ee56741541c9a92d4e4fc248811130b790d09d46f5763bebb3859aa16a118",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-16.png",
+          "caption": "Original timed safety response, pilot flame/spark dimensions, system checks and casing hooks."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 17,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "b5b1a0eb38dc7186c97556a5efcf194344043fcafb3877bb47c27f3a547e2a94",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-17.png",
+          "caption": "Original 60B flueway access, burner/chamber assembly, thermostat phial and cleaning-door diagrams."
+        },
+        {
+          "documentId": "hideaway-exact-24",
+          "page": 18,
+          "sourceSHA256": "71ea9389576fab04c731556d3a05dd4731e73447f4b599a25abfeb940632176c",
+          "sha256": "743aa62b875783175de5599744222a890239d45da88b8a1ab2239aa09a8e54f2",
+          "asset": "manual-pages/glowworm-hideaway60b-221693b-1200/page-18.png",
+          "caption": "Original 60B burner/injector, insulation/seal and exact flueway-baffle/pilot reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -51326,7 +51467,8 @@
     "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
