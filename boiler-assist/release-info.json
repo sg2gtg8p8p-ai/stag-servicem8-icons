@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r89-full-annual-gas",
+  "appVersion": "2026.12.01-r90-full-annual-gas",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8081,6 +8081,86 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "221693B.12.00",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-pure-612-0010020395",
+      "gcNumber": "41-694-03",
+      "productNumber": "0010020395",
+      "fuel": "Natural Gas",
+      "servicingTasks": 34,
+      "previousServicingTasks": 19,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "0020230533_07",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-pure-615-0010020396",
+      "gcNumber": "41-694-04",
+      "productNumber": "0010020396",
+      "fuel": "Natural Gas",
+      "servicingTasks": 34,
+      "previousServicingTasks": 19,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "0020230533_07",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-pure-618-0010020397",
+      "gcNumber": "41-694-05",
+      "productNumber": "0010020397",
+      "fuel": "Natural Gas",
+      "servicingTasks": 34,
+      "previousServicingTasks": 19,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "0020230533_07",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-pure-625-0010020398",
+      "gcNumber": "41-694-06",
+      "productNumber": "0010020398",
+      "fuel": "Natural Gas",
+      "servicingTasks": 34,
+      "previousServicingTasks": 19,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "0020230533_07",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-pure-630-0010020399",
+      "gcNumber": "41-694-07",
+      "productNumber": "0010020399",
+      "fuel": "Natural Gas",
+      "servicingTasks": 34,
+      "previousServicingTasks": 19,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "0020230533_07",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -51261,6 +51341,871 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-pure-612-0010020395",
+      "model": "ecoFIT pure 612",
+      "gcNumber": "41-694-03",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 4,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 4. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 7,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 7. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 8,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 8. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 9,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 9. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 12,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 12. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 18,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 18. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 22,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 22. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 25,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 25. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 26,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 26. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 27,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 27. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 28,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 28. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 29,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 29. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 30,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 30. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 33,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 33. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 34,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 34. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 35,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 35. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 36,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 36. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 40,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 40. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 41,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 41. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 54,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 54. Match the exact appliance, original components and procedural context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-pure-615-0010020396",
+      "model": "ecoFIT pure 615",
+      "gcNumber": "41-694-04",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 4,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 4. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 7,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 7. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 8,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 8. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 9,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 9. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 12,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 12. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 18,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 18. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 22,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 22. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 25,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 25. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 26,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 26. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 27,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 27. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 28,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 28. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 29,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 29. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 30,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 30. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 33,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 33. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 34,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 34. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 35,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 35. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 36,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 36. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 40,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 40. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 41,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 41. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 54,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 54. Match the exact appliance, original components and procedural context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-pure-618-0010020397",
+      "model": "ecoFIT pure 618",
+      "gcNumber": "41-694-05",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 4,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 4. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 7,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 7. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 8,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 8. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 9,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 9. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 12,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 12. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 18,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 18. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 22,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 22. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 25,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 25. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 26,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 26. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 27,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 27. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 28,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 28. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 29,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 29. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 30,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 30. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 33,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 33. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 34,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 34. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 35,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 35. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 36,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 36. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 40,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 40. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 41,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 41. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 54,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 54. Match the exact appliance, original components and procedural context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-pure-625-0010020398",
+      "model": "ecoFIT pure 625",
+      "gcNumber": "41-694-06",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 4,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 4. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 7,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 7. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 8,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 8. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 9,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 9. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 12,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 12. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 18,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 18. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 22,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 22. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 25,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 25. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 26,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 26. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 27,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 27. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 28,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 28. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 29,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 29. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 30,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 30. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 33,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 33. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 34,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 34. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 35,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 35. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 36,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 36. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 40,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 40. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 41,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 41. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 54,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 54. Match the exact appliance, original components and procedural context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-pure-630-0010020399",
+      "model": "ecoFIT pure 630",
+      "gcNumber": "41-694-07",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 4,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 4. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 7,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 7. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 8,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 8. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 9,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+          "caption": "Original ecoFIT pure SYSTEM technical reference, page 9. Distinguish CH and cylinder-heating input/gas-flow contexts."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 12,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 12. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 18,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 18. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 22,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 22. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 25,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 25. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 26,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 26. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 27,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 27. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 28,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 28. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 29,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 29. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 30,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 30. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 33,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 33. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 34,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 34. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 35,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 35. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 36,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 36. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 40,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 40. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 41,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 41. Match the exact appliance, original components and procedural context."
+        },
+        {
+          "documentId": "ecofit-pure-system-0020230533-07",
+          "page": 54,
+          "sourceSHA256": "e1eac4360bc687a17f609028a01dec3dbb959817ba400974e107b273c649138c",
+          "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8",
+          "asset": "manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+          "caption": "Original ecoFIT pure SYSTEM reference, manual 0020230533_07 page 54. Match the exact appliance, original components and procedural context."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -51468,7 +52413,8 @@
     "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

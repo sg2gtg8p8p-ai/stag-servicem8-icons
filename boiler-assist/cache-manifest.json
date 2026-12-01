@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "bf64778e9fc9a930",
+  "buildId": "f889ab05aa2d0fda",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r89-full-annual-gas",
+  "appVersion": "2026.12.01-r90-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15375669,
-      "sha256": "07a8b82a4c684cb32df96ab5021748cc7bcd25699c83c482476948c1925e314b"
+      "bytes": 15419905,
+      "sha256": "318527fc574e71026c718264a912e29ef426233e49c3bafa6c29ec2cc99b2d94"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "1e3af46527b7040ce3348f97b1f4ef06dc583725372b2771a28f88dc167598a3"
+      "sha256": "06a2db3403ebef9ba3199bc1e8f9c1a3d9eadf5bf941bd04ebd62619b795d346"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "aea4a829f9fb5622fe8a8936975df4ac8ac56c9e4705719a59774b1d8bf1d8e3"
+      "sha256": "278885774c805c7869aff23d4056dc033deb603e66ef99bac2ee8aef73c33335"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2995305,
-      "sha256": "464bb62a7b99041c98a4fca6e7ee2787ea1347fc81d410f14b9c14ceedb6bb45"
+      "bytes": 3054977,
+      "sha256": "5cb13112f28a888d52de75295733ddbbc2aab6a3b9601f91e8e58c9330bf7b16"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2398043,
-      "sha256": "1f980d761e0b7eaae5ec0041e5ef792aea15e7f133259fecc3d395aeea40f17a"
+      "bytes": 2450698,
+      "sha256": "fe1918b2c42011c6a4bc4c166b7589114198f73b7c81ffa5f58ee9abde872a23"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9234,7 +9234,107 @@
       "url": "./manual-pages/glowworm-hideaway60b-221693b-1200/page-18.png",
       "bytes": 290984,
       "sha256": "743aa62b875783175de5599744222a890239d45da88b8a1ab2239aa09a8e54f2"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-4.png",
+      "bytes": 394370,
+      "sha256": "0be744b21f119cd8259db12ecade10bc0bc7000e5f9b3fd265aae147bed7d3e6"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-7.png",
+      "bytes": 226752,
+      "sha256": "c7679c8849c63fa2526bac40d634a9b340ddf6d16122adb1ddaef46cdccaa227"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-8.png",
+      "bytes": 203290,
+      "sha256": "5f8e6b970ffc37f85e6f39f53ac9a0ebefdd9caf7cbe3b8c078d23d5baa0776e"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-9.png",
+      "bytes": 215397,
+      "sha256": "f5627f786997068852fa520def3e3f82fc4a894616c9d9fe9d85c4c2635c8edd"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-12.png",
+      "bytes": 381832,
+      "sha256": "50cf839922084848e41e6e6e57b292fd2b083bf17696ee4bded22b712dcffb49"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-18.png",
+      "bytes": 233621,
+      "sha256": "8c3ab34977e8f570e0dac2795c7192fa70c31c3fd423d0841dfe879112d0bcc5"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-22.png",
+      "bytes": 360649,
+      "sha256": "9877dcdec532b4d1c7761bd8b81984f424a47e9bce5c2e7e4daeb6c811d2f644"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-25.png",
+      "bytes": 241478,
+      "sha256": "bfd3583b6ac5acf683c8b25a177ce1802a88b0bd11c6ed350852213b1b6d109a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-26.png",
+      "bytes": 363811,
+      "sha256": "981b48d3687cd146f7e98af2a977969c056e00e528a94a2b479cc9c2652720e0"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-27.png",
+      "bytes": 288513,
+      "sha256": "de3a9ea84726020c406136c93f5295c5e28db35c3007b0d2f64a99a6b9fc1599"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-28.png",
+      "bytes": 395406,
+      "sha256": "5c24d2f770e412553393e56c41938f7f6364cf45bf1ac0ffee1d3811e9ad9e88"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-29.png",
+      "bytes": 373170,
+      "sha256": "99c5839a569ee92c5d1156d9a42e4fe394622058a77f9772a815ad40bf0d3347"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-30.png",
+      "bytes": 305703,
+      "sha256": "770efb8fca075a0c463dd043a83bf63ea105b8615fd68397f97361045971c8a0"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-33.png",
+      "bytes": 357161,
+      "sha256": "4fefd13e0bf8b04150588d5fbb0f21a61bf35968f6aff16346850d858b420e6d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-34.png",
+      "bytes": 458945,
+      "sha256": "44672e846f86f1df207134baa4bc5373605fbdfbbb3731387072e78859a669fc"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-35.png",
+      "bytes": 295927,
+      "sha256": "137782f5159c915d8f1669ad2488bde4fe1d350b4624d310dcebe2cf1a97e2c2"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-36.png",
+      "bytes": 398212,
+      "sha256": "74667805603eabf1a716a2dfe5a8ea41fbb03b500c4a80d1d9bc219e553a79bc"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-40.png",
+      "bytes": 260380,
+      "sha256": "eadc6d457887c4ac4b3b4476615a3f20a21beec2ff1862eafedc4047a912d9ba"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-41.png",
+      "bytes": 212486,
+      "sha256": "613c371cfc1bbd8d652795f56fdc3b72b6d4a4ea9d04978e876ec8e14761523f"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
+      "bytes": 240010,
+      "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8"
     }
   ],
-  "totalBytes": 727586074
+  "totalBytes": 733949750
 }
