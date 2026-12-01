@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r86-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r87-full-annual-gas-oil",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8001,6 +8001,54 @@
       "newConditionalTasks": 5,
       "status": "complete",
       "sourceReference": "6720802047 (2013/12)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-worcester-bosch-50-70-7716100014",
+      "gcNumber": null,
+      "productNumber": "7716100014",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 22,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "8716145074f (05/01); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-worcester-bosch-70-90-7716100015",
+      "gcNumber": null,
+      "productNumber": "7716100015",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 22,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "8716145074f (05/01); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-hideaway-70b-41-313-83",
+      "gcNumber": "41-313-83",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 29,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "221762A.10.00",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -50492,6 +50540,429 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-worcester-bosch-50-70-7716100014",
+      "model": "Worcester Bosch 50/70",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 1,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "84e81883a0938fa6f50f78cf5a80a323a339aa622740566790eef6c00bef43ab",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-1.png",
+          "caption": "Own DanesmoorNI50–110 manual8716145074f05/01 and exact model scope; not Kitchen/Utility/System."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 2,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "301b1a403d5a83b48802cfe665dc30ec2bca9c3d70255c7904edfb1a73ad7da0",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-2.png",
+          "caption": "Own NI technical model/rating/burner context. Use the original units and actual label, not a similarly named modern kW range."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 3,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "d30c660ded9614e77b3c59f7052f510108e77e8484166a246ac2c8fb7412ab88",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-3.png",
+          "caption": "Own NI fuel/flue/output/nozzle/pressure table rows and original qualified reference notes; do not exchange models or fuel branches."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 4,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "da4346cbefbfdbee2d0924e19308006e11a6f4732ad32393b9cd3295c8404ce4",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-4.png",
+          "caption": "Own NI assembly: three-pin facia/strain-relief connection, three thermostat phials, retaining plug and burner sponge seal."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 5,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "bd5228b19c436cdbbf1597ac3e5448ba0bd466e08dc6671a4c817bdd6c526cfd",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-5.png",
+          "caption": "Own NI front/top/control-box access; protect phials and restore original fixings."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 6,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "6a8350df3ec382366d876f75955049e23c963d4da2054f3242ea82778a9b1290",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-6.png",
+          "caption": "Natural-flue draught location and0.75–5.1mmW.g. criteria; LLD cannot burn35second GasOil. New flue/stabiliser installation is separate work."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 7,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "51e59f13e28532ac4a9e9722b7b92ec0989d1a05f58c0fa0a63d65348118fc0b",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-7.png",
+          "caption": "Own NI actual BFP41/BFP11/AS47C pump: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are excluded."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 8,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "59651e3f6c705cc50c58c910de2dcf88a118a23f1cd93267750f5b0405307495",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-8.png",
+          "caption": "Own NI open-vent versus separately sealed water/feed/vent and installed safety arrangement; no universal fill/charge setting."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 12,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "c0f88ffd13a42b53b68feddcf2c2edf6abd8a39010ad917e2cc3f5def5159154",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-12.png",
+          "caption": "Own NI electrical-facia/three-pin connector release and twoM6 mounting screws/5mm key; water refill/vent/soundness. New installation/piping is separate."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 13,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "a9f02f3e2b89603310711d82fcaa430ef7b206949ba9fb2b0c8d51ede351c4a7",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-13.png",
+          "caption": "Own NI gauge preparation, B11gauge-alone note, pressure/after-spurting/15min then front-panel/5min sequence; source-staged method only."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 14,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "b95565db79401d1e43809f4c4ab75cbf6ca9a25cce7818e21ba57e88db45380d",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-14.png",
+          "caption": "Own captioned NI InterB9/B11 head/electrode/control figures; preserve actual tableB9B/B11C suffix qualification, not a replacement-equivalence claim."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 15,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "868b137cb9bfacd15a6a1545befdec5c4f7418e7e4355541975716fdbde18805",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-15.png",
+          "caption": "Own NI exact-model Fig16 baffles/heat shield/retainer arrangement;50/70 and70/90 branches distinct."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 16,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "c2d07b0577feb2d3f961b46c093129a0962570fc100b807cae4076d020999455",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-16.png",
+          "caption": "Own NI annual burner/nozzle/check-valve/filters and required isolation; not another generation service method."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 17,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "46160856fb271ca18d13a7c56173283e464e4b72f26916f16435620b2c0469fa",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-17.png",
+          "caption": "Own NI heat-exchanger, air/flue, fire-valve and seal restoration; confirm the exact model arrangement."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-worcester-bosch-70-90-7716100015",
+      "model": "Worcester Bosch 70/90",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 18,
+      "images": [
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 1,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "84e81883a0938fa6f50f78cf5a80a323a339aa622740566790eef6c00bef43ab",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-1.png",
+          "caption": "Own DanesmoorNI50–110 manual8716145074f05/01 and exact model scope; not Kitchen/Utility/System."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 2,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "301b1a403d5a83b48802cfe665dc30ec2bca9c3d70255c7904edfb1a73ad7da0",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-2.png",
+          "caption": "Own NI technical model/rating/burner context. Use the original units and actual label, not a similarly named modern kW range."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 3,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "d30c660ded9614e77b3c59f7052f510108e77e8484166a246ac2c8fb7412ab88",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-3.png",
+          "caption": "Own NI fuel/flue/output/nozzle/pressure table rows and original qualified reference notes; do not exchange models or fuel branches."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 4,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "da4346cbefbfdbee2d0924e19308006e11a6f4732ad32393b9cd3295c8404ce4",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-4.png",
+          "caption": "Own NI assembly: three-pin facia/strain-relief connection, three thermostat phials, retaining plug and burner sponge seal."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 5,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "bd5228b19c436cdbbf1597ac3e5448ba0bd466e08dc6671a4c817bdd6c526cfd",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-5.png",
+          "caption": "Own NI front/top/control-box access; protect phials and restore original fixings."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 6,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "6a8350df3ec382366d876f75955049e23c963d4da2054f3242ea82778a9b1290",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-6.png",
+          "caption": "Natural-flue draught location and0.75–5.1mmW.g. criteria; LLD cannot burn35second GasOil. New flue/stabiliser installation is separate work."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 7,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "51e59f13e28532ac4a9e9722b7b92ec0989d1a05f58c0fa0a63d65348118fc0b",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-7.png",
+          "caption": "Own NI actual BFP41/BFP11/AS47C pump: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are excluded."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 8,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "59651e3f6c705cc50c58c910de2dcf88a118a23f1cd93267750f5b0405307495",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-8.png",
+          "caption": "Own NI open-vent versus separately sealed water/feed/vent and installed safety arrangement; no universal fill/charge setting."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 12,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "c0f88ffd13a42b53b68feddcf2c2edf6abd8a39010ad917e2cc3f5def5159154",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-12.png",
+          "caption": "Own NI electrical-facia/three-pin connector release and twoM6 mounting screws/5mm key; water refill/vent/soundness. New installation/piping is separate."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 13,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "a9f02f3e2b89603310711d82fcaa430ef7b206949ba9fb2b0c8d51ede351c4a7",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-13.png",
+          "caption": "Own NI gauge preparation, B11gauge-alone note, pressure/after-spurting/15min then front-panel/5min sequence; source-staged method only."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 14,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "b95565db79401d1e43809f4c4ab75cbf6ca9a25cce7818e21ba57e88db45380d",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-14.png",
+          "caption": "Own captioned NI InterB9/B11 head/electrode/control figures; preserve actual tableB9B/B11C suffix qualification, not a replacement-equivalence claim."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 15,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "868b137cb9bfacd15a6a1545befdec5c4f7418e7e4355541975716fdbde18805",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-15.png",
+          "caption": "Own NI exact-model Fig16 baffles/heat shield/retainer arrangement;50/70 and70/90 branches distinct."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 16,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "c2d07b0577feb2d3f961b46c093129a0962570fc100b807cae4076d020999455",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-16.png",
+          "caption": "Own NI annual burner/nozzle/check-valve/filters and required isolation; not another generation service method."
+        },
+        {
+          "documentId": "danesmoor-ni-service-8716145074",
+          "page": 17,
+          "sourceSHA256": "dd5a6f27ee10fef97c3b78ae88e6236f814248c85d21bc410fbd1be858e22baf",
+          "sha256": "46160856fb271ca18d13a7c56173283e464e4b72f26916f16435620b2c0469fa",
+          "asset": "manual-pages/danesmoor-ni-service-8716145074/page-17.png",
+          "caption": "Own NI heat-exchanger, air/flue, fire-valve and seal restoration; confirm the exact model arrangement."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-hideaway-70b-41-313-83",
+      "model": "Hideaway 70B",
+      "gcNumber": "41-313-83",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 5,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "80357c1e7e0d1367ea5adcd8da787967e6d5665d42f331b8bde4476ec8a513e3",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-5.png",
+          "caption": "Original Hideaway 70B range-rating table: gross heat input, output and HOT burner pressure are different quantities. Match the actual recorded rating."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 6,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "0b45c5ad5763ed39d313481f011171c68502cea5ef41fe9937891eca706ab12f",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-6.png",
+          "caption": "Original gas and electrical supply requirements and casing-clearance context."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 7,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "0ceb43edebf0cf6a370310adba11ad103e0264d8a43d0116437d1e8f239900cc",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-7.png",
+          "caption": "Original open-vented water-system limits and pump/circuit arrangements. This boiler must not be connected to a sealed system."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 8,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "6e92d6779d38092ee7166838b8efde5ca7447624186b667a31239e42c8ae28e2",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-8.png",
+          "caption": "Original drain points, balanced-flue terminal and flue-length context."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 9,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "836fa4c40ba827b204eccb3e05de4be0277c74102d987987be5e12997bfefcee",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-9.png",
+          "caption": "Original compartment ventilation and balanced-flue terminal clearances. Room ventilation and cupboard ventilation are different requirements."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 12,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "59ae8d770f20314860cf1a5bfba8999c4d2bbed3afc57e07b56e3de38f2d58de",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-12.png",
+          "caption": "Original side-casing locations and terminal construction. Preserve the actual installed configuration."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 13,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "a045603e5f1245a7c99fbebe5458e84bcd1667e564beb1a26020677979f6640a",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-13.png",
+          "caption": "Original top-casing pegs, side-casing lugs and alternative support strap."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 14,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "eb12bd96de37c5be3ebd2882c4d62e5fffd1ad70f76c0617c141f32939fddada",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-14.png",
+          "caption": "Original electrical connector, earthing, cable restraint and common isolation arrangements."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 15,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "8d5f8e02ed9b27aabbd65b6df9a62efb2acc5432cc607f705a3f8e143dd6f521",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-15.png",
+          "caption": "Original gas controls, burner-pressure test point, pilot lighting and range-rating test instructions."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 16,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "b928e94585596af14f403a07316c15711c1e62c619fbf59e0152dc1c80e7f235",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-16.png",
+          "caption": "Original pilot spark/flame geometry, flame-failure test, relighting conditions and casing engagement."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 17,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "5d151b019d29b545e2c2a27cd25eaecff1844b0eeb6aa43c890929c654ff9765",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-17.png",
+          "caption": "Original service isolation, flueway access, combustion-cover and burner-cleaning diagrams."
+        },
+        {
+          "documentId": "hideaway-exact-22",
+          "page": 18,
+          "sourceSHA256": "4d6caf802fcaf9afbec03cb96854cd11f92dab183a111b93b6bf2c873ebe0fbc",
+          "sha256": "98c9e96d8fbd98cb7d289368354a8b49c699c074cb3188dc758867999a961012",
+          "asset": "manual-pages/glowworm-hideaway70b-221762a-1000/page-18.png",
+          "caption": "Original pilot, injector, baffle and thermostat-phial restoration diagrams. Adjacent component replacement applies only to the exact required repair."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -50696,7 +51167,8 @@
     "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
