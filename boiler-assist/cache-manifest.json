@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "528ffb2d60da1d86",
+  "buildId": "926033867a379635",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r83-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r84-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15048901,
-      "sha256": "27ade515efc10d13d7fdce7d85c0dd06de58969ae9898682903a37120c4648ee"
+      "bytes": 15076665,
+      "sha256": "ba3f98ba2911a62fbe27e6d0cb29bff379cfa61dcef4ee31b5315a07fbfe243b"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "a318800aa442d32567b1f9d897b82c07ccb9cd0ca660e049d5b275eb4cfcbb35"
+      "sha256": "4c3091842b69dd6ecf519c07de4ca6b860b6897c82f8f7493cdd0f413d508664"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "e9f76d34d3dc41e88b8c9d93aca2a0a8348e33891ed4220894a8b5dac0dbac03"
+      "sha256": "835203487d5dbda2e060bfe18991224ef7102190a1371393c97b9535264a2541"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2699879,
-      "sha256": "cc23b95ae42b49405b3d6661cdbbbc37c814997f255bd7720a23ad764d869789"
+      "bytes": 2716987,
+      "sha256": "4799ebd872a5b248bdaf7975807c6a25763772522ab6c6b5ccd1e438796c57ef"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2131339,
-      "sha256": "1ee47469cba36dfd928c85694ba2cdb1065ee1d42e420f05d10c79d6c5f23b97"
+      "bytes": 2145981,
+      "sha256": "655e4f01d716b0d32cb5f9afbeb86743063797e8ae0ec50914ccea5a86bc4424"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -8584,7 +8584,77 @@
       "url": "./manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-28.png",
       "bytes": 440835,
       "sha256": "3b6103ef4ba2a0da1d4da7d49b97b10c803ff0cd0855720c2afecfb5b2fa2b51"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-10.png",
+      "bytes": 214839,
+      "sha256": "0d772f0c27d71c936bff14f89e131224b7bb4edb759b912a88e19c9d33e63d7e"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-16.png",
+      "bytes": 395141,
+      "sha256": "b0a577a73bfd4fd1658d48ea8ccece2dd6aa67a2d9778297108d70a0ac689238"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-17.png",
+      "bytes": 423575,
+      "sha256": "7795289892b991284141b678b6a89527815156c3ac153b5cda666097b6a8176c"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-18.png",
+      "bytes": 498797,
+      "sha256": "95e4942b49539d0923401e8aaf639a43e8bf25772a0efeafcf92c7ff15f695c7"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-19.png",
+      "bytes": 498511,
+      "sha256": "84bb5c7f8ab24e7528a792da098140a6534f965dbd171805aa25e8a538c8b948"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-20.png",
+      "bytes": 454999,
+      "sha256": "2e702e19fbd3b5caaaf31ba3ed959f37153eda4c121252ee70a503cccfc98848"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-21.png",
+      "bytes": 470198,
+      "sha256": "49f5cbf14bab95d570acacf3ff0003e4fa05b2a1be5b28ae6807783d5dda8f80"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-22.png",
+      "bytes": 460682,
+      "sha256": "06b35a8ce80569748c06fb0c320c1d203ebd5aa006a5117748128c4da316820c"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-23.png",
+      "bytes": 492419,
+      "sha256": "0122fad708bdc609acb5cb78500421bd9956dda02f1866b9535db948cf32da6e"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-30.png",
+      "bytes": 528437,
+      "sha256": "de51f963ed9e4dc3b1b1362bc68f385127b9f91f24aecbd9d6898d3f78083d63"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-31.png",
+      "bytes": 522254,
+      "sha256": "ef8aa7aaca56321538712f5d389adc635927171c752cd81f417fb08bd886d6e6"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-32.png",
+      "bytes": 430596,
+      "sha256": "ab0b05aef3088fbf1bbd3010eec4aac15a468e25610e7a3d17ea78053805d357"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-49.png",
+      "bytes": 325766,
+      "sha256": "fb07dc666f3a5280f6080b320df9fcae5e454025cf595ed6935e16bfa304e58d"
+    },
+    {
+      "url": "./manual-pages/vaillant-exclusive-0020193968-03-2017/page-50.png",
+      "bytes": 132852,
+      "sha256": "5cca6cfcbd6ff65b8f1284e43ced40689e2bdebf297e96bdc339828eae6c134c"
     }
   ],
-  "totalBytes": 663062321
+  "totalBytes": 668970901
 }

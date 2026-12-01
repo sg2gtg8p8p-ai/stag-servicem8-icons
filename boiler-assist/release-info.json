@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r83-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r84-full-annual-gas",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7665,6 +7665,38 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "UK DOC0120 Rev3.2 February2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-exclusive-835-0010017064",
+      "gcNumber": "47-044-66",
+      "productNumber": "0010017064",
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "0020193968_03 /20.10.2017",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecotec-exclusive-843-0010017065",
+      "gcNumber": "47-044-67",
+      "productNumber": "0010017065",
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "0020193968_03 /20.10.2017",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -46496,6 +46528,256 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-exclusive-835-0010017064",
+      "model": "ecoTEC exclusive 835",
+      "gcNumber": "47-044-66",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 10,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "0d772f0c27d71c936bff14f89e131224b7bb4edb759b912a88e19c9d33e63d7e",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-10.png",
+          "caption": "Original front-casing securing screw, retaining clips and removal direction. Wall-mounting is outside annual servicing."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 16,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "b0a577a73bfd4fd1658d48ea8ccece2dd6aa67a2d9778297108d70a0ac689238",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-16.png",
+          "caption": "Original operating and installer-level controls for this ecoTEC exclusive revision."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 17,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "7795289892b991284141b678b6a89527815156c3ac153b5cda666097b6a8176c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-17.png",
+          "caption": "Original installation-assistant and test-programme menu contexts. Preserve gas type, heating and accessory settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 18,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "95e4942b49539d0923401e8aaf639a43e8bf25772a0efeafcf92c7ff15f695c7",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-18.png",
+          "caption": "Original P.00/P.01/P.02/P.06 check programmes and water-quality requirements. Calibration resets are not routine annual settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 19,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "84bb5c7f8ab24e7528a792da098140a6534f965dbd171805aa25e8a538c8b948",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-19.png",
+          "caption": "Original pressure, filling connection and valve identities for the actual sealed system."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 20,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "2e702e19fbd3b5caaaf31ba3ed959f37153eda4c121252ee70a503cccfc98848",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-20.png",
+          "caption": "Original filling/purging and separate835/843 condensate-trap methods; follow the exact model branch."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 21,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "49f5cbf14bab95d570acacf3ff0003e4fa05b2a1be5b28ae6807783d5dda8f80",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-21.png",
+          "caption": "Original843 trap closure, flue-integrity, gas-rate table and working-inlet pressure test points."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 22,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "06b35a8ce80569748c06fb0c320c1d203ebd5aa006a5117748128c4da316820c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-22.png",
+          "caption": "Original automatic combustion calibration in heating mode. Do not measure during S.93 or borrow another generation’s valve settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 23,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "0122fad708bdc609acb5cb78500421bd9956dda02f1866b9535db948cf32da6e",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-23.png",
+          "caption": "Original heating-mode continuation and conditional DHW calibration route. DHW completion uses S.14 and carries a scalding hazard."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 30,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "de51f963ed9e4dc3b1b1362bc68f385127b9f91f24aecbd9d6898d3f78083d63",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-30.png",
+          "caption": "Original compact thermal module removal and sealing precautions; replace flange seal and self-locking nuts when opened."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 31,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "ef8aa7aaca56321538712f5d389adc635927171c752cd81f417fb08bd886d6e6",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-31.png",
+          "caption": "Original heat-exchanger/burner cleaning and compact-module restoration. Do not undo the four exchanger stud nuts."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 32,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "ab0b05aef3088fbf1bbd3010eec4aac15a468e25610e7a3d17ea78053805d357",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-32.png",
+          "caption": "Original cold-water filter removal, draining and expansion-vessel checks; distinguish air precharge and water pressure."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 49,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "fb07dc666f3a5280f6080b320df9fcae5e454025cf595ed6935e16bfa304e58d",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-49.png",
+          "caption": "Original annual inspection and periodic maintenance schedule, items1–16."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 50,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "5cca6cfcbd6ff65b8f1284e43ced40689e2bdebf297e96bdc339828eae6c134c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-50.png",
+          "caption": "Original inspection/maintenance schedule continuation, items17–25; restore and test before recording actual work."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecotec-exclusive-843-0010017065",
+      "model": "ecoTEC exclusive 843",
+      "gcNumber": "47-044-67",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 10,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "0d772f0c27d71c936bff14f89e131224b7bb4edb759b912a88e19c9d33e63d7e",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-10.png",
+          "caption": "Original front-casing securing screw, retaining clips and removal direction. Wall-mounting is outside annual servicing."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 16,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "b0a577a73bfd4fd1658d48ea8ccece2dd6aa67a2d9778297108d70a0ac689238",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-16.png",
+          "caption": "Original operating and installer-level controls for this ecoTEC exclusive revision."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 17,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "7795289892b991284141b678b6a89527815156c3ac153b5cda666097b6a8176c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-17.png",
+          "caption": "Original installation-assistant and test-programme menu contexts. Preserve gas type, heating and accessory settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 18,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "95e4942b49539d0923401e8aaf639a43e8bf25772a0efeafcf92c7ff15f695c7",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-18.png",
+          "caption": "Original P.00/P.01/P.02/P.06 check programmes and water-quality requirements. Calibration resets are not routine annual settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 19,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "84bb5c7f8ab24e7528a792da098140a6534f965dbd171805aa25e8a538c8b948",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-19.png",
+          "caption": "Original pressure, filling connection and valve identities for the actual sealed system."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 20,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "2e702e19fbd3b5caaaf31ba3ed959f37153eda4c121252ee70a503cccfc98848",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-20.png",
+          "caption": "Original filling/purging and separate835/843 condensate-trap methods; follow the exact model branch."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 21,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "49f5cbf14bab95d570acacf3ff0003e4fa05b2a1be5b28ae6807783d5dda8f80",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-21.png",
+          "caption": "Original843 trap closure, flue-integrity, gas-rate table and working-inlet pressure test points."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 22,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "06b35a8ce80569748c06fb0c320c1d203ebd5aa006a5117748128c4da316820c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-22.png",
+          "caption": "Original automatic combustion calibration in heating mode. Do not measure during S.93 or borrow another generation’s valve settings."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 23,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "0122fad708bdc609acb5cb78500421bd9956dda02f1866b9535db948cf32da6e",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-23.png",
+          "caption": "Original heating-mode continuation and conditional DHW calibration route. DHW completion uses S.14 and carries a scalding hazard."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 30,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "de51f963ed9e4dc3b1b1362bc68f385127b9f91f24aecbd9d6898d3f78083d63",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-30.png",
+          "caption": "Original compact thermal module removal and sealing precautions; replace flange seal and self-locking nuts when opened."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 31,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "ef8aa7aaca56321538712f5d389adc635927171c752cd81f417fb08bd886d6e6",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-31.png",
+          "caption": "Original heat-exchanger/burner cleaning and compact-module restoration. Do not undo the four exchanger stud nuts."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 32,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "ab0b05aef3088fbf1bbd3010eec4aac15a468e25610e7a3d17ea78053805d357",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-32.png",
+          "caption": "Original cold-water filter removal, draining and expansion-vessel checks; distinguish air precharge and water pressure."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 49,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "fb07dc666f3a5280f6080b320df9fcae5e454025cf595ed6935e16bfa304e58d",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-49.png",
+          "caption": "Original annual inspection and periodic maintenance schedule, items1–16."
+        },
+        {
+          "documentId": "vaillant-exclusive-0020193968-03-2017",
+          "page": 50,
+          "sourceSHA256": "96b5dcd0c0e9311b8139dd5202d80741db4c311a8c51f0b00625357ff12674f1",
+          "sha256": "5cca6cfcbd6ff65b8f1284e43ced40689e2bdebf297e96bdc339828eae6c134c",
+          "asset": "manual-pages/vaillant-exclusive-0020193968-03-2017/page-50.png",
+          "caption": "Original inspection/maintenance schedule continuation, items17–25; restore and test before recording actual work."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -46697,7 +46979,8 @@
     "Expands 5 exact-model annual guides from 0 to 129 tasks, with 1123 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1160 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1195 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
