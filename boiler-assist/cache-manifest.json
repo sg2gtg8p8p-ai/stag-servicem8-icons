@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "6dbf55c0c8336245",
+  "buildId": "528ffb2d60da1d86",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r82-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r83-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14990005,
-      "sha256": "3dd0ad83aa07e28cfe2c61f8047d0266f0f650539d47fed9f70936530d700f65"
+      "bytes": 15048901,
+      "sha256": "27ade515efc10d13d7fdce7d85c0dd06de58969ae9898682903a37120c4648ee"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "f8c3bb6ca3e72c1c2e1b20f51a53fd48d6daa4c880a12ac9414cfbbfc79c1aad"
+      "sha256": "a318800aa442d32567b1f9d897b82c07ccb9cd0ca660e049d5b275eb4cfcbb35"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "a35bc35835823277603ff88160568f37044e387bf4e3e40032c7d811f62ac9ad"
+      "sha256": "e9f76d34d3dc41e88b8c9d93aca2a0a8348e33891ed4220894a8b5dac0dbac03"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2652874,
-      "sha256": "b976877e5f8be10ea91c421f82d411be3fc106201cab89bc3cdc0a2752b82d3d"
+      "bytes": 2699879,
+      "sha256": "cc23b95ae42b49405b3d6661cdbbbc37c814997f255bd7720a23ad764d869789"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2092031,
-      "sha256": "45c2542d7cec6429f4fc38cb619788689adde15efafaddbf44c693c6d974881e"
+      "bytes": 2131339,
+      "sha256": "1ee47469cba36dfd928c85694ba2cdb1065ee1d42e420f05d10c79d6c5f23b97"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -8459,7 +8459,132 @@
       "url": "./manual-pages/grant-wallhung-internal-doc0126-rev31-2025/page-62.png",
       "bytes": 594082,
       "sha256": "93359aaadc91071721970aabff750f7fae3bb499c40241a87dda8fbf8cb98e09"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-6.png",
+      "bytes": 418266,
+      "sha256": "2a97bd29d3eded425ca913bea5ff1bbb66877b07f0710210d5dd960911db6e43"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-10.png",
+      "bytes": 542038,
+      "sha256": "332f8185086c76ebb2a518ffcf8eea6178a544906522afa262d38ddd7e57e933"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-12.png",
+      "bytes": 404761,
+      "sha256": "97d6a8cecc5cb19ffebc17c6c3169213dc2fcc5a63abdcc0b470d72c470aed51"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-13.png",
+      "bytes": 566107,
+      "sha256": "cc34e1f9643c6563040edf5491da3b2ec15e36342287008e7387d94fb64c833d"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-25.png",
+      "bytes": 353594,
+      "sha256": "0a4661f8a8f831d1eb2005921c3cfb35d82ad2f544cce1f658b2c13304fe77ec"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-26.png",
+      "bytes": 413235,
+      "sha256": "be8cf95debf397fe8ca3360cc2752e801892ed701ca7ed4c3034c753a6341215"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-30.png",
+      "bytes": 411356,
+      "sha256": "29db804ae6ac79c1e2abfb4bfbe6f312059084764724fee6c79ea2b94412a982"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-33.png",
+      "bytes": 530805,
+      "sha256": "169c7c720cb9976d66d262a086d6877e92285daff60636ef6ee330fb662e080b"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-34.png",
+      "bytes": 249363,
+      "sha256": "0d349451792fccb4e09dbee35c9ae5fde775b962b6c8892b6aeef17adf51a886"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-35.png",
+      "bytes": 179667,
+      "sha256": "3f29256a9b3f72c5daf7957c2c294ae47baaca1a9f7985aeece5e9681925c252"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-36.png",
+      "bytes": 457686,
+      "sha256": "5d031d30f1a1846685907620e9a79a780c0250b6a636d674b15fc016f57ac9be"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-37.png",
+      "bytes": 382541,
+      "sha256": "3533e7e721777a16b62ed762cb48dd95a189d0bd66c608bf5e7071b588e4782a"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-38.png",
+      "bytes": 484912,
+      "sha256": "b0884560a6a9a517440d5eb97f78138d5f0607f95959afebe5bfe560d25f7deb"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-39.png",
+      "bytes": 328619,
+      "sha256": "c7c7cef8a9a47392093261790acc921b385673efa52891d01db61d346ff61651"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-40.png",
+      "bytes": 318838,
+      "sha256": "408b8531f783b8b11d0f24e8df21044e313f4daf65b040e4ae2f620c34fc79e8"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-41.png",
+      "bytes": 395808,
+      "sha256": "d4df3631a7fb051482f03d97bd159b9c2822c603c90f7a58eff784cdada90399"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-42.png",
+      "bytes": 371579,
+      "sha256": "1cdc3c8c61b1c460b805375bd319448989205d8a02f03f9acaa0e23ce64d965a"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-43.png",
+      "bytes": 404032,
+      "sha256": "a174361cbd836ff8d18f3f1de08be38e94b6d8967ceb309fc41eb7d0c78e6bf3"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-44.png",
+      "bytes": 330691,
+      "sha256": "4449a649ebac738651f31d2efa8de1ecd9e5f9d1e7ec0c15d01fba0a49d2faa7"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-55.png",
+      "bytes": 289437,
+      "sha256": "595dcaa6536fc116fd7b7b9b01589dfb4f2a5fea8113f2d2777b3d38ce30e362"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-68.png",
+      "bytes": 247722,
+      "sha256": "38646853320ddc669313d8800ec2b4b7142e41731b5b383072e19aae250a59dd"
+    },
+    {
+      "url": "./manual-pages/keston-combi2-236467-a03-2023/page-69.png",
+      "bytes": 447088,
+      "sha256": "946e01697dacf7dcff30658de124bdc58aa95a7ef9f79b5056c855a930fbae08"
+    },
+    {
+      "url": "./manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-6.png",
+      "bytes": 277836,
+      "sha256": "3564501b0e77843076e3c0acac797f4d9cd3c96939539e3e4f08ad524de43a38"
+    },
+    {
+      "url": "./manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-23.png",
+      "bytes": 364578,
+      "sha256": "53e3a6990899da8a342b540f2ec9e3c33522ab29c53f99c06371a21941ddd1a5"
+    },
+    {
+      "url": "./manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-28.png",
+      "bytes": 440835,
+      "sha256": "3b6103ef4ba2a0da1d4da7d49b97b10c803ff0cd0855720c2afecfb5b2fa2b51"
     }
   ],
-  "totalBytes": 653305718
+  "totalBytes": 663062321
 }

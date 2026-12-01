@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r82-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r83-full-annual-gas-oil",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7601,6 +7601,70 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "UK DOC0126 Rev3.1 February2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "keston-keston-combi-2-c30-47-930-09",
+      "gcNumber": "47-930-09",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "UIN236467 A03 /04-2023",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "keston-keston-combi-2-c35-47-930-10",
+      "gcNumber": "47-930-10",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "UIN236467 A03 /04-2023",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-utility-system-15-26-vtxs15-26",
+      "gcNumber": null,
+      "productNumber": "VTXS15/26",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0120 Rev3.2 February2026",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-utility-system-26-46-vtxs26-46",
+      "gcNumber": null,
+      "productNumber": "VTXS26/46",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0120 Rev3.2 February2026",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -45684,6 +45748,754 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "keston-keston-combi-2-c30-47-930-09",
+      "model": "Keston Combi 2 C30",
+      "gcNumber": "47-930-09",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 6,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "2a97bd29d3eded425ca913bea5ff1bbb66877b07f0710210d5dd960911db6e43",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-6.png",
+          "caption": "Original C30/C35 CH and DHW gas-rate/input references. Use only the supported metric gross-input/calorific-value route; no imperial conversion is supplied by this guide."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 10,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "332f8185086c76ebb2a518ffcf8eea6178a544906522afa262d38ddd7e57e933",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-10.png",
+          "caption": "Original gas-inlet pressure and gas-cock pressure-loss context. The low-pressure delivery statement is not a universal inlet-pressure pass."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 12,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "97d6a8cecc5cb19ffebc17c6c3169213dc2fcc5a63abdcc0b470d72c470aed51",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-12.png",
+          "caption": "Original sealed-system vessel and pressure requirements. Distinguish vessel air charge, cold water pressure and maximum hot pressure."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 13,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "cc34e1f9643c6563040edf5491da3b2ec15e36342287008e7387d94fb64c833d",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-13.png",
+          "caption": "Original system-water treatment and balancing context. Match aluminium-compatible treatment and actual system design."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 25,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "0a4661f8a8f831d1eb2005921c3cfb35d82ad2f544cce1f658b2c13304fe77ec",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-25.png",
+          "caption": "Original water-isolation and filling-loop connections; match the actual fitted valve arrangement."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 26,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "be8cf95debf397fe8ca3360cc2752e801892ed701ca7ed4c3034c753a6341215",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-26.png",
+          "caption": "Original filling and top-up valve positions. Restore operating positions and disconnect the filling hose after use."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 30,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "29db804ae6ac79c1e2abfb4bfbe6f312059084764724fee6c79ea2b94412a982",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-30.png",
+          "caption": "Original preliminary electrical/gas checks and gas-cock test point. The air/gas ratio valve is factory set and must not be adjusted."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 33,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "169c7c720cb9976d66d262a086d6877e92285daff60636ef6ee330fb662e080b",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-33.png",
+          "caption": "Original lighting, gauge connection and operating-control identities. Protected, assembled and filled circuits are prerequisites for powered tests."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 34,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "0d349451792fccb4e09dbee35c9ae5fde775b962b6c8892b6aeef17adf51a886",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-34.png",
+          "caption": "Original operating modes and first-power venting context. Preserve the actual user controls and programmed settings."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 35,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "3f29256a9b3f72c5daf7957c2c294ae47baaca1a9f7985aeece5e9681925c252",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-35.png",
+          "caption": "Original maximum-DHW and minimum-rate service menus. Use this Combi2 menu sequence and adequate cooling load."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 36,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "5d031d30f1a1846685907620e9a79a780c0250b6a636d674b15fc016f57ac9be",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-36.png",
+          "caption": "Original DHW/CH operation, gas-rate, overrun and system-pressure checks."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 37,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "3533e7e721777a16b62ed762cb48dd95a189d0bd66c608bf5e7071b588e4782a",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-37.png",
+          "caption": "Original restart, safety and handover context. An unresolved fault requires investigation rather than repeated resetting."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 38,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "b0884560a6a9a517440d5eb97f78138d5f0607f95959afebe5bfe560d25f7deb",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-38.png",
+          "caption": "Original annual servicing schedule and combustion-led cleaning decision. Resolve any unsafe condition before operation."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 39,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "c7c7cef8a9a47392093261790acc921b385673efa52891d01db61d346ff61651",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-39.png",
+          "caption": "Original isolated servicing access and CH/DHW draining arrangements."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 40,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "408b8531f783b8b11d0f24e8df21044e313f4daf65b040e4ae2f620c34fc79e8",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-40.png",
+          "caption": "Original front-panel and flue-manifold removal and restoration diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 41,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "d4df3631a7fb051482f03d97bd159b9c2822c603c90f7a58eff784cdada90399",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-41.png",
+          "caption": "Original fan, venturi and gas-injector cleaning and seal inspection diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 42,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "1cdc3c8c61b1c460b805375bd319448989205d8a02f03f9acaa0e23ce64d965a",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-42.png",
+          "caption": "Original burner and heat-exchanger removal, cleaning and restoration diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 43,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "a174361cbd836ff8d18f3f1de08be38e94b6d8967ceb309fc41eb7d0c78e6bf3",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-43.png",
+          "caption": "Original ignition/flame electrode geometry and condensate-trap removal, cleaning and water-refill diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 44,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "4449a649ebac738651f31d2efa8de1ecd9e5f9d1e7ec0c15d01fba0a49d2faa7",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-44.png",
+          "caption": "Original DHW filter/cartridge cleaning method in section3.11. Adjacent replacement sections are not routine annual instructions."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 55,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "595dcaa6536fc116fd7b7b9b01589dfb4f2a5fea8113f2d2777b3d38ce30e362",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-55.png",
+          "caption": "Original expansion-vessel charge-point location and0.75bar recharge reference. Replacement requires the exact applicable repair procedure."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 68,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "38646853320ddc669313d8800ec2b4b7142e41731b5b383072e19aae250a59dd",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-68.png",
+          "caption": "Original commissioning combustion flowchart: both CO and ratio conditions apply; unresolved failures require stopping and manufacturer advice."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 69,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "946e01697dacf7dcff30658de124bdc58aa95a7ef9f79b5056c855a930fbae08",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-69.png",
+          "caption": "Original commissioning combustion-flowchart continuation and maximum/minimum test decisions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "keston-keston-combi-2-c35-47-930-10",
+      "model": "Keston Combi 2 C35",
+      "gcNumber": "47-930-10",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 6,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "2a97bd29d3eded425ca913bea5ff1bbb66877b07f0710210d5dd960911db6e43",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-6.png",
+          "caption": "Original C30/C35 CH and DHW gas-rate/input references. Use only the supported metric gross-input/calorific-value route; no imperial conversion is supplied by this guide."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 10,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "332f8185086c76ebb2a518ffcf8eea6178a544906522afa262d38ddd7e57e933",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-10.png",
+          "caption": "Original gas-inlet pressure and gas-cock pressure-loss context. The low-pressure delivery statement is not a universal inlet-pressure pass."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 12,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "97d6a8cecc5cb19ffebc17c6c3169213dc2fcc5a63abdcc0b470d72c470aed51",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-12.png",
+          "caption": "Original sealed-system vessel and pressure requirements. Distinguish vessel air charge, cold water pressure and maximum hot pressure."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 13,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "cc34e1f9643c6563040edf5491da3b2ec15e36342287008e7387d94fb64c833d",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-13.png",
+          "caption": "Original system-water treatment and balancing context. Match aluminium-compatible treatment and actual system design."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 25,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "0a4661f8a8f831d1eb2005921c3cfb35d82ad2f544cce1f658b2c13304fe77ec",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-25.png",
+          "caption": "Original water-isolation and filling-loop connections; match the actual fitted valve arrangement."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 26,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "be8cf95debf397fe8ca3360cc2752e801892ed701ca7ed4c3034c753a6341215",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-26.png",
+          "caption": "Original filling and top-up valve positions. Restore operating positions and disconnect the filling hose after use."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 30,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "29db804ae6ac79c1e2abfb4bfbe6f312059084764724fee6c79ea2b94412a982",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-30.png",
+          "caption": "Original preliminary electrical/gas checks and gas-cock test point. The air/gas ratio valve is factory set and must not be adjusted."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 33,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "169c7c720cb9976d66d262a086d6877e92285daff60636ef6ee330fb662e080b",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-33.png",
+          "caption": "Original lighting, gauge connection and operating-control identities. Protected, assembled and filled circuits are prerequisites for powered tests."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 34,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "0d349451792fccb4e09dbee35c9ae5fde775b962b6c8892b6aeef17adf51a886",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-34.png",
+          "caption": "Original operating modes and first-power venting context. Preserve the actual user controls and programmed settings."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 35,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "3f29256a9b3f72c5daf7957c2c294ae47baaca1a9f7985aeece5e9681925c252",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-35.png",
+          "caption": "Original maximum-DHW and minimum-rate service menus. Use this Combi2 menu sequence and adequate cooling load."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 36,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "5d031d30f1a1846685907620e9a79a780c0250b6a636d674b15fc016f57ac9be",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-36.png",
+          "caption": "Original DHW/CH operation, gas-rate, overrun and system-pressure checks."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 37,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "3533e7e721777a16b62ed762cb48dd95a189d0bd66c608bf5e7071b588e4782a",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-37.png",
+          "caption": "Original restart, safety and handover context. An unresolved fault requires investigation rather than repeated resetting."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 38,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "b0884560a6a9a517440d5eb97f78138d5f0607f95959afebe5bfe560d25f7deb",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-38.png",
+          "caption": "Original annual servicing schedule and combustion-led cleaning decision. Resolve any unsafe condition before operation."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 39,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "c7c7cef8a9a47392093261790acc921b385673efa52891d01db61d346ff61651",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-39.png",
+          "caption": "Original isolated servicing access and CH/DHW draining arrangements."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 40,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "408b8531f783b8b11d0f24e8df21044e313f4daf65b040e4ae2f620c34fc79e8",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-40.png",
+          "caption": "Original front-panel and flue-manifold removal and restoration diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 41,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "d4df3631a7fb051482f03d97bd159b9c2822c603c90f7a58eff784cdada90399",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-41.png",
+          "caption": "Original fan, venturi and gas-injector cleaning and seal inspection diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 42,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "1cdc3c8c61b1c460b805375bd319448989205d8a02f03f9acaa0e23ce64d965a",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-42.png",
+          "caption": "Original burner and heat-exchanger removal, cleaning and restoration diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 43,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "a174361cbd836ff8d18f3f1de08be38e94b6d8967ceb309fc41eb7d0c78e6bf3",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-43.png",
+          "caption": "Original ignition/flame electrode geometry and condensate-trap removal, cleaning and water-refill diagrams."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 44,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "4449a649ebac738651f31d2efa8de1ecd9e5f9d1e7ec0c15d01fba0a49d2faa7",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-44.png",
+          "caption": "Original DHW filter/cartridge cleaning method in section3.11. Adjacent replacement sections are not routine annual instructions."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 55,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "595dcaa6536fc116fd7b7b9b01589dfb4f2a5fea8113f2d2777b3d38ce30e362",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-55.png",
+          "caption": "Original expansion-vessel charge-point location and0.75bar recharge reference. Replacement requires the exact applicable repair procedure."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 68,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "38646853320ddc669313d8800ec2b4b7142e41731b5b383072e19aae250a59dd",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-68.png",
+          "caption": "Original commissioning combustion flowchart: both CO and ratio conditions apply; unresolved failures require stopping and manufacturer advice."
+        },
+        {
+          "documentId": "keston-combi2-236467-a03-2023",
+          "page": 69,
+          "sourceSHA256": "3b9ceecc9075eb6e400868353f30cf9ca5b10c55b3e7ac23c349e9b9af3cdf90",
+          "sha256": "946e01697dacf7dcff30658de124bdc58aa95a7ef9f79b5056c855a930fbae08",
+          "asset": "manual-pages/keston-combi2-236467-a03-2023/page-69.png",
+          "caption": "Original commissioning combustion-flowchart continuation and maximum/minimum test decisions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-utility-system-15-26-vtxs15-26",
+      "model": "Vortex Pro Utility System 15/26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 24,
+      "images": [
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 5,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3ca45e3beec4f904868f77b45ef0e316ca66608c34bd15b8d05555c213fd5e83",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-5.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 6,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3564501b0e77843076e3c0acac797f4d9cd3c96939539e3e4f08ad524de43a38",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-6.png",
+          "caption": "Own Pro System data: cold water0.5-1.0bar, supplied vessel1bar and model-specific volumes. Capacity footnote0.3bar charge/0.5bar cold is a different basis, not an annual recharge target."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 7,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "a506b9a2ee11955dbad4773edd86af50eaa829f1d7cf318d058f241e8abb46e2",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-7.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 12,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "5ce8e09dd1798f0fb9268240225156d5d84606fe107d36a5b34381a37de1307a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-12.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 13,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "86a7d5d206b9459b0353e522e8a9240ae39597454fc4d2fba8848e55c710738b",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-13.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 17,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "d383b8800426b5cc318b7b61ee05e8c22c146c1527a32e27a52506ef8be983cb",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-17.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 19,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "f06cdfba607bd9a2c3feacf18645d16ff6622bfdf298c59bcb7a7d497add7d02",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-19.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 21,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "b900791fc012e453ee00a769f0f1c772db09cb0cda4ba7358a6e8df0627d17e4",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-21.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 22,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2e2eda7873e083fe822db0db009e564d20aecd63f996847e866b8e1e25deef1e",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-22.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 23,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "53e3a6990899da8a342b540f2ec9e3c33522ab29c53f99c06371a21941ddd1a5",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-23.png",
+          "caption": "Pro System actual factory vessel, gauge, safety valve and manual vents; cold water-zero annual air-charge check and actual static-head/design relation. Supplied1.0bar and maximum1.5bar are vessel-air contexts."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 28,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3b6103ef4ba2a0da1d4da7d49b97b10c803ff0cd0855720c2afecfb5b2fa2b51",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-28.png",
+          "caption": "Own room/compartment air-supply arrangements and exact output ventilation table. Annual check only; new flue design/installation is separate work."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 38,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "cc4ad619a8d222b51a0dc44365995e11a99b4a249b7285a7850a6e958436cf99",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-38.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 39,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "94b5d4afdd04b45831c96eb3112cec077a5ad25e28fb26a65b41669b18802a16",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-39.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 40,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "57b0b84142674a3023045134aa270ddc4eba246f6b8d12089c280cd95da38077",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-40.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 42,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2fe2fbcb5aa753f8073f3526ed9518a3cc689e03d0fda50a9686b2119aabf087",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-42.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 43,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2edaf0b2a3431ded1ba7f64249104eee48ea41a2cf24290fb827d2a2bdbfe27f",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-43.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 44,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "1cd40db10cfd79344515d1958856640f6afe87785d3ba5ad74b00b0846b1b2ce",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-44.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 45,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "25211ae89ee2fdaa493e59388940ebc79e76cd650333e59b5987800bb55f14f2",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-45.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 46,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "6a2fce86e41f3a9063e5a834bbbb23111421fad05683e30fc1335d3f63843cc6",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-46.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 47,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3c12d20bc9ae13f8c48e3c0b35c2b9adb5eb2f260ad551b112297dbe6ebb674a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-47.png",
+          "caption": "Smaller RDB2.2 BX Utility15/26 and26/46: use the RIGHT-column all-model photocell, air/fan and oil-pump-filter maintenance only. The LEFT-column RDB3.2 burner-head method is excluded; use own page46 and Figures10-3–10-5 for the smaller BX head/electrodes."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 48,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3bdab53938b55987ce4bcd3483a86a9d1a86abc03d4fae156de1a2d83982e64b",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-48.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 59,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "39549e056cd85040d7a626f0d21536e49ef4da05e069296cd978bbecea171ff1",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-59.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 64,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "1d4d4df7b5d7d0f3e2c1c95f639f5d8c6020ac756865848a69fd272bc3c2660a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-64.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 65,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "4783b4b53ec5a7a7cc1dc659cf7874a1654d6fa1d42e9aa7f4bd0667ebd9ec95",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-65.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-utility-system-26-46-vtxs26-46",
+      "model": "Vortex Pro Utility System 26/46",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 24,
+      "images": [
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 5,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3ca45e3beec4f904868f77b45ef0e316ca66608c34bd15b8d05555c213fd5e83",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-5.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 6,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3564501b0e77843076e3c0acac797f4d9cd3c96939539e3e4f08ad524de43a38",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-6.png",
+          "caption": "Own Pro System data: cold water0.5-1.0bar, supplied vessel1bar and model-specific volumes. Capacity footnote0.3bar charge/0.5bar cold is a different basis, not an annual recharge target."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 7,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "a506b9a2ee11955dbad4773edd86af50eaa829f1d7cf318d058f241e8abb46e2",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-7.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 12,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "5ce8e09dd1798f0fb9268240225156d5d84606fe107d36a5b34381a37de1307a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-12.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 13,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "86a7d5d206b9459b0353e522e8a9240ae39597454fc4d2fba8848e55c710738b",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-13.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 17,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "d383b8800426b5cc318b7b61ee05e8c22c146c1527a32e27a52506ef8be983cb",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-17.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 19,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "f06cdfba607bd9a2c3feacf18645d16ff6622bfdf298c59bcb7a7d497add7d02",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-19.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 21,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "b900791fc012e453ee00a769f0f1c772db09cb0cda4ba7358a6e8df0627d17e4",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-21.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 22,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2e2eda7873e083fe822db0db009e564d20aecd63f996847e866b8e1e25deef1e",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-22.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 23,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "53e3a6990899da8a342b540f2ec9e3c33522ab29c53f99c06371a21941ddd1a5",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-23.png",
+          "caption": "Pro System actual factory vessel, gauge, safety valve and manual vents; cold water-zero annual air-charge check and actual static-head/design relation. Supplied1.0bar and maximum1.5bar are vessel-air contexts."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 28,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3b6103ef4ba2a0da1d4da7d49b97b10c803ff0cd0855720c2afecfb5b2fa2b51",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-28.png",
+          "caption": "Own room/compartment air-supply arrangements and exact output ventilation table. Annual check only; new flue design/installation is separate work."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 38,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "cc4ad619a8d222b51a0dc44365995e11a99b4a249b7285a7850a6e958436cf99",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-38.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 39,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "94b5d4afdd04b45831c96eb3112cec077a5ad25e28fb26a65b41669b18802a16",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-39.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 40,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "57b0b84142674a3023045134aa270ddc4eba246f6b8d12089c280cd95da38077",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-40.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 42,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2fe2fbcb5aa753f8073f3526ed9518a3cc689e03d0fda50a9686b2119aabf087",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-42.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 43,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "2edaf0b2a3431ded1ba7f64249104eee48ea41a2cf24290fb827d2a2bdbfe27f",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-43.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 44,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "1cd40db10cfd79344515d1958856640f6afe87785d3ba5ad74b00b0846b1b2ce",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-44.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 45,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "25211ae89ee2fdaa493e59388940ebc79e76cd650333e59b5987800bb55f14f2",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-45.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 46,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "6a2fce86e41f3a9063e5a834bbbb23111421fad05683e30fc1335d3f63843cc6",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-46.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 47,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3c12d20bc9ae13f8c48e3c0b35c2b9adb5eb2f260ad551b112297dbe6ebb674a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-47.png",
+          "caption": "Smaller RDB2.2 BX Utility15/26 and26/46: use the RIGHT-column all-model photocell, air/fan and oil-pump-filter maintenance only. The LEFT-column RDB3.2 burner-head method is excluded; use own page46 and Figures10-3–10-5 for the smaller BX head/electrodes."
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 48,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "3bdab53938b55987ce4bcd3483a86a9d1a86abc03d4fae156de1a2d83982e64b",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-48.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 59,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "39549e056cd85040d7a626f0d21536e49ef4da05e069296cd978bbecea171ff1",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-59.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 64,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "1d4d4df7b5d7d0f3e2c1c95f639f5d8c6020ac756865848a69fd272bc3c2660a",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-64.png"
+        },
+        {
+          "documentId": "grant-pro-utility-ukdoc0120-rev32-202602",
+          "page": 65,
+          "sourceSHA256": "272163ab3e1efdf987a27acb1612f26d151794b1cb20a852d1ff2b330e584c8f",
+          "sha256": "4783b4b53ec5a7a7cc1dc659cf7874a1654d6fa1d42e9aa7f4bd0667ebd9ec95",
+          "asset": "manual-pages/grant-pro-utility-ukdoc0120-rev32-202602/page-65.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -45884,7 +46696,8 @@
     "Expands 8 exact-model annual guides from 0 to 200 tasks, with 1082 total original source-page images. 8 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 8 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1717 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 5 exact-model annual guides from 0 to 129 tasks, with 1123 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1160 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1195 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1195 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
