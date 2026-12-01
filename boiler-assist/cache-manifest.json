@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "51d6cde72f6c0cee",
+  "buildId": "04ca10a62f4717c0",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r87-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r88-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15352201,
-      "sha256": "88f7882a764c1100308fe22afa9c4fa9ee8b91f77906a830b684bc76a70d2bdf"
+      "bytes": 15362769,
+      "sha256": "ae6d54339e74cc9a76ec7425987163c0985831cacf0b89587b7d3c6cb2f5abc1"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "8a51a6451e5ea1c8a043261037feb7981d1e2ded91bb716932381516e84f0567"
+      "sha256": "973c12a629f10baaa6854d9e721d0e99840a149cd6a8f581ce9b26d9d94f0786"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "a428d7d90dca4dc88009443927425d70a6ad12753ece73737780c2e392253c81"
+      "sha256": "1cff75c15bd25c82c86df934e82d082b80650ae2a8db501704c894e379becfa5"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2978510,
-      "sha256": "377de1b3f914f579e7e1aebc5037deb8549d2cb8ebc8a472968c287794d9a4b7"
+      "bytes": 2987262,
+      "sha256": "4c80d4f2098c05b7ab9a3c7cc5b4c0c2e9ecccd1724273454dec7d733a5f16e9"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2384727,
-      "sha256": "45897fe1bb1775085c49d5de3d0ccb5aa19705f870a2499567d43b3e8d63f71e"
+      "bytes": 2391655,
+      "sha256": "ca2eff9e305fc99336dd5b1d2aecca9f9705b736ea787535a0e90ff311dc6c46"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9084,7 +9084,87 @@
       "url": "./manual-pages/glowworm-hideaway70b-221762a-1000/page-18.png",
       "bytes": 439943,
       "sha256": "98c9e96d8fbd98cb7d289368354a8b49c699c074cb3188dc758867999a961012"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-6.png",
+      "bytes": 227210,
+      "sha256": "2086171a762859b0256945444cdc60e4e563b95d4bfc097459170b403d4ffda1"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-10.png",
+      "bytes": 330238,
+      "sha256": "5964c129092ea71f659460b0dc5a6198ffb794731d3df93cbd360ced8d2f0caa"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-25.png",
+      "bytes": 245220,
+      "sha256": "a56e0a381c75a50c0f25bf74496743067e3d862072fdae598b5254f4c5c48fdf"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-31.png",
+      "bytes": 200521,
+      "sha256": "419790b445fbc612f275aa44644741f7ad6d1ea86afeb2e215e40dec94fa8057"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-32.png",
+      "bytes": 273433,
+      "sha256": "9b5fe5ae72ef552ca2a301399c3f2c7f0878994fcb506c574949f901e7bca3ef"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-33.png",
+      "bytes": 123173,
+      "sha256": "784dd4b199541eb4c59c83e1b4d7bc8837e16ae5ee27a6077484949a349ea24b"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-34.png",
+      "bytes": 117883,
+      "sha256": "c593b98829822139fbc2dbd4620cbfaeee07a3899dc0b7362d51e5a00dc0b2c3"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-35.png",
+      "bytes": 247757,
+      "sha256": "02a986fcf87e80c53cf4c1d92ffe227dd43536db196167be86623450029dad17"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-37.png",
+      "bytes": 305491,
+      "sha256": "b100ee0d3c0aeedd29a8877a1ad7ab57ab26fa49874c270d8c7479a1af05dbf4"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-38.png",
+      "bytes": 169796,
+      "sha256": "d463c65631835ae308fcfabc3fad1c806cfcf824229fd4599cc2104f1e971e01"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-39.png",
+      "bytes": 241002,
+      "sha256": "59127fddaf05676c698c6ba6838bad00f1f9e5b6675c88b3c8cd35083d4834d8"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-40.png",
+      "bytes": 278442,
+      "sha256": "a152c9f97dbd794c5e3d9a049e6c21a846da18de38bd130060017ea50b43b8bf"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-41.png",
+      "bytes": 290128,
+      "sha256": "4af5835d8d60262b133fe1d540fe39416a5c0dde9eac369c694e564241bd795b"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-42.png",
+      "bytes": 214527,
+      "sha256": "060ad3bbc71b362affe4eac4b53c3d9b6ce0580469f01537b2a1d59da3cfe411"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-62.png",
+      "bytes": 166509,
+      "sha256": "17faead1b46ad9cde2ef2067eaae8baea87598c7e00db5f2a2feef76e42f114c"
+    },
+    {
+      "url": "./manual-pages/keston-system2-s30-236468a03/page-63.png",
+      "bytes": 296595,
+      "sha256": "7a31a396b62e3f1ea80c240feab447830713bb3452b5b53c655689983e5a4e1e"
     }
   ],
-  "totalBytes": 719907063
+  "totalBytes": 723661236
 }

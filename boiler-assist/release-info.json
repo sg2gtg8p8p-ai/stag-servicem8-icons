@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r87-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r88-full-annual-gas",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8049,6 +8049,22 @@
       "newConditionalTasks": 1,
       "status": "complete",
       "sourceReference": "221762A.10.00",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "keston-keston-system-2-s30-41-930-54",
+      "gcNumber": "41-930-54",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "UIN 236468 A03 (04/2023)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -50963,6 +50979,147 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "keston-keston-system-2-s30-41-930-54",
+      "model": "Keston System 2 S30",
+      "gcNumber": "41-930-54",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "ks2-236468a03",
+          "page": 6,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "2086171a762859b0256945444cdc60e4e563b95d4bfc097459170b403d4ffda1",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-6.png",
+          "caption": "Original System 2 S30 identity and performance tables. Use the correct input, output and calorific-value context."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 10,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "5964c129092ea71f659460b0dc5a6198ffb794731d3df93cbd360ced8d2f0caa",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-10.png",
+          "caption": "Original gas-supply, electrical-isolation and condensate requirements."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 25,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "a56e0a381c75a50c0f25bf74496743067e3d862072fdae598b5254f4c5c48fdf",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-25.png",
+          "caption": "Original CH/gas connection, automatic-air-vent and filling reference."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 31,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "419790b445fbc612f275aa44644741f7ad6d1ea86afeb2e215e40dec94fa8057",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-31.png",
+          "caption": "Original electrical/gas commissioning prerequisites and inlet test point."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 32,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "9b5fe5ae72ef552ca2a301399c3f2c7f0878994fcb506c574949f901e7bca3ef",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-32.png",
+          "caption": "Original initial-lighting controls, valves, inlet gauge point and safe operating prerequisites."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 33,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "784dd4b199541eb4c59c83e1b4d7bc8837e16ae5ee27a6077484949a349ea24b",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-33.png",
+          "caption": "Original Mode displays with and without the outside sensor."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 34,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "c593b98829822139fbc2dbd4620cbfaeee07a3899dc0b7362d51e5a00dc0b2c3",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-34.png",
+          "caption": "Original Menu maximum/minimum-rate controls and test duration."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 35,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "02a986fcf87e80c53cf4c1d92ffe227dd43536db196167be86623450029dad17",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-35.png",
+          "caption": "Original control-response, gas-rate and cold/hot water-system checks."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 37,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "b100ee0d3c0aeedd29a8877a1ad7ab57ab26fa49874c270d8c7479a1af05dbf4",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-37.png",
+          "caption": "Original annual servicing branch and sampling/recommissioning reference."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 38,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "d463c65631835ae308fcfabc3fad1c806cfcf824229fd4599cc2104f1e971e01",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-38.png",
+          "caption": "Original isolation, component restoration and CH draining reference."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 39,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "59127fddaf05676c698c6ba6838bad00f1f9e5b6675c88b3c8cd35083d4834d8",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-39.png",
+          "caption": "Original front-panel and flue-manifold access and restoration diagrams."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 40,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "a152c9f97dbd794c5e3d9a049e6c21a846da18de38bd130060017ea50b43b8bf",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-40.png",
+          "caption": "Original fan, venturi, injector and gas-pipe seal/retaining reference."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 41,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "4af5835d8d60262b133fe1d540fe39416a5c0dde9eac369c694e564241bd795b",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-41.png",
+          "caption": "Original ceramic-burner access and heat-exchanger cleaning diagrams."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 42,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "060ad3bbc71b362affe4eac4b53c3d9b6ce0580469f01537b2a1d59da3cfe411",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-42.png",
+          "caption": "Original electrode geometry and water-filled condensate-trap method."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 62,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "17faead1b46ad9cde2ef2067eaae8baea87598c7e00db5f2a2feef76e42f114c",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-62.png",
+          "caption": "Original manufacturer commissioning flowchart: factory-set air/gas valve restriction."
+        },
+        {
+          "documentId": "ks2-236468a03",
+          "page": 63,
+          "sourceSHA256": "0180e5e0d18ecc2a34a70812e85074b7e9a119e6373bb49b389b5ab1ed137970",
+          "sha256": "7a31a396b62e3f1ea80c240feab447830713bb3452b5b53c655689983e5a4e1e",
+          "asset": "manual-pages/keston-system2-s30-236468a03/page-63.png",
+          "caption": "Original manufacturer commissioning flowchart: measured combustion criteria and failed-check response."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -51168,7 +51325,8 @@
     "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
