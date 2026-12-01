@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.11.30-r79-full-annual-gas-oil",
-  "preparedOn": "2026-11-30",
+  "appVersion": "2026.12.01-r80-full-annual-gas-oil",
+  "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
   "gasFires": 43,
@@ -7393,6 +7393,86 @@
       "newConditionalTasks": 4,
       "status": "complete",
       "sourceReference": "UK DOC0125 Rev2.0 July2022",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-sustain-415-0010025274",
+      "gcNumber": "41-694-33",
+      "productNumber": "0010025274",
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "0020277262_04",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-sustain-418-0010025275",
+      "gcNumber": "41-694-34",
+      "productNumber": "0010025275",
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "0020277262_04",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-ecofit-sustain-430-0010025276",
+      "gcNumber": "41-694-35",
+      "productNumber": "0010025276",
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 7,
+      "status": "complete",
+      "sourceReference": "0020277262_04",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-external-combi-21-vtxomcombi21",
+      "gcNumber": null,
+      "productNumber": "VTXOMCOMBI21",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UK DOC0123 Rev2.1 February2024",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-pro-external-combi-26-vtxomcombi26",
+      "gcNumber": null,
+      "productNumber": "VTXOMCOMBI26",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UK DOC0123 Rev2.1 February2024",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -43427,6 +43507,855 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-sustain-415-0010025274",
+      "model": "ecoFIT sustain 415",
+      "gcNumber": "41-694-33",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 3,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a2b82bc6f145d1b00750d8dc6d30115ef727d93e48fbd1b92f892f166920b2d6",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-3.png",
+          "caption": "Exact UK/IE appliance and competent-person applicability."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 4,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc2849cc6425e1f443ff27f486a42bf243efe70cc07b5c66f588686483559de2",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-4.png",
+          "caption": "Safe isolation, cooling and protection against escaping combustion products."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 16,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "d9af9531c2d2c8a2e8b34a687523a9a85d1ea774b7b18dda5512dd85f246c28b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-16.png",
+          "caption": "Original front-casing and optional single-side access diagrams. Never remove both side sections together."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 21,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc50f61d170e9463c329e61ebcd798e94e2d2e791789e0264f6843203f9006b0",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-21.png",
+          "caption": "Original electronics-box access and air/flue sealing precautions; retain the actual approved flue instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 23,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "b6f8f71cfe0e3cb79941db0707725ee4f1c5815a7f3bc0cbcdc670e97f9ff976",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-23.png",
+          "caption": "Original fitted-control branches. Do not alter wiring or pump parameters as a routine service action."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 24,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "3a1a7402f49d099fd2a837c5809c2636a0b1e36d6dcfbc37e0cffb4b2a3f2d71",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-24.png",
+          "caption": "Original installer-level and check-programme reference. Use the programme matching the actual fitted controls."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 25,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "82060c3a00290030bbe19884bc7749406b1ab9acab4b8c4d521aa7df1569d30e",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-25.png",
+          "caption": "Original heating-water quality and treatment criteria; keep the actual installation and water-quality context."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 26,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "de509909b177630aed075c3ef19d4469a04da4e5cbb84a86bea06e20af0d0488",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-26.png",
+          "caption": "Original condensate filling and start-up references. This open-vent appliance range may serve an open or sealed heating system."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 27,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "c3725f00918d1aedb454f2a914dceb6523256147bd4667a404873cff356fce2b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-27.png",
+          "caption": "Original data-plate-input gas-rate comparison and inlet-pressure test/closure. Match Qnw, not model output."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 28,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "57208ca294ee4bd0dea9f0c15af06c90ea0159076a2a217b1f0b64b7ee1ceab8",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-28.png",
+          "caption": "Original sampling point, casing-specific checking table, leak and heating checks. The anti-cycling tables are not service-setting instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 30,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a92e3112907653850b9c3b9b2591a5cfcc733a7502b2d8b300eacf70853996af",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-30.png",
+          "caption": "Original combustion adjustment and gas-air removal references. Checking and setting contexts differ; do not adjust during commissioning without manufacturer advice."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 31,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "94a9dada0ddcd6c38ba2b19da335f2b7a05bce0ee6b61fb534479c245d6b6025",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-31.png",
+          "caption": "Original gas-air access, burner seals, exchanger and electrode diagrams. Isolate supplies before dismantling; fit two new burner seals after removal."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 32,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "9988884664dee24222b3065e6c05052b30c4df498e8d729582187d7afb49a471",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-32.png",
+          "caption": "Original condensate cleaning, gas-air refit and service completion instructions. Optional component repairs are outside the annual sequence."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 35,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a32886fac8a5e0a9ccc40cf7f775faa9583bff2074ebb275433f97bcbb5d569d",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-35.png",
+          "caption": "Original annual checklist and separately scheduled periodic gas-air maintenance."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 44,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "37552576d74b353a50d640c9bdbf0629025d4155967d87ba2ab072d046c5f7a7",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-44.png",
+          "caption": "Original Benchmark service-record requirements; record actual work and findings."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 48,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "05a99e4986c5f148f084099fdfa7d374961dff0873c1d1a49aa18051a1a691a4",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-48.png",
+          "caption": "Original commissioning combustion flowchart and no-commissioning/disconnection failure branches; retain the stricter appliance-specific checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-sustain-418-0010025275",
+      "model": "ecoFIT sustain 418",
+      "gcNumber": "41-694-34",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 3,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a2b82bc6f145d1b00750d8dc6d30115ef727d93e48fbd1b92f892f166920b2d6",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-3.png",
+          "caption": "Exact UK/IE appliance and competent-person applicability."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 4,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc2849cc6425e1f443ff27f486a42bf243efe70cc07b5c66f588686483559de2",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-4.png",
+          "caption": "Safe isolation, cooling and protection against escaping combustion products."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 16,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "d9af9531c2d2c8a2e8b34a687523a9a85d1ea774b7b18dda5512dd85f246c28b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-16.png",
+          "caption": "Original front-casing and optional single-side access diagrams. Never remove both side sections together."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 21,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc50f61d170e9463c329e61ebcd798e94e2d2e791789e0264f6843203f9006b0",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-21.png",
+          "caption": "Original electronics-box access and air/flue sealing precautions; retain the actual approved flue instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 23,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "b6f8f71cfe0e3cb79941db0707725ee4f1c5815a7f3bc0cbcdc670e97f9ff976",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-23.png",
+          "caption": "Original fitted-control branches. Do not alter wiring or pump parameters as a routine service action."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 24,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "3a1a7402f49d099fd2a837c5809c2636a0b1e36d6dcfbc37e0cffb4b2a3f2d71",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-24.png",
+          "caption": "Original installer-level and check-programme reference. Use the programme matching the actual fitted controls."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 25,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "82060c3a00290030bbe19884bc7749406b1ab9acab4b8c4d521aa7df1569d30e",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-25.png",
+          "caption": "Original heating-water quality and treatment criteria; keep the actual installation and water-quality context."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 26,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "de509909b177630aed075c3ef19d4469a04da4e5cbb84a86bea06e20af0d0488",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-26.png",
+          "caption": "Original condensate filling and start-up references. This open-vent appliance range may serve an open or sealed heating system."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 27,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "c3725f00918d1aedb454f2a914dceb6523256147bd4667a404873cff356fce2b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-27.png",
+          "caption": "Original data-plate-input gas-rate comparison and inlet-pressure test/closure. Match Qnw, not model output."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 28,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "57208ca294ee4bd0dea9f0c15af06c90ea0159076a2a217b1f0b64b7ee1ceab8",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-28.png",
+          "caption": "Original sampling point, casing-specific checking table, leak and heating checks. The anti-cycling tables are not service-setting instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 30,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a92e3112907653850b9c3b9b2591a5cfcc733a7502b2d8b300eacf70853996af",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-30.png",
+          "caption": "Original combustion adjustment and gas-air removal references. Checking and setting contexts differ; do not adjust during commissioning without manufacturer advice."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 31,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "94a9dada0ddcd6c38ba2b19da335f2b7a05bce0ee6b61fb534479c245d6b6025",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-31.png",
+          "caption": "Original gas-air access, burner seals, exchanger and electrode diagrams. Isolate supplies before dismantling; fit two new burner seals after removal."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 32,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "9988884664dee24222b3065e6c05052b30c4df498e8d729582187d7afb49a471",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-32.png",
+          "caption": "Original condensate cleaning, gas-air refit and service completion instructions. Optional component repairs are outside the annual sequence."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 35,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a32886fac8a5e0a9ccc40cf7f775faa9583bff2074ebb275433f97bcbb5d569d",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-35.png",
+          "caption": "Original annual checklist and separately scheduled periodic gas-air maintenance."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 44,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "37552576d74b353a50d640c9bdbf0629025d4155967d87ba2ab072d046c5f7a7",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-44.png",
+          "caption": "Original Benchmark service-record requirements; record actual work and findings."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 48,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "05a99e4986c5f148f084099fdfa7d374961dff0873c1d1a49aa18051a1a691a4",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-48.png",
+          "caption": "Original commissioning combustion flowchart and no-commissioning/disconnection failure branches; retain the stricter appliance-specific checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-ecofit-sustain-430-0010025276",
+      "model": "ecoFIT sustain 430",
+      "gcNumber": "41-694-35",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 3,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a2b82bc6f145d1b00750d8dc6d30115ef727d93e48fbd1b92f892f166920b2d6",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-3.png",
+          "caption": "Exact UK/IE appliance and competent-person applicability."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 4,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc2849cc6425e1f443ff27f486a42bf243efe70cc07b5c66f588686483559de2",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-4.png",
+          "caption": "Safe isolation, cooling and protection against escaping combustion products."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 16,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "d9af9531c2d2c8a2e8b34a687523a9a85d1ea774b7b18dda5512dd85f246c28b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-16.png",
+          "caption": "Original front-casing and optional single-side access diagrams. Never remove both side sections together."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 21,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "cc50f61d170e9463c329e61ebcd798e94e2d2e791789e0264f6843203f9006b0",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-21.png",
+          "caption": "Original electronics-box access and air/flue sealing precautions; retain the actual approved flue instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 23,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "b6f8f71cfe0e3cb79941db0707725ee4f1c5815a7f3bc0cbcdc670e97f9ff976",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-23.png",
+          "caption": "Original fitted-control branches. Do not alter wiring or pump parameters as a routine service action."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 24,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "3a1a7402f49d099fd2a837c5809c2636a0b1e36d6dcfbc37e0cffb4b2a3f2d71",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-24.png",
+          "caption": "Original installer-level and check-programme reference. Use the programme matching the actual fitted controls."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 25,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "82060c3a00290030bbe19884bc7749406b1ab9acab4b8c4d521aa7df1569d30e",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-25.png",
+          "caption": "Original heating-water quality and treatment criteria; keep the actual installation and water-quality context."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 26,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "de509909b177630aed075c3ef19d4469a04da4e5cbb84a86bea06e20af0d0488",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-26.png",
+          "caption": "Original condensate filling and start-up references. This open-vent appliance range may serve an open or sealed heating system."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 27,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "c3725f00918d1aedb454f2a914dceb6523256147bd4667a404873cff356fce2b",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-27.png",
+          "caption": "Original data-plate-input gas-rate comparison and inlet-pressure test/closure. Match Qnw, not model output."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 28,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "57208ca294ee4bd0dea9f0c15af06c90ea0159076a2a217b1f0b64b7ee1ceab8",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-28.png",
+          "caption": "Original sampling point, casing-specific checking table, leak and heating checks. The anti-cycling tables are not service-setting instructions."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 30,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a92e3112907653850b9c3b9b2591a5cfcc733a7502b2d8b300eacf70853996af",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-30.png",
+          "caption": "Original combustion adjustment and gas-air removal references. Checking and setting contexts differ; do not adjust during commissioning without manufacturer advice."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 31,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "94a9dada0ddcd6c38ba2b19da335f2b7a05bce0ee6b61fb534479c245d6b6025",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-31.png",
+          "caption": "Original gas-air access, burner seals, exchanger and electrode diagrams. Isolate supplies before dismantling; fit two new burner seals after removal."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 32,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "9988884664dee24222b3065e6c05052b30c4df498e8d729582187d7afb49a471",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-32.png",
+          "caption": "Original condensate cleaning, gas-air refit and service completion instructions. Optional component repairs are outside the annual sequence."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 35,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "a32886fac8a5e0a9ccc40cf7f775faa9583bff2074ebb275433f97bcbb5d569d",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-35.png",
+          "caption": "Original annual checklist and separately scheduled periodic gas-air maintenance."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 44,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "37552576d74b353a50d640c9bdbf0629025d4155967d87ba2ab072d046c5f7a7",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-44.png",
+          "caption": "Original Benchmark service-record requirements; record actual work and findings."
+        },
+        {
+          "documentId": "vaillant-ecofit-sustain-ov-0020277262-04",
+          "page": 48,
+          "sourceSHA256": "54bc90307cdc24611b60fcee2be1ae69a49018e1ff8065be8a02864ad11fe3e1",
+          "sha256": "05a99e4986c5f148f084099fdfa7d374961dff0873c1d1a49aa18051a1a691a4",
+          "asset": "manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-48.png",
+          "caption": "Original commissioning combustion flowchart and no-commissioning/disconnection failure branches; retain the stricter appliance-specific checking limits."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-external-combi-21-vtxomcombi21",
+      "model": "Vortex Pro External Combi 21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 25,
+      "images": [
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 2,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "f42ececa76d49660e5f10280b4ad00010d7068cbedaf6b6c562eb7d5f9365ed4",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-2.png",
+          "caption": "UK DOC0123 Rev2.1 February2024: match the exact external Combi21 or26 product and fitted burner. Internal/XS variants excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 5,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "87375c4beb00c4353ca8706613a808eb90492e057817454589396b7d54523ca2",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-5.png",
+          "caption": "EXTERNAL boiler control panel and service switch; thermostat/indicator meanings. Do not substitute internal-Combi CH/HW switches."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 7,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "8220d333d2abab148c05971179c97c0ec3263f3d3454d430419f0b8d7e89ccca",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-7.png",
+          "caption": "Use only the actual EXTERNAL Combi21 or26 kerosene/burner/output row and its table notes; Combi36 settings excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 10,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "630adb7659754528de1eadf01a3ae910907906381158bbbc90f6a7b40ae0a551",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-10.png",
+          "caption": "Actual external burner access, suction-plug warning and fuel-supply context. Pipe conversion/deaerator installation is outside annual servicing."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 11,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "44c13953073f3b9fb50ee6fdddd2d110be2724b6ba0cb36cfaaef91952f60005",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-11.png",
+          "caption": "Own pump Fig3-5: pressure gauge port4 and pressure adjustment5. Confirm actual assembly; adjacent pipe-conversion steps are not routine service."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 15,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "3cefe33944b7f64fb007fb0dfd551e6158d6eabf1eba3edee5f90132d2e02171",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-15.png",
+          "caption": "Actual external boiler pipework, manual/automatic vents, relief valve and sensor pockets in Fig5-1; new pipework installation excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 18,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "a59698a053db540c7a65eea0e91364cafff5541775bd981809e8fedc3da506bb",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-18.png",
+          "caption": "Own float trap,75mm seal and actual overflow-cap/discharge branch. No fixed refill volume from another appliance."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 19,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "efc679943da5635375715624babad61475ea83385763828e7b70c18b4a28b48d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-19.png",
+          "caption": "Own trap hose/connector/outlet/float cleaning and reassembly sequence; maintain fully seated connections."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 20,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "b51662abc20d206ff28ad9c202ae3afd7117dc92f4111206bfe249e73ca53f7d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-20.png",
+          "caption": "Own sealed-system vessel, gauge, relief valve and front-right filling-loop arrangement; preserve vessel hose."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 21,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "d8e7c090591fa913f445d1508853c6b0e44787509e771525748daab51df24586",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-21.png",
+          "caption": "Own1.3bar vessel/1.5bar cold filling, actual valves/vents/relief check and warmed-store revent sequence. Apply the distinct pressure contexts."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 33,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "e3373e199668d8660ea33c0fae712e55728b3ab3fb997d8f88d584f968d6ca5d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-33.png",
+          "caption": "External control panel and boiler components: BLACK flow sensor, WHITE store sensor, vessel and front-door channels."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 34,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9692eef398686a762bcf7f70e041cdaf441f4772116a97cacc95b68644d959a2",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-34.png",
+          "caption": "Own pre-live restoration and COMBINEDvent-manifold/pressure-gauge setup; burner Fig10-3 access. First-install air-spigot conversion is excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 35,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "33772b5ec488a3880f43032a40e5366098d5c871005557bd7e1c57b120e48ae1",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-35.png",
+          "caption": "Use only Combi21/26 electrode row and own supplied diffuser gauge Fig10-5; Combi36 geometry excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 36,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "5244d70709c46455fa13030172c134eed7785a4b6abd7c6f535adc7bbe25381c",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-36.png",
+          "caption": "Combi21-only discC procedure plus own external lighting/store/CH sequence and pressure checks. No disc is fitted forCombi26."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 37,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "41bd46e69ca02dab3b9d2b8cd871368127727e649b0f5883a436e74f8091eb6e",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-37.png",
+          "caption": "Own measured smoke/CO2/air correction, distinct flue-temperature points, handover and shutdown. Commissioning flush is not automatic annual draining."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 38,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "1dfd04fa66f824bfa2697fd1784df640a0b85d4854408d46a1033c3d1f69b598",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-38.png",
+          "caption": "Own annual checks, external enclosure/vessel/burner access, hose intervals, boiler and condensate cleaning/restoration."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 39,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "ff382e11101ac551c18385608ea86832750443749cd00759557f31fb8622a11f",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-39.png",
+          "caption": "ONLY actualCombi21 Fig11-1 orCombi26 Fig11-2 baffles and vertical turbulator ends Fig11-4; Combi36 Fig11-3 excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 40,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9dc559e3ab0aefcf86ce0230c1663520fcb2483635f9b04dfeaa5ec53a0530c0",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-40.png",
+          "caption": "Annual nozzle renewal, electrode/head reassembly, photocell/air/fan cleaning and own pump-filter/end-cover method."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 41,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "20bac4050a0f05b25ac305f9eab38b5d9586fb6d60f0e38840d209faefc26778",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-41.png",
+          "caption": "Own mandatory diffuser-distance gauge/correction method and measured recommissioning; secondary-disc branch isCombi21 only."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 42,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "5886e37a3bb24bb0673700821e454c0368ba121cdd13da6528888000a87ab1c5",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-42.png",
+          "caption": "Own external burner components: air screw2, pressure screw6 and gauge extension7; numbering differs from pump Fig3-5."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 53,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "1a08cc4a0ede69a6307076dc93ae30451bab5ecfe1e21b9918d0cc003c26731a",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-53.png",
+          "caption": "Work precautions for insulation fibres, oil handling and seals; avoid rough abrasion, use gloves/eye/face protection and normal hygiene."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 58,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "be4125bf59cd7a3e3d435b4528e779392759f69e71a052ea89e3c0104708b566",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-58.png",
+          "caption": "ONLY actual fitted Grundfos UPS3/ALPHA1L branch: filled/vented system, open valves and speedIIIminimum30minute self-venting."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 59,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9e6b5a9ac4dd3178fe0b0019381230753236eeda4d1ccbb7d627fe650bf4efb0",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-59.png",
+          "caption": "ONLY actual fitted Grundfos control modes: DHWconstantIIIrecommendation and CHdesign mode; preserve automatic-bypass limitation."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 61,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "3ed7df00d7d7fee74e4b86855c00bb2ff41d1077dda925a6d4f716c0769375bc",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-61.png",
+          "caption": "ONLY actual fitted WiloPARA25-130/7-50/SC-6#GRA pump and indicators; normal green versus fault indication."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 62,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "fcc292c5368d888c26b8a73562067daf5c34438823ccfaa710cac0dc1f9ade4b",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-62.png",
+          "caption": "ONLY actual Wilo pump vent3second/10minute programme and actual mode restoration. Manual restart,lock andfactoryreset are separate diagnostics."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-pro-external-combi-26-vtxomcombi26",
+      "model": "Vortex Pro External Combi 26",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 25,
+      "images": [
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 2,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "f42ececa76d49660e5f10280b4ad00010d7068cbedaf6b6c562eb7d5f9365ed4",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-2.png",
+          "caption": "UK DOC0123 Rev2.1 February2024: match the exact external Combi21 or26 product and fitted burner. Internal/XS variants excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 5,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "87375c4beb00c4353ca8706613a808eb90492e057817454589396b7d54523ca2",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-5.png",
+          "caption": "EXTERNAL boiler control panel and service switch; thermostat/indicator meanings. Do not substitute internal-Combi CH/HW switches."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 7,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "8220d333d2abab148c05971179c97c0ec3263f3d3454d430419f0b8d7e89ccca",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-7.png",
+          "caption": "Use only the actual EXTERNAL Combi21 or26 kerosene/burner/output row and its table notes; Combi36 settings excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 10,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "630adb7659754528de1eadf01a3ae910907906381158bbbc90f6a7b40ae0a551",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-10.png",
+          "caption": "Actual external burner access, suction-plug warning and fuel-supply context. Pipe conversion/deaerator installation is outside annual servicing."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 11,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "44c13953073f3b9fb50ee6fdddd2d110be2724b6ba0cb36cfaaef91952f60005",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-11.png",
+          "caption": "Own pump Fig3-5: pressure gauge port4 and pressure adjustment5. Confirm actual assembly; adjacent pipe-conversion steps are not routine service."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 15,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "3cefe33944b7f64fb007fb0dfd551e6158d6eabf1eba3edee5f90132d2e02171",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-15.png",
+          "caption": "Actual external boiler pipework, manual/automatic vents, relief valve and sensor pockets in Fig5-1; new pipework installation excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 18,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "a59698a053db540c7a65eea0e91364cafff5541775bd981809e8fedc3da506bb",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-18.png",
+          "caption": "Own float trap,75mm seal and actual overflow-cap/discharge branch. No fixed refill volume from another appliance."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 19,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "efc679943da5635375715624babad61475ea83385763828e7b70c18b4a28b48d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-19.png",
+          "caption": "Own trap hose/connector/outlet/float cleaning and reassembly sequence; maintain fully seated connections."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 20,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "b51662abc20d206ff28ad9c202ae3afd7117dc92f4111206bfe249e73ca53f7d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-20.png",
+          "caption": "Own sealed-system vessel, gauge, relief valve and front-right filling-loop arrangement; preserve vessel hose."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 21,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "d8e7c090591fa913f445d1508853c6b0e44787509e771525748daab51df24586",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-21.png",
+          "caption": "Own1.3bar vessel/1.5bar cold filling, actual valves/vents/relief check and warmed-store revent sequence. Apply the distinct pressure contexts."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 33,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "e3373e199668d8660ea33c0fae712e55728b3ab3fb997d8f88d584f968d6ca5d",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-33.png",
+          "caption": "External control panel and boiler components: BLACK flow sensor, WHITE store sensor, vessel and front-door channels."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 34,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9692eef398686a762bcf7f70e041cdaf441f4772116a97cacc95b68644d959a2",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-34.png",
+          "caption": "Own pre-live restoration and COMBINEDvent-manifold/pressure-gauge setup; burner Fig10-3 access. First-install air-spigot conversion is excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 35,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "33772b5ec488a3880f43032a40e5366098d5c871005557bd7e1c57b120e48ae1",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-35.png",
+          "caption": "Use only Combi21/26 electrode row and own supplied diffuser gauge Fig10-5; Combi36 geometry excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 36,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "5244d70709c46455fa13030172c134eed7785a4b6abd7c6f535adc7bbe25381c",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-36.png",
+          "caption": "Combi21-only discC procedure plus own external lighting/store/CH sequence and pressure checks. No disc is fitted forCombi26."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 37,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "41bd46e69ca02dab3b9d2b8cd871368127727e649b0f5883a436e74f8091eb6e",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-37.png",
+          "caption": "Own measured smoke/CO2/air correction, distinct flue-temperature points, handover and shutdown. Commissioning flush is not automatic annual draining."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 38,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "1dfd04fa66f824bfa2697fd1784df640a0b85d4854408d46a1033c3d1f69b598",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-38.png",
+          "caption": "Own annual checks, external enclosure/vessel/burner access, hose intervals, boiler and condensate cleaning/restoration."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 39,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "ff382e11101ac551c18385608ea86832750443749cd00759557f31fb8622a11f",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-39.png",
+          "caption": "ONLY actualCombi21 Fig11-1 orCombi26 Fig11-2 baffles and vertical turbulator ends Fig11-4; Combi36 Fig11-3 excluded."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 40,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9dc559e3ab0aefcf86ce0230c1663520fcb2483635f9b04dfeaa5ec53a0530c0",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-40.png",
+          "caption": "Annual nozzle renewal, electrode/head reassembly, photocell/air/fan cleaning and own pump-filter/end-cover method."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 41,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "20bac4050a0f05b25ac305f9eab38b5d9586fb6d60f0e38840d209faefc26778",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-41.png",
+          "caption": "Own mandatory diffuser-distance gauge/correction method and measured recommissioning; secondary-disc branch isCombi21 only."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 42,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "5886e37a3bb24bb0673700821e454c0368ba121cdd13da6528888000a87ab1c5",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-42.png",
+          "caption": "Own external burner components: air screw2, pressure screw6 and gauge extension7; numbering differs from pump Fig3-5."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 53,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "1a08cc4a0ede69a6307076dc93ae30451bab5ecfe1e21b9918d0cc003c26731a",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-53.png",
+          "caption": "Work precautions for insulation fibres, oil handling and seals; avoid rough abrasion, use gloves/eye/face protection and normal hygiene."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 58,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "be4125bf59cd7a3e3d435b4528e779392759f69e71a052ea89e3c0104708b566",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-58.png",
+          "caption": "ONLY actual fitted Grundfos UPS3/ALPHA1L branch: filled/vented system, open valves and speedIIIminimum30minute self-venting."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 59,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "9e6b5a9ac4dd3178fe0b0019381230753236eeda4d1ccbb7d627fe650bf4efb0",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-59.png",
+          "caption": "ONLY actual fitted Grundfos control modes: DHWconstantIIIrecommendation and CHdesign mode; preserve automatic-bypass limitation."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 61,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "3ed7df00d7d7fee74e4b86855c00bb2ff41d1077dda925a6d4f716c0769375bc",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-61.png",
+          "caption": "ONLY actual fitted WiloPARA25-130/7-50/SC-6#GRA pump and indicators; normal green versus fault indication."
+        },
+        {
+          "documentId": "grant-external-combi-doc0123-rev21-2024",
+          "page": 62,
+          "sourceSHA256": "fd745e100bc2f9c9ab3cf4bcf08f0c0a6dde28d3bc54eeb630e9cd1c8368a542",
+          "sha256": "fcc292c5368d888c26b8a73562067daf5c34438823ccfaa710cac0dc1f9ade4b",
+          "asset": "manual-pages/grant-external-combi-doc0123-rev21-2024/page-62.png",
+          "caption": "ONLY actual Wilo pump vent3second/10minute programme and actual mode restoration. Manual restart,lock andfactoryreset are separate diagnostics."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -43624,7 +44553,8 @@
     "Expands 3 exact-model annual guides from 75 to 114 tasks, with 978 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 2 exact-model annual guides from 0 to 60 tasks, with 1025 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 8 exact-model annual guides from 0 to 200 tasks, with 1082 total original source-page images. 8 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 8 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1717 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 8 exact-model annual guides from 0 to 200 tasks, with 1082 total original source-page images. 8 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 8 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1717 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 5 exact-model annual guides from 0 to 129 tasks, with 1123 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "9f2233dc66e6ccde",
+  "buildId": "dcf0b47faefa3a81",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.11.30-r79-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r80-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14793293,
-      "sha256": "094ae89777ba46df7a62a0c280070eca4d9b6c7959bec020ef1a112c05c028b1"
+      "bytes": 14872357,
+      "sha256": "9c71884c335955982bd2f09b2e08114560f6d613c70ebb9efbd50f84e83e66f6"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "14135ad39dc6ca7354e7cd65b11eb9993654286871d110ed2ef9157555eb5d39"
+      "sha256": "0d17b65a2a8d9616e14528f65242c5cacb796192821c86fd395b96c5ac6e84f3"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "0e05dfc8254084a673b7b93ab10f93d2993a9533ad16c6b9c05336aaf83858d4"
+      "sha256": "352d8c9f996fa36f3c42532ddb1c764ec2bfb7e97c531b9170df5b8ec71102c4"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2513476,
-      "sha256": "2661bad15a4f446677143996dcf724afd10e8c5898282cf03d60fa648d49e7b1"
+      "bytes": 2571041,
+      "sha256": "017f4b61ff76c43f3113cf8007380a93d48fcb1da191496777cf0acee8331f51"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 1971114,
-      "sha256": "83b4a1cadcd6614f8b78c4c30fc1b093123ea821856871c252ab2b704c9061d2"
+      "bytes": 2021195,
+      "sha256": "4419539455d76f534bfac9184f20066bf8c41342cf1cdf80703f8c8dd924f336"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -7894,7 +7894,212 @@
       "url": "./manual-pages/grant-eco-external-doc0125-2022/page-60.png",
       "bytes": 275979,
       "sha256": "b6db421c8df4c5d619c74f110fef5909824deeef1e53571885418f849b40f50c"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-3.png",
+      "bytes": 546682,
+      "sha256": "a2b82bc6f145d1b00750d8dc6d30115ef727d93e48fbd1b92f892f166920b2d6"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-4.png",
+      "bytes": 532620,
+      "sha256": "cc2849cc6425e1f443ff27f486a42bf243efe70cc07b5c66f588686483559de2"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-16.png",
+      "bytes": 330744,
+      "sha256": "d9af9531c2d2c8a2e8b34a687523a9a85d1ea774b7b18dda5512dd85f246c28b"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-21.png",
+      "bytes": 461504,
+      "sha256": "cc50f61d170e9463c329e61ebcd798e94e2d2e791789e0264f6843203f9006b0"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-23.png",
+      "bytes": 370168,
+      "sha256": "b6f8f71cfe0e3cb79941db0707725ee4f1c5815a7f3bc0cbcdc670e97f9ff976"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-24.png",
+      "bytes": 324883,
+      "sha256": "3a1a7402f49d099fd2a837c5809c2636a0b1e36d6dcfbc37e0cffb4b2a3f2d71"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-25.png",
+      "bytes": 486373,
+      "sha256": "82060c3a00290030bbe19884bc7749406b1ab9acab4b8c4d521aa7df1569d30e"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-26.png",
+      "bytes": 454994,
+      "sha256": "de509909b177630aed075c3ef19d4469a04da4e5cbb84a86bea06e20af0d0488"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-27.png",
+      "bytes": 492442,
+      "sha256": "c3725f00918d1aedb454f2a914dceb6523256147bd4667a404873cff356fce2b"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-28.png",
+      "bytes": 459903,
+      "sha256": "57208ca294ee4bd0dea9f0c15af06c90ea0159076a2a217b1f0b64b7ee1ceab8"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-30.png",
+      "bytes": 497578,
+      "sha256": "a92e3112907653850b9c3b9b2591a5cfcc733a7502b2d8b300eacf70853996af"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-31.png",
+      "bytes": 630049,
+      "sha256": "94a9dada0ddcd6c38ba2b19da335f2b7a05bce0ee6b61fb534479c245d6b6025"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-32.png",
+      "bytes": 455435,
+      "sha256": "9988884664dee24222b3065e6c05052b30c4df498e8d729582187d7afb49a471"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-35.png",
+      "bytes": 361382,
+      "sha256": "a32886fac8a5e0a9ccc40cf7f775faa9583bff2074ebb275433f97bcbb5d569d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-44.png",
+      "bytes": 235319,
+      "sha256": "37552576d74b353a50d640c9bdbf0629025d4155967d87ba2ab072d046c5f7a7"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecofit-sustain-ov-0020277262-04/page-48.png",
+      "bytes": 381211,
+      "sha256": "05a99e4986c5f148f084099fdfa7d374961dff0873c1d1a49aa18051a1a691a4"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-2.png",
+      "bytes": 568918,
+      "sha256": "f42ececa76d49660e5f10280b4ad00010d7068cbedaf6b6c562eb7d5f9365ed4"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-5.png",
+      "bytes": 452797,
+      "sha256": "87375c4beb00c4353ca8706613a808eb90492e057817454589396b7d54523ca2"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-7.png",
+      "bytes": 276647,
+      "sha256": "8220d333d2abab148c05971179c97c0ec3263f3d3454d430419f0b8d7e89ccca"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-10.png",
+      "bytes": 344687,
+      "sha256": "630adb7659754528de1eadf01a3ae910907906381158bbbc90f6a7b40ae0a551"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-11.png",
+      "bytes": 309604,
+      "sha256": "44c13953073f3b9fb50ee6fdddd2d110be2724b6ba0cb36cfaaef91952f60005"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-15.png",
+      "bytes": 390138,
+      "sha256": "3cefe33944b7f64fb007fb0dfd551e6158d6eabf1eba3edee5f90132d2e02171"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-18.png",
+      "bytes": 396847,
+      "sha256": "a59698a053db540c7a65eea0e91364cafff5541775bd981809e8fedc3da506bb"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-19.png",
+      "bytes": 288479,
+      "sha256": "efc679943da5635375715624babad61475ea83385763828e7b70c18b4a28b48d"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-20.png",
+      "bytes": 348375,
+      "sha256": "b51662abc20d206ff28ad9c202ae3afd7117dc92f4111206bfe249e73ca53f7d"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-21.png",
+      "bytes": 485270,
+      "sha256": "d8e7c090591fa913f445d1508853c6b0e44787509e771525748daab51df24586"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-33.png",
+      "bytes": 389057,
+      "sha256": "e3373e199668d8660ea33c0fae712e55728b3ab3fb997d8f88d584f968d6ca5d"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-34.png",
+      "bytes": 470627,
+      "sha256": "9692eef398686a762bcf7f70e041cdaf441f4772116a97cacc95b68644d959a2"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-35.png",
+      "bytes": 406848,
+      "sha256": "33772b5ec488a3880f43032a40e5366098d5c871005557bd7e1c57b120e48ae1"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-36.png",
+      "bytes": 543173,
+      "sha256": "5244d70709c46455fa13030172c134eed7785a4b6abd7c6f535adc7bbe25381c"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-37.png",
+      "bytes": 492266,
+      "sha256": "41bd46e69ca02dab3b9d2b8cd871368127727e649b0f5883a436e74f8091eb6e"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-38.png",
+      "bytes": 572632,
+      "sha256": "1dfd04fa66f824bfa2697fd1784df640a0b85d4854408d46a1033c3d1f69b598"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-39.png",
+      "bytes": 224626,
+      "sha256": "ff382e11101ac551c18385608ea86832750443749cd00759557f31fb8622a11f"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-40.png",
+      "bytes": 465008,
+      "sha256": "9dc559e3ab0aefcf86ce0230c1663520fcb2483635f9b04dfeaa5ec53a0530c0"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-41.png",
+      "bytes": 296190,
+      "sha256": "20bac4050a0f05b25ac305f9eab38b5d9586fb6d60f0e38840d209faefc26778"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-42.png",
+      "bytes": 231144,
+      "sha256": "5886e37a3bb24bb0673700821e454c0368ba121cdd13da6528888000a87ab1c5"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-53.png",
+      "bytes": 373355,
+      "sha256": "1a08cc4a0ede69a6307076dc93ae30451bab5ecfe1e21b9918d0cc003c26731a"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-58.png",
+      "bytes": 435852,
+      "sha256": "be4125bf59cd7a3e3d435b4528e779392759f69e71a052ea89e3c0104708b566"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-59.png",
+      "bytes": 567985,
+      "sha256": "9e6b5a9ac4dd3178fe0b0019381230753236eeda4d1ccbb7d627fe650bf4efb0"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-61.png",
+      "bytes": 458670,
+      "sha256": "3ed7df00d7d7fee74e4b86855c00bb2ff41d1077dda925a6d4f716c0769375bc"
+    },
+    {
+      "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-62.png",
+      "bytes": 539731,
+      "sha256": "fcc292c5368d888c26b8a73562067daf5c34438823ccfaa710cac0dc1f9ade4b"
     }
   ],
-  "totalBytes": 599182046
+  "totalBytes": 616718969
 }
