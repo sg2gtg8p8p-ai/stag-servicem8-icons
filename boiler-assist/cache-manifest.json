@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "dcf0b47faefa3a81",
+  "buildId": "d298f028cd470338",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r80-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r81-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 14872357,
-      "sha256": "9c71884c335955982bd2f09b2e08114560f6d613c70ebb9efbd50f84e83e66f6"
+      "bytes": 14931229,
+      "sha256": "37ee66c6417a3202bf279c3148bab31c9b2117b42686fdde62b6f6892d2e6b5c"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "0d17b65a2a8d9616e14528f65242c5cacb796192821c86fd395b96c5ac6e84f3"
+      "sha256": "75d4e98d9f4ae0e03a19b375e26dd20a44f71520372f9adabc68b11feefb8169"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "352d8c9f996fa36f3c42532ddb1c764ec2bfb7e97c531b9170df5b8ec71102c4"
+      "sha256": "a5ab12b8f82573cc248002ef10e2e8ea7ba4bad88df33c474c956774a4476e57"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2571041,
-      "sha256": "017f4b61ff76c43f3113cf8007380a93d48fcb1da191496777cf0acee8331f51"
+      "bytes": 2612500,
+      "sha256": "46a27165328cd35c300782513a4de8167589ad34af5a637f9a3769ccf3523338"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2021195,
-      "sha256": "4419539455d76f534bfac9184f20066bf8c41342cf1cdf80703f8c8dd924f336"
+      "bytes": 2056856,
+      "sha256": "4f6ae961878bff5c7d634a552b11f3c0a2250e9bc5345cf820c9f0353bb09903"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -8099,7 +8099,192 @@
       "url": "./manual-pages/grant-external-combi-doc0123-rev21-2024/page-62.png",
       "bytes": 539731,
       "sha256": "fcc292c5368d888c26b8a73562067daf5c34438823ccfaa710cac0dc1f9ade4b"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-3.png",
+      "bytes": 318222,
+      "sha256": "611c887fa60e0766e24c2d26ff456215209d88a7b489f7ccc9e94a509ac923a0"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-4.png",
+      "bytes": 321671,
+      "sha256": "217033dcc79a30c42bb31a85258a43a416622fc3e7ab52a025abdbf9d7dd599c"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-11.png",
+      "bytes": 420594,
+      "sha256": "7b0590b57901d489dd639c414a95799a51f3d1adea8b8041dc2b1a12b71dce58"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-16.png",
+      "bytes": 350678,
+      "sha256": "e98cdf321d04c18f1c60201e70ac880ed66688061f6991711289d81c3337c366"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-17.png",
+      "bytes": 299053,
+      "sha256": "f8d064b5538a282461a21e67e7443a14dbd2ec6dd6928f7f30bbe54fee907a1a"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-18.png",
+      "bytes": 428236,
+      "sha256": "e08d5184844c01acd3b163b88c1bdaf191e020aed465af0c64827a08235ece92"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-21.png",
+      "bytes": 441913,
+      "sha256": "91613f0813b9f443ff56daf054ddb12095632411c5cd71760a60f2ccfbfc9683"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-22.png",
+      "bytes": 333115,
+      "sha256": "58051e0b18783416775d24e490e1b0c436f3b861494b68dc7d3a71806e17215e"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-23.png",
+      "bytes": 343228,
+      "sha256": "1bba2e827f11bd888ccdda80cf40e2d85707a5a391b0a598ee7340062d5e1a77"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-24.png",
+      "bytes": 333394,
+      "sha256": "6499fc9eb2eb568733b657c41e93a84fa59ad84a134229ea0ffa0fb6eb765438"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-25.png",
+      "bytes": 471539,
+      "sha256": "4f593602e03d755c265e6f4e6505177681bb3cccf411100ee80144ed86a22b8c"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-26.png",
+      "bytes": 511244,
+      "sha256": "d2aecb3f04cad0679b8d46fb5db678b92fa21320b47f1b79ab59b5b164c5fe0c"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-27.png",
+      "bytes": 436801,
+      "sha256": "7e8028762dadee97fd6fa9e79ae978f68cb334ae75368f05197d990fccae53f9"
+    },
+    {
+      "url": "./manual-pages/alpha-cd25x-cd28x-1024831-d260/page-28.png",
+      "bytes": 216850,
+      "sha256": "7bb4cda23b4032dd7796b2ffff5cb8d7062eb0ddd68d1ee8685166b3c70f930f"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-2.png",
+      "bytes": 587437,
+      "sha256": "59078934bf2b9b8ff92fa322f5263622a11a6c4db99d75d49093955eb567313d"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-5.png",
+      "bytes": 624906,
+      "sha256": "24d32d1fce90bde11d39261ad07877a644f37ae806bae27ad934b0eeda89dc03"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-7.png",
+      "bytes": 223269,
+      "sha256": "a22b5ee498c2cd98f84b6e44b9e2c33762de448cb0870e7daf7795b974c7d1c1"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-11.png",
+      "bytes": 477121,
+      "sha256": "670d741a661902d80943183aa1297be52705fa32c366db7d3b2d2b9945521687"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-13.png",
+      "bytes": 607228,
+      "sha256": "3063d515fb57e3479cd0dc7c41d0f5e0542c2e75c70ab7640f401efe5b745904"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-14.png",
+      "bytes": 1301923,
+      "sha256": "8204e3b76bc96cc26b0eebeffbcc9e9cb38528aebc67807aca04aea278620f85"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-17.png",
+      "bytes": 1317587,
+      "sha256": "7a7e6c9361f8a58d4e48f8186b364498c7ba913d1ed3bfe631b9d0954fa683f4"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-19.png",
+      "bytes": 661848,
+      "sha256": "ab0d143e695d858ccd6fbc1018af238c9f2f73e6fc7ebc22ce91c9ac0ce4c677"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-20.png",
+      "bytes": 211329,
+      "sha256": "6187e149f1aafb4b2e21905d922f58513df35efa3966dc8bd995ac36fd906098"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-21.png",
+      "bytes": 321361,
+      "sha256": "7884e93be1acf6233cd17fa6b259770980a36016b60a2b1b684788bc9391ef39"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-22.png",
+      "bytes": 550824,
+      "sha256": "de8c6024ba6dc21e320461ee47a4bacae5773d2e86c3bb98e9ba06f47c5e10f3"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-23.png",
+      "bytes": 1446094,
+      "sha256": "f48bdc1560b84d80647865ce28f98a1b5344e32dfb00728a4e22077ff40694fe"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-33.png",
+      "bytes": 411731,
+      "sha256": "b0edcf081f5e1e247d61385b0e1e5cb54a456f8c44b9345cdf81063799dcfe9b"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-34.png",
+      "bytes": 477850,
+      "sha256": "a87159f77c48f12d5371abe087294405b7f6ad45997e3d3a4c265243c803b3af"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-35.png",
+      "bytes": 593764,
+      "sha256": "783467ed049cf418cf6df4567c3003dff99f5133bd65dd77616a411793add34e"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-36.png",
+      "bytes": 612151,
+      "sha256": "a90e491917597e722eb82b56d36a20ce04fc27acf01d58e9fce513391b9bc73c"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-37.png",
+      "bytes": 452322,
+      "sha256": "4416f011937161058c45e859d5f1ca2cc876e94e15a9bb83c08ff3525f699479"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-38.png",
+      "bytes": 551378,
+      "sha256": "aac278070500ecdaa8cb821c040f3e437ddd918db09c4c542a0509137ce12f0a"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-39.png",
+      "bytes": 588916,
+      "sha256": "562cc7144de51c257e484347a554f7b03db4bc759e969e8aef55be5dd0831347"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-40.png",
+      "bytes": 151713,
+      "sha256": "a141076712a83a961b2cd8ae277a354c05c96e2585eb00986fbcd3721a04602b"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-49.png",
+      "bytes": 413732,
+      "sha256": "2fdaff4c609fa29aa8817a17e4619bafd46cfb2e854562752f9469a0d8f252d4"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-54.png",
+      "bytes": 502533,
+      "sha256": "84a79067616fcfc94e057fff7b4944c6fb8489ee020353f84ae5e10762e5e56e"
+    },
+    {
+      "url": "./manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-55.png",
+      "bytes": 594157,
+      "sha256": "3ca025dd30f2fa4634c848f80700da12e42d3e7d14c1b58f636c3daa6a9c3af1"
     }
   ],
-  "totalBytes": 616718969
+  "totalBytes": 635762673
 }

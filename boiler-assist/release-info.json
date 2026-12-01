@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r80-full-annual-gas-oil",
+  "appVersion": "2026.12.01-r81-full-annual-gas-oil",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7473,6 +7473,70 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "UK DOC0123 Rev2.1 February2024",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cd25x-47-532-39",
+      "gcNumber": "47-532-39",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "Part1.024831 /01/11/D260",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "alpha-cd28x-47-532-37",
+      "gcNumber": "47-532-37",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "Part1.024831 /01/11/D260",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-wall-hung-external-16-21-vtxomwh16-21",
+      "gcNumber": null,
+      "productNumber": "VTXOMWH16/21",
+      "fuel": "Oil",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0127 Rev3.2 February2025",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "grant-vortex-eco-wall-hung-external-system-16-21-vtxsomwh16-21",
+      "gcNumber": null,
+      "productNumber": "VTXSOMWH16/21",
+      "fuel": "Oil",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "UK DOC0127 Rev3.2 February2025",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -44356,6 +44420,618 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cd25x-47-532-39",
+      "model": "CD25X",
+      "gcNumber": "47-532-39",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 3,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "611c887fa60e0766e24c2d26ff456215209d88a7b489f7ccc9e94a509ac923a0",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-3.png",
+          "caption": "Original model-specific CH/DHW differential-pressure and gas-rate tables. The chamber panel must be fitted; these factory settings are not adjustment instructions."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 4,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "217033dcc79a30c42bb31a85258a43a416622fc3e7ab52a025abdbf9d7dd599c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-4.png",
+          "caption": "Original NG factory CO2 contexts; retain exact model and maximum/minimum distinction."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 11,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7b0590b57901d489dd639c414a95799a51f3d1adea8b8041dc2b1a12b71dce58",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-11.png",
+          "caption": "Original sealed heating-system vessel, pressure and filling arrangements; match the actual installation."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 16,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "e98cdf321d04c18f1c60201e70ac880ed66688061f6991711289d81c3337c366",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-16.png",
+          "caption": "Original Alpha CD Easy-Flue connection/arrangement reference; no routine alteration of flue length is instructed."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 17,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "f8d064b5538a282461a21e67e7443a14dbd2ec6dd6928f7f30bbe54fee907a1a",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-17.png",
+          "caption": "Original flue seals, joints and clamp positions. The cutting example is installation context, not annual work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 18,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "e08d5184844c01acd3b163b88c1bdaf191e020aed465af0c64827a08235ece92",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-18.png",
+          "caption": "Original extended-flue support/seal reference; inspect only the actually installed approved arrangement."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 21,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "91613f0813b9f443ff56daf054ddb12095632411c5cd71760a60f2ccfbfc9683",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-21.png",
+          "caption": "Original electrical cover, cable-clamp and grommet reference; optional clock installation is outside annual servicing."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 22,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "58051e0b18783416775d24e490e1b0c436f3b861494b68dc7d3a71806e17215e",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-22.png",
+          "caption": "Original filling/venting, PRV check and operating controls. Complete safe isolation before intrusive work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 23,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "1bba2e827f11bd888ccdda80cf40e2d85707a5a391b0a598ee7340062d5e1a77",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-23.png",
+          "caption": "Original initial lighting and differential-pressure tests: P1/P2 and flue sample F; factory pressures are not adjustable."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 24,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "6499fc9eb2eb568733b657c41e93a84fa59ad84a134229ea0ffa0fb6eb765438",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-24.png",
+          "caption": "Original final assembly and handover checks; a first-install flush is not automatically annual work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 25,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "4f593602e03d755c265e6f4e6505177681bb3cccf411100ee80144ed86a22b8c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-25.png",
+          "caption": "Original CH/DHW operating behaviour and normal overrun/control contexts."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 26,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "d2aecb3f04cad0679b8d46fb5db678b92fa21320b47f1b79ab59b5b164c5fe0c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-26.png",
+          "caption": "Original annual inspection and combustion-led cleaning decision. Preserve the exact ratio criteria and no-fire escalation."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 27,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7e8028762dadee97fd6fa9e79ae978f68cb334ae75368f05197d990fccae53f9",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-27.png",
+          "caption": "Original access, chamber removal and cleaning diagrams. Restore all pressure tubes, leads, seals and fastenings."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 28,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7bb4cda23b4032dd7796b2ffff5cb8d7062eb0ddd68d1ee8685166b3c70f930f",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-28.png",
+          "caption": "Original electrode geometry and annual restoration. Prime through exposed exchanger coils before fitting the chamber front."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "alpha-cd28x-47-532-37",
+      "model": "CD28X",
+      "gcNumber": "47-532-37",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 14,
+      "images": [
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 3,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "611c887fa60e0766e24c2d26ff456215209d88a7b489f7ccc9e94a509ac923a0",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-3.png",
+          "caption": "Original model-specific CH/DHW differential-pressure and gas-rate tables. The chamber panel must be fitted; these factory settings are not adjustment instructions."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 4,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "217033dcc79a30c42bb31a85258a43a416622fc3e7ab52a025abdbf9d7dd599c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-4.png",
+          "caption": "Original NG factory CO2 contexts; retain exact model and maximum/minimum distinction."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 11,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7b0590b57901d489dd639c414a95799a51f3d1adea8b8041dc2b1a12b71dce58",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-11.png",
+          "caption": "Original sealed heating-system vessel, pressure and filling arrangements; match the actual installation."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 16,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "e98cdf321d04c18f1c60201e70ac880ed66688061f6991711289d81c3337c366",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-16.png",
+          "caption": "Original Alpha CD Easy-Flue connection/arrangement reference; no routine alteration of flue length is instructed."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 17,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "f8d064b5538a282461a21e67e7443a14dbd2ec6dd6928f7f30bbe54fee907a1a",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-17.png",
+          "caption": "Original flue seals, joints and clamp positions. The cutting example is installation context, not annual work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 18,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "e08d5184844c01acd3b163b88c1bdaf191e020aed465af0c64827a08235ece92",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-18.png",
+          "caption": "Original extended-flue support/seal reference; inspect only the actually installed approved arrangement."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 21,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "91613f0813b9f443ff56daf054ddb12095632411c5cd71760a60f2ccfbfc9683",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-21.png",
+          "caption": "Original electrical cover, cable-clamp and grommet reference; optional clock installation is outside annual servicing."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 22,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "58051e0b18783416775d24e490e1b0c436f3b861494b68dc7d3a71806e17215e",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-22.png",
+          "caption": "Original filling/venting, PRV check and operating controls. Complete safe isolation before intrusive work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 23,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "1bba2e827f11bd888ccdda80cf40e2d85707a5a391b0a598ee7340062d5e1a77",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-23.png",
+          "caption": "Original initial lighting and differential-pressure tests: P1/P2 and flue sample F; factory pressures are not adjustable."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 24,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "6499fc9eb2eb568733b657c41e93a84fa59ad84a134229ea0ffa0fb6eb765438",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-24.png",
+          "caption": "Original final assembly and handover checks; a first-install flush is not automatically annual work."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 25,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "4f593602e03d755c265e6f4e6505177681bb3cccf411100ee80144ed86a22b8c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-25.png",
+          "caption": "Original CH/DHW operating behaviour and normal overrun/control contexts."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 26,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "d2aecb3f04cad0679b8d46fb5db678b92fa21320b47f1b79ab59b5b164c5fe0c",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-26.png",
+          "caption": "Original annual inspection and combustion-led cleaning decision. Preserve the exact ratio criteria and no-fire escalation."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 27,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7e8028762dadee97fd6fa9e79ae978f68cb334ae75368f05197d990fccae53f9",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-27.png",
+          "caption": "Original access, chamber removal and cleaning diagrams. Restore all pressure tubes, leads, seals and fastenings."
+        },
+        {
+          "documentId": "alpha-cd25x-cd28x-1024831-d260",
+          "page": 28,
+          "sourceSHA256": "8f9263487b5fb73c44cccd862c3f91a855cef122a3034c781887bf676571d001",
+          "sha256": "7bb4cda23b4032dd7796b2ffff5cb8d7062eb0ddd68d1ee8685166b3c70f930f",
+          "asset": "manual-pages/alpha-cd25x-cd28x-1024831-d260/page-28.png",
+          "caption": "Original electrode geometry and annual restoration. Prime through exposed exchanger coils before fitting the chamber front."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-wall-hung-external-16-21-vtxomwh16-21",
+      "model": "Vortex Eco Wall Hung External 16/21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 2,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "59078934bf2b9b8ff92fa322f5263622a11a6c4db99d75d49093955eb567313d",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-2.png",
+          "caption": "UK DOC0127 Rev3.2 February2025: exact Eco Wall Hung EXTERNAL and EXTERNAL SYSTEM models; internal wall-hung variants excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 5,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "24d32d1fce90bde11d39261ad07877a644f37ae806bae27ad934b0eeda89dc03",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-5.png",
+          "caption": "Own wall-hung external controls and service/test switch. Integral pressure gauge applies to SYSTEM model only."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 7,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a22b5ee498c2cd98f84b6e44b9e2c33762de448cb0870e7daf7795b974c7d1c1",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-7.png",
+          "caption": "Select the exact actual kerosene/output row for Ecoflam Max1LN Vortex WM16–21ERP; preserve all original table notes."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 11,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "670d741a661902d80943183aa1297be52705fa32c366db7d3b2d2b9945521687",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-11.png",
+          "caption": "Own clockwise burner removal and two-pipe factory arrangement. Adjacent single-pipe horseshoe-washer conversion is outside annual servicing."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 13,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "3063d515fb57e3479cd0dc7c41d0f5e0542c2e75c70ab7640f401efe5b745904",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-13.png",
+          "caption": "ONLY Fig4-1 thermostat-phial pocket and retaining clip below return connection. Full installation dismantling, pipework changes and accessory retrofit are excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 17,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "7a7e6c9361f8a58d4e48f8186b364498c7ba913d1ed3bfe631b9d0954fa683f4",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-17.png",
+          "caption": "Non-System flow/return Fig5-1 versus SYSTEM pipework Fig5-2. Confirm actual arrangement; new pipework installation excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 19,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "ab0d143e695d858ccd6fbc1018af238c9f2f73e6fc7ebc22ce91c9ac0ce4c677",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-19.png",
+          "caption": "Own float trap, required75mm seal and actual overflow-cap branch. No borrowed priming volume."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 20,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "6187e149f1aafb4b2e21905d922f58513df35efa3966dc8bd995ac36fd906098",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-20.png",
+          "caption": "Own elbow/nut/connector/outlet/float trap-cleaning and reassembly sequence; maintain fully seated connections."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 21,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "7884e93be1acf6233cd17fa6b259770980a36016b60a2b1b684788bc9391ef39",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-21.png",
+          "caption": "Conditional sealed-system arrangement for a non-System boiler; do not assume factory integral vessel, gauge or pump."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 22,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "de8c6024ba6dc21e320461ee47a4bacae5773d2e86c3bb98e9ba06f47c5e10f3",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-22.png",
+          "caption": "Own cold sealed-system filling, actual charge/static-head relation, venting and relief-valve method. Preserve design-specific pressure contexts."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 33,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "b0edcf081f5e1e247d61385b0e1e5cb54a456f8c44b9345cdf81063799dcfe9b",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-33.png",
+          "caption": "Own wall-hung external front-door release, controls, thermostat and test switch; pressure gauge shown on SYSTEM version."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 34,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a87159f77c48f12d5371abe087294405b7f6ad45997e3d3a4c265243c803b3af",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-34.png",
+          "caption": "Own pre-live restoration and combined vent-manifold/gauge instruction. Its gauge item6 cross-reference conflicts with Fig11.7: actual gauge is7, pressure control6."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 35,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "783467ed049cf418cf6df4567c3003dff99f5133bd65dd77616a411793add34e",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-35.png",
+          "caption": "Own Ecoflam electrode2mm/4mm geometry and NOZZLE-face to INTERNAL-head-shoulder gauge method. Not Riello diffuser-D method."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 36,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a90e491917597e722eb82b56d36a20ce04fc27acf01d58e9fce513391b9bc73c",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-36.png",
+          "caption": "Own measured pressure closure, air correction, smoke/CO2 and separate flue-temperature sample routes; completion and handover."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 37,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "4416f011937161058c45e859d5f1ca2cc876e94e15a9bb83c08ff3525f699479",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-37.png",
+          "caption": "Annual checks, electrical/oil isolation, front door, SYSTEM-vessel clipping, clockwise burner access and hose intervals."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 38,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "aac278070500ecdaa8cb821c040f3e437ddd918db09c4c542a0509137ce12f0a",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-38.png",
+          "caption": "Own baffle stack, vertical turbulators, observed condensate-drain test, annual nozzle renewal and3mm Allen/paired16mm spanner method."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 39,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "562cc7144de51c257e484347a554f7b03db4bc759e969e8aef55be5dd0831347",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-39.png",
+          "caption": "Own Ecoflam gauge correction with4mm Allen key, photocell/fan/air-inlet and pump-filter methods; recommissioning required."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 40,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a141076712a83a961b2cd8ae277a354c05c96e2585eb00986fbcd3721a04602b",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-40.png",
+          "caption": "Own Ecoflam component map: air control2, pressure screw6, gauge7 and diffuser adjuster15. Do not exchange these functions."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 49,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "2fdaff4c609fa29aa8817a17e4619bafd46cfb2e854562752f9469a0d8f252d4",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-49.png",
+          "caption": "Work precautions for oil, insulation and seals: gloves/face/eye protection, careful handling and hygiene."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "grant-vortex-eco-wall-hung-external-system-16-21-vtxsomwh16-21",
+      "model": "Vortex Eco Wall Hung External System 16/21",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 2,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "59078934bf2b9b8ff92fa322f5263622a11a6c4db99d75d49093955eb567313d",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-2.png",
+          "caption": "UK DOC0127 Rev3.2 February2025: exact Eco Wall Hung EXTERNAL and EXTERNAL SYSTEM models; internal wall-hung variants excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 5,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "24d32d1fce90bde11d39261ad07877a644f37ae806bae27ad934b0eeda89dc03",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-5.png",
+          "caption": "Own wall-hung external controls and service/test switch. Integral pressure gauge applies to SYSTEM model only."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 7,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a22b5ee498c2cd98f84b6e44b9e2c33762de448cb0870e7daf7795b974c7d1c1",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-7.png",
+          "caption": "Select the exact actual kerosene/output row for Ecoflam Max1LN Vortex WM16–21ERP; preserve all original table notes."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 11,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "670d741a661902d80943183aa1297be52705fa32c366db7d3b2d2b9945521687",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-11.png",
+          "caption": "Own clockwise burner removal and two-pipe factory arrangement. Adjacent single-pipe horseshoe-washer conversion is outside annual servicing."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 13,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "3063d515fb57e3479cd0dc7c41d0f5e0542c2e75c70ab7640f401efe5b745904",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-13.png",
+          "caption": "ONLY Fig4-1 thermostat-phial pocket and retaining clip below return connection. Full installation dismantling, pipework changes and accessory retrofit are excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 14,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "8204e3b76bc96cc26b0eebeffbcc9e9cb38528aebc67807aca04aea278620f85",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-14.png",
+          "caption": "ONLY SYSTEM vessel/hose Fig4-2 and clean-out-door geometry Fig4-4 for annual access/restoration. Full boiler-shell removal/installation is excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 17,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "7a7e6c9361f8a58d4e48f8186b364498c7ba913d1ed3bfe631b9d0954fa683f4",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-17.png",
+          "caption": "Non-System flow/return Fig5-1 versus SYSTEM pipework Fig5-2. Confirm actual arrangement; new pipework installation excluded."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 19,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "ab0d143e695d858ccd6fbc1018af238c9f2f73e6fc7ebc22ce91c9ac0ce4c677",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-19.png",
+          "caption": "Own float trap, required75mm seal and actual overflow-cap branch. No borrowed priming volume."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 20,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "6187e149f1aafb4b2e21905d922f58513df35efa3966dc8bd995ac36fd906098",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-20.png",
+          "caption": "Own elbow/nut/connector/outlet/float trap-cleaning and reassembly sequence; maintain fully seated connections."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 21,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "7884e93be1acf6233cd17fa6b259770980a36016b60a2b1b684788bc9391ef39",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-21.png",
+          "caption": "Conditional sealed-system arrangement for a non-System boiler; do not assume factory integral vessel, gauge or pump."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 22,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "de8c6024ba6dc21e320461ee47a4bacae5773d2e86c3bb98e9ba06f47c5e10f3",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-22.png",
+          "caption": "Own cold sealed-system filling, actual charge/static-head relation, venting and relief-valve method. Preserve design-specific pressure contexts."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 23,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "f48bdc1560b84d80647865ce28f98a1b5344e32dfb00728a4e22077ff40694fe",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-23.png",
+          "caption": "SYSTEM ONLY: factory vessel/gauge/relief/pump arrangement, annual cold-zero vessel-charge check and1.5bar vessel-charge maximum."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 33,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "b0edcf081f5e1e247d61385b0e1e5cb54a456f8c44b9345cdf81063799dcfe9b",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-33.png",
+          "caption": "Own wall-hung external front-door release, controls, thermostat and test switch; pressure gauge shown on SYSTEM version."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 34,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a87159f77c48f12d5371abe087294405b7f6ad45997e3d3a4c265243c803b3af",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-34.png",
+          "caption": "Own pre-live restoration and combined vent-manifold/gauge instruction. Its gauge item6 cross-reference conflicts with Fig11.7: actual gauge is7, pressure control6."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 35,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "783467ed049cf418cf6df4567c3003dff99f5133bd65dd77616a411793add34e",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-35.png",
+          "caption": "Own Ecoflam electrode2mm/4mm geometry and NOZZLE-face to INTERNAL-head-shoulder gauge method. Not Riello diffuser-D method."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 36,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a90e491917597e722eb82b56d36a20ce04fc27acf01d58e9fce513391b9bc73c",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-36.png",
+          "caption": "Own measured pressure closure, air correction, smoke/CO2 and separate flue-temperature sample routes; completion and handover."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 37,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "4416f011937161058c45e859d5f1ca2cc876e94e15a9bb83c08ff3525f699479",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-37.png",
+          "caption": "Annual checks, electrical/oil isolation, front door, SYSTEM-vessel clipping, clockwise burner access and hose intervals."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 38,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "aac278070500ecdaa8cb821c040f3e437ddd918db09c4c542a0509137ce12f0a",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-38.png",
+          "caption": "Own baffle stack, vertical turbulators, observed condensate-drain test, annual nozzle renewal and3mm Allen/paired16mm spanner method."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 39,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "562cc7144de51c257e484347a554f7b03db4bc759e969e8aef55be5dd0831347",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-39.png",
+          "caption": "Own Ecoflam gauge correction with4mm Allen key, photocell/fan/air-inlet and pump-filter methods; recommissioning required."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 40,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "a141076712a83a961b2cd8ae277a354c05c96e2585eb00986fbcd3721a04602b",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-40.png",
+          "caption": "Own Ecoflam component map: air control2, pressure screw6, gauge7 and diffuser adjuster15. Do not exchange these functions."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 49,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "2fdaff4c609fa29aa8817a17e4619bafd46cfb2e854562752f9469a0d8f252d4",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-49.png",
+          "caption": "Work precautions for oil, insulation and seals: gloves/face/eye protection, careful handling and hygiene."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 54,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "84a79067616fcfc94e057fff7b4944c6fb8489ee020353f84ae5e10762e5e56e",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-54.png",
+          "caption": "SYSTEM actual Wilo PARA25-130/7-50/SC-6#GRA component/indicator identification; no other pump substitution."
+        },
+        {
+          "documentId": "grant-wallhung-external-doc0127-rev32-2025",
+          "page": 55,
+          "sourceSHA256": "a63645787d9b8ca7c57c5460f459a5ebbfdb0380bfda2cce52dfc1e26e0636fb",
+          "sha256": "3ca025dd30f2fa4634c848f80700da12e42d3e7d14c1b58f636c3daa6a9c3af1",
+          "asset": "manual-pages/grant-wallhung-external-doc0127-rev32-2025/page-55.png",
+          "caption": "SYSTEM actual Wilo venting3seconds/10minutes and own mode restoration. Manual restart/lock/factory reset are separate diagnostics."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -44554,7 +45230,8 @@
     "Expands 3 exact-model annual guides from 0 to 70 tasks, with 1005 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 2 exact-model annual guides from 0 to 60 tasks, with 1025 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 8 exact-model annual guides from 0 to 200 tasks, with 1082 total original source-page images. 8 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 8 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1717 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 5 exact-model annual guides from 0 to 129 tasks, with 1123 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 5 exact-model annual guides from 0 to 129 tasks, with 1123 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1160 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
