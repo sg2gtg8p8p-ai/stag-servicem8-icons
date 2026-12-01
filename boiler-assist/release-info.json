@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.01-r85-full-annual-oil",
+  "appVersion": "2026.12.01-r86-full-annual-gas-oil",
   "preparedOn": "2026-12-01",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -7841,6 +7841,166 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "8716104436 c10/05; AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-15-19-utility-7716100039",
+      "gcNumber": null,
+      "productNumber": "7716100039",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-15-19-utility-7716100040",
+      "gcNumber": null,
+      "productNumber": "7716100040",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-32-50-7716100062",
+      "gcNumber": null,
+      "productNumber": "7716100062",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 23,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-20-25-utility-7716100042",
+      "gcNumber": null,
+      "productNumber": "7716100042",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-50-70-utility-7716100063",
+      "gcNumber": null,
+      "productNumber": "7716100063",
+      "fuel": "Oil",
+      "servicingTasks": 24,
+      "previousServicingTasks": 23,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-12-14-utility-7716100038",
+      "gcNumber": null,
+      "productNumber": "7716100038",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-12-14-utility-7716100037",
+      "gcNumber": null,
+      "productNumber": "7716100037",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-danesmoor-20-25-utility-7716100041",
+      "gcNumber": null,
+      "productNumber": "7716100041",
+      "fuel": "Oil",
+      "servicingTasks": 25,
+      "previousServicingTasks": 24,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "8716145073e (03/98); AN02378645079201-010301,2024.03; IIA70,Ed15,July2013; AS47C example15386P0500",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-phase7-47-406-54",
+      "gcNumber": "47-406-54",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 2,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "6720802047 (2013/12)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-phase7-47-406-56",
+      "gcNumber": "47-406-56",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 2,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "6720802047 (2013/12)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -48554,6 +48714,1784 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-15-19-utility-7716100039",
+      "model": "Danesmoor 15/19 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-15-19-utility-7716100040",
+      "model": "Danesmoor 15/19 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-32-50-7716100062",
+      "model": "Danesmoor 32/50",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-20-25-utility-7716100042",
+      "model": "Danesmoor 20/25 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-50-70-utility-7716100063",
+      "model": "Danesmoor 50/70 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-12-14-utility-7716100038",
+      "model": "Danesmoor 12/14 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-12-14-utility-7716100037",
+      "model": "Danesmoor 12/14 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-danesmoor-20-25-utility-7716100041",
+      "model": "Danesmoor 20/25 Utility",
+      "gcNumber": null,
+      "fuel": "Oil",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 1,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+          "caption": "Own legacy Danesmoor Utility8716145073e03/98 identity and appliance scope; not Kitchen, NI or modern condensing models."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 2,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+          "caption": "Exact legacy Utility model/manual applicability and original conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 3,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+          "caption": "Own Utility technical model/burner context: larger32/50 and50/70 conventional-flue only; confirm actual burner label/layout."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 4,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+          "caption": "Own Utility fuel, flue and configured-output setup rows; keep the actual row and its original reference conditions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 5,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+          "caption": "Own Utility larger-model/RS tables and original notes. Pump pressure and flue temperature are qualified references; nozzle variation is not a pressure-adjustment range."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 6,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+          "caption": "Own Utility cabinet panels, controls and exact original access/restoration instructions."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 7,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+          "caption": "CF/LLD three-pin electrical connection, thermostat phials and retaining plug, cabinet and burner seal. Not a Kitchen locking-ear connector."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 8,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+          "caption": "RS three-pin connector, rear air duct and burner-box sealing arrangement. Actual installed RS only."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 12,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+          "caption": "Actual Utility DanfossBFP41/BFP11 or SuntecAS47C pump controls: bleed/gauge3, vacuum4, pressure adjuster5. Conversion and pipe sizing are separate work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 14,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+          "caption": "Actual Utility open-vent or separately sealed water arrangement. Preserve feed/vent and installed design; no universal recharge/pressure target."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 17,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+          "caption": "Own three-pin connector/facia/strain-relief release and twoM6 burner mounting screws/5mm key. New installation, pipe conversion and frost wiring are outside annual work."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 18,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+          "caption": "Own Utility isolated gauge preparation, oil bleeding, staged pressure/air/after-spurting tests and RS-cover then final-cabinet order. B11 recommends gauge ALONE at external port."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 19,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+          "caption": "Captioned own Utility InterB9/B11 burner and head/electrode illustrations; preserve exact actual model/table row and suffix/layout qualification."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 20,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+          "caption": "Captioned own Utility Sterling and B20B head/electrode/control illustrations; do not exchange model branches."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 21,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+          "caption": "Own exact Utility baffle/retainer/cap arrangements and illustrated model-specific restoration order."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 22,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+          "caption": "Own Utility annual inspection, isolation, actual burner fan branches and access; no Kitchen procedure transfer."
+        },
+        {
+          "documentId": "danesmoor-utility-service-8716145073",
+          "page": 23,
+          "sourceSHA256": "3db65247395224d7f48deb05b8a3f5045bd02701d8f2f881cc0ec9821dfb5b64",
+          "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4",
+          "asset": "manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+          "caption": "Own Utility nozzle/check-valve/filter/flue/fire-valve and heat-exchanger restoration methods; preserve exact model branches."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 1,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "aff48ee20c87abd957a76147d685dd720d06ee277879bfa87e7dbe559ca8b912",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-1.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "danfoss-bfp-an02378645079201-010301",
+          "page": 3,
+          "sourceSHA256": "73aeb61c26a04a3f043b9a06e0675be5dfb30e173c603985be8b90d0e981cd1b",
+          "sha256": "2b5ea3d22238c9160a2187e4aad62d4b6abf1b96d0ee6f598780c0db4ac62d6b",
+          "asset": "manual-pages/danfoss-bfp-an02378645079201-010301/page-3.png",
+          "caption": "Only actual matched BFP11 ring-filter or BFP41 cartridge-filter/port branch. Other models, pipe conversion, factory settings and newer replacement-generation equivalence are excluded. No pressure-control rotation/tool established."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 1,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "5c3164c726e3e96a5547b101fe8ced8b73c219c825372c4c68e92b536f45beac",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-1.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        },
+        {
+          "documentId": "suntec-as-iia70-ed15-201307",
+          "page": 3,
+          "sourceSHA256": "3d92cfa77ec62890063071219c0ec40942ee44d89c799af33c90c22ae69a531a",
+          "sha256": "16562f046cce2cf2fe47d30c349ec8108f8d07846101e9435158d1e8f1b2ca76",
+          "asset": "manual-pages/suntec-as-iia70-ed15-201307/page-3.png",
+          "caption": "Only actual matched AS47C/AS branch. Adjacent AN/AE/AP, pipe-design/conversion and other-model settings excluded. Pressure regulatorA is distinct from pressure portP and4mm bypass operation."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-phase7-47-406-54",
+      "model": "Greenstar 24i Junior",
+      "gcNumber": "47-406-54",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 6,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "0a2e22fcbeabe8d38e8fae173dacd6e1876229481449456bce0b5b426b7f651a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-6.png",
+          "caption": "Original NG gas-rate reference after10minutes at maximum. Match24i/28i and actual fitted configuration; LPG columns are outside this guide."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 9,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a529c2407c73dc41b506f0dd25bb7ccc5539cdde66532bd4abfbc41fa9ca81ea",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-9.png",
+          "caption": "Original control, service-valve and pressure-gauge identities, with primary-water treatment context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 10,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "74974e72a9681f81c36aba7c3ed3d127efdb6dd9fc89be0fc340507808b87606",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-10.png",
+          "caption": "Original electrical, gas and DHW supply requirements. Fitted backflow protection may require its own DHW expansion provision."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 26,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "fc337cb648f44470597b4e2412b664d02f01f214a68642cfeec6b2b92c00e58f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-26.png",
+          "caption": "Original condensate-siphon filling, retention and hose connection reference."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 30,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "b8c131a47d1f478f19cceb5cbc6415e2fe918ce20831beaf8078baab6f58cb61",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-30.png",
+          "caption": "Original manifold, data-plate, filling and protected exchanger-venting references."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 31,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a8e160f5efd840b29ab6a297493c383fa985d030347a642353a9965c52ebabaa",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-31.png",
+          "caption": "Original venting, filling-loop isolation, vessel air-precharge and operating-control context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 32,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "8a4b550786906067fce0bf8ffa5b86d270d6aa2d845d3a1eac3e88c9e552dade",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-32.png",
+          "caption": "Original gas-valve inlet test point, NG pressure-drop distinctions and maximum-rate test conditions."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 33,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a73e0f0c2c20e9d1e7721900c60f3e958b8d7057aac2c9400da1b9d783740ee1",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-33.png",
+          "caption": "Original inlet-gauge closure and commissioning combustion/flue-integrity flowchart."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 34,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "2ef3d2492fc41a768ab6fb3a762c710bbd30a2b8f4ceb80e6a34b92ad26edf2f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-34.png",
+          "caption": "Original casing, fascia-flap and bottom-panel restoration and handover diagrams."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 35,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "5e916b4f64082535e138c0530ed35578eb5ce8d0d8f87cc7ded01b66204cfa6a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-35.png",
+          "caption": "Original annual inspection and casing-access sequence; service extent follows actual operating condition."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 36,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "02019d283d0b79590fd5895d181961589ab023362a2083175a9d9929747fd6c7",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-36.png",
+          "caption": "Original flue/air sample-point identities and flue-integrity method, alongside fan-pressure context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 37,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "befcd4885ee53ff0248b30f7dfe62ed596af424f5ac9d6dada4ded9d5f9d43b2",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-37.png",
+          "caption": "Original model-specific negative fan-pressure assessment and combustion sampling references."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 38,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "f7197f518d37a5a12d07fe50aaca16f440feba6bbb14bb02ba72b80a633ff0fc",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-38.png",
+          "caption": "Original NG service combustion references, conditional valve-adjustment controls and cleaning-access prerequisites."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 39,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "57831fc0adc88c17b507f7a042d04d1e3f9fdc0d283cfd264829b035708a4d92",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-39.png",
+          "caption": "Original manifold, burner/electrode and baffle removal diagrams; protect leads and sealing surfaces."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 40,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "1e8ed541cd1a3d84a7925bec9ecc20970d1862aaec9999d45126b9b3ec702e96",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-40.png",
+          "caption": "Original baffle, sump access-cover, exchanger cleaning and restoration diagrams. The exchanger stays installed for cleaning."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 41,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "5555db94ea23262d4c6bee046d1318349146c446eab65302e14edd939958475a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-41.png",
+          "caption": "Original outer-casing and in-place siphon drain-cap cleaning methods. Adjacent component replacements are outside annual scope."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 42,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "2d47b259482d8bd7236ddaa8aea54323f6c1ed08768e6b6984675895ab09856f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-42.png",
+          "caption": "Original control-panel service-position diagram; adjacent gas-valve replacement is not routine annual work."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 44,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "f889ef7ff9176e30007fd81a4d98364fc9c408bfc0e09346ad06f90d382f32e7",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-44.png",
+          "caption": "Original burner tabs, new gasket and clamping-plate locating/engagement instructions."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 45,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "0b467a3cfa10d57c272c8af5fb94c17d9faa5a4c4e6e0a09c8a09d5431a7bb9c",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-45.png",
+          "caption": "Original secured clamping-plate geometry at the top of this page; exchanger replacement below is outside annual scope."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 47,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "00b8997f5a058791a410ebc5697f8a0b9c0295e44b3835ef7588cf83804b9030",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-47.png",
+          "caption": "Original complete siphon removal and discharge-hose retention diagram. Adjacent control/diverter replacements are outside annual scope."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-phase7-47-406-56",
+      "model": "Greenstar 28i Junior",
+      "gcNumber": "47-406-56",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 6,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "0a2e22fcbeabe8d38e8fae173dacd6e1876229481449456bce0b5b426b7f651a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-6.png",
+          "caption": "Original NG gas-rate reference after10minutes at maximum. Match24i/28i and actual fitted configuration; LPG columns are outside this guide."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 9,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a529c2407c73dc41b506f0dd25bb7ccc5539cdde66532bd4abfbc41fa9ca81ea",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-9.png",
+          "caption": "Original control, service-valve and pressure-gauge identities, with primary-water treatment context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 10,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "74974e72a9681f81c36aba7c3ed3d127efdb6dd9fc89be0fc340507808b87606",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-10.png",
+          "caption": "Original electrical, gas and DHW supply requirements. Fitted backflow protection may require its own DHW expansion provision."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 26,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "fc337cb648f44470597b4e2412b664d02f01f214a68642cfeec6b2b92c00e58f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-26.png",
+          "caption": "Original condensate-siphon filling, retention and hose connection reference."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 30,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "b8c131a47d1f478f19cceb5cbc6415e2fe918ce20831beaf8078baab6f58cb61",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-30.png",
+          "caption": "Original manifold, data-plate, filling and protected exchanger-venting references."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 31,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a8e160f5efd840b29ab6a297493c383fa985d030347a642353a9965c52ebabaa",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-31.png",
+          "caption": "Original venting, filling-loop isolation, vessel air-precharge and operating-control context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 32,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "8a4b550786906067fce0bf8ffa5b86d270d6aa2d845d3a1eac3e88c9e552dade",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-32.png",
+          "caption": "Original gas-valve inlet test point, NG pressure-drop distinctions and maximum-rate test conditions."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 33,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "a73e0f0c2c20e9d1e7721900c60f3e958b8d7057aac2c9400da1b9d783740ee1",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-33.png",
+          "caption": "Original inlet-gauge closure and commissioning combustion/flue-integrity flowchart."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 34,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "2ef3d2492fc41a768ab6fb3a762c710bbd30a2b8f4ceb80e6a34b92ad26edf2f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-34.png",
+          "caption": "Original casing, fascia-flap and bottom-panel restoration and handover diagrams."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 35,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "5e916b4f64082535e138c0530ed35578eb5ce8d0d8f87cc7ded01b66204cfa6a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-35.png",
+          "caption": "Original annual inspection and casing-access sequence; service extent follows actual operating condition."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 36,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "02019d283d0b79590fd5895d181961589ab023362a2083175a9d9929747fd6c7",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-36.png",
+          "caption": "Original flue/air sample-point identities and flue-integrity method, alongside fan-pressure context."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 37,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "befcd4885ee53ff0248b30f7dfe62ed596af424f5ac9d6dada4ded9d5f9d43b2",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-37.png",
+          "caption": "Original model-specific negative fan-pressure assessment and combustion sampling references."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 38,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "f7197f518d37a5a12d07fe50aaca16f440feba6bbb14bb02ba72b80a633ff0fc",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-38.png",
+          "caption": "Original NG service combustion references, conditional valve-adjustment controls and cleaning-access prerequisites."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 39,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "57831fc0adc88c17b507f7a042d04d1e3f9fdc0d283cfd264829b035708a4d92",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-39.png",
+          "caption": "Original manifold, burner/electrode and baffle removal diagrams; protect leads and sealing surfaces."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 40,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "1e8ed541cd1a3d84a7925bec9ecc20970d1862aaec9999d45126b9b3ec702e96",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-40.png",
+          "caption": "Original baffle, sump access-cover, exchanger cleaning and restoration diagrams. The exchanger stays installed for cleaning."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 41,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "5555db94ea23262d4c6bee046d1318349146c446eab65302e14edd939958475a",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-41.png",
+          "caption": "Original outer-casing and in-place siphon drain-cap cleaning methods. Adjacent component replacements are outside annual scope."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 42,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "2d47b259482d8bd7236ddaa8aea54323f6c1ed08768e6b6984675895ab09856f",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-42.png",
+          "caption": "Original control-panel service-position diagram; adjacent gas-valve replacement is not routine annual work."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 44,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "f889ef7ff9176e30007fd81a4d98364fc9c408bfc0e09346ad06f90d382f32e7",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-44.png",
+          "caption": "Original burner tabs, new gasket and clamping-plate locating/engagement instructions."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 45,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "0b467a3cfa10d57c272c8af5fb94c17d9faa5a4c4e6e0a09c8a09d5431a7bb9c",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-45.png",
+          "caption": "Original secured clamping-plate geometry at the top of this page; exchanger replacement below is outside annual scope."
+        },
+        {
+          "documentId": "ng-fpt-6720802047",
+          "page": 47,
+          "sourceSHA256": "f9e5764764c92b81de8eeadd6dfe92daf97026c641446aea2b39a1d888a4f6aa",
+          "sha256": "00b8997f5a058791a410ebc5697f8a0b9c0295e44b3835ef7588cf83804b9030",
+          "asset": "manual-pages/worcester-ijunior-6720802047-201312/page-47.png",
+          "caption": "Original complete siphon removal and discharge-hose retention diagram. Adjacent control/diverter replacements are outside annual scope."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -48757,7 +50695,8 @@
     "Expands 4 exact-model annual guides from 0 to 97 tasks, with 1195 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 102 tasks, with 1220 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 2 exact-model annual guides from 0 to 54 tasks, with 1234 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1723 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 9 exact-model annual guides from 123 to 246 tasks, with 1257 total original source-page images. 9 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 9 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1716 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 10 exact-model annual guides from 194 to 252 tasks, with 1294 total original source-page images. 10 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 10 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1715 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

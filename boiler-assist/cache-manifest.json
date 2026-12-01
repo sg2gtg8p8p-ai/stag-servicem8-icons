@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "99cd2ea4b4f26492",
+  "buildId": "33eb8d0757d74f5b",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r85-full-annual-oil",
+  "appVersion": "2026.12.01-r86-full-annual-gas-oil",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15209509,
-      "sha256": "49d29d61880a1e6fd0103ffb3cccaf2727c7580f827d806e4b8f654faf6125c8"
+      "bytes": 15317749,
+      "sha256": "1a2e7e01e6486c264fe3448e8c5a6b0f44398052d2e09a996ebaaf3d366786b6"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "337513c701dbdb3e7904b413a2fde6810bc3f39b5ce07b4de0dce6915af4a9ac"
+      "sha256": "756fc5976c5a0dfc018c21c1e421ba08b1b16cb6c3d8e27dca145c41574116cd"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "ebebbe832e0b3666c06cacaeefd7c289edab8ab013a4cb932eb6decb1e8da113"
+      "sha256": "2f2aeffdad7dc68d0a744fde1d2e4f8e4a1919f88ab2849730a93c15696c9f25"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 2828760,
-      "sha256": "21108497b08b8a3e7c2a904abb602349bca528a4064c87db8cedac364f149e59"
+      "bytes": 2949712,
+      "sha256": "35e35ea74373ab0551e3f67e28422a46fc92b333b609fb79e62fabfcea9717e1"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2249425,
-      "sha256": "2a96a9668fb036f98bf2dd958d9f26486a88a4e2e54810a7dee55d2c92531603"
+      "bytes": 2358827,
+      "sha256": "b0d81b7ef9f36cbdabde275d89a54ff2d7e67ba693ca012ff31bb5e650b852cb"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -8769,7 +8769,192 @@
       "url": "./manual-pages/danesmoor-kitchen-service-8716104436/page-25.png",
       "bytes": 781586,
       "sha256": "9cc9a7a610b994f67b5ead07b2a7cad36b750ba5a1d21d477090c1e6765e7633"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-1.png",
+      "bytes": 124163,
+      "sha256": "cd95d1a5c1f735b5d685a119d205ac5a2660730ed430fb784ff10659e617c605"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-2.png",
+      "bytes": 474808,
+      "sha256": "6fc6be853587b5e1b6ad8a954c316a5e4286a8ed53c26fd82798f86e9df261f4"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-3.png",
+      "bytes": 289177,
+      "sha256": "5d2f68b544361dd7901c7cd8042452f79a6d1ac7b9d48e0306a0cbc07f1b4ac3"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-4.png",
+      "bytes": 437292,
+      "sha256": "1f8cef1fd2fd02a0a1acb8eb2258016a265d2b9b2922b71146fc3d57b5bb2229"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-5.png",
+      "bytes": 381859,
+      "sha256": "e15600e8a35225ceb58880334557c86a1d100c6dd3171d16becac96066bf5457"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-6.png",
+      "bytes": 579097,
+      "sha256": "937e7c6272e716441706645ba5aeb6e739b6951ec7c1d7a4ccf9a13f6fef35b5"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-7.png",
+      "bytes": 182475,
+      "sha256": "2174447a286f635240797f05e9d320842a5a84f78736471e13753989fee7f514"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-8.png",
+      "bytes": 214454,
+      "sha256": "e10e5c605e8d559717aed34d156fadba41be9f03990edc8a43d7df4cc2aef0c6"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-12.png",
+      "bytes": 557821,
+      "sha256": "f7245e59c7681c2da67f9ddde90760311721dfef418163a34c2889b1013d4fa0"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-14.png",
+      "bytes": 497896,
+      "sha256": "daf8e5218f0c45e3de68afd2882c335cb9ac45f1eaaad8bc6d18e51bd2adfdb1"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-17.png",
+      "bytes": 794913,
+      "sha256": "d662e02379c0833d13995a072d9a61e5a984d6aab0177f49c3ed0743cfd649c2"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-18.png",
+      "bytes": 751773,
+      "sha256": "18ca1e12b4aab541e0673d312cace51abdb74708d8612d567b4be7216e088334"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-19.png",
+      "bytes": 528443,
+      "sha256": "a0a2d3f586855c8752b73c71cfd2cfb2fd34d7fcde364e95e3fd580e3ca39a7c"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-20.png",
+      "bytes": 463757,
+      "sha256": "d807f5e223061d22aa4233142924899a70e014d6901aa675bffdfbb348ed446f"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-21.png",
+      "bytes": 173748,
+      "sha256": "019a490c44794053a62bf176737c9cf3ca97eafe6470cea08db97cd1df1dca1c"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-22.png",
+      "bytes": 625507,
+      "sha256": "4aece7f21683731070db1738e2587d9fdeaf0563b677e4ad672acbef06a42958"
+    },
+    {
+      "url": "./manual-pages/danesmoor-utility-service-8716145073/page-23.png",
+      "bytes": 644861,
+      "sha256": "7a3b19e830e7e00d175b0435e231370cea959468cee2ba023eb27f18920e1ed4"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-6.png",
+      "bytes": 367302,
+      "sha256": "0a2e22fcbeabe8d38e8fae173dacd6e1876229481449456bce0b5b426b7f651a"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-9.png",
+      "bytes": 377754,
+      "sha256": "a529c2407c73dc41b506f0dd25bb7ccc5539cdde66532bd4abfbc41fa9ca81ea"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-10.png",
+      "bytes": 521390,
+      "sha256": "74974e72a9681f81c36aba7c3ed3d127efdb6dd9fc89be0fc340507808b87606"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-26.png",
+      "bytes": 539468,
+      "sha256": "fc337cb648f44470597b4e2412b664d02f01f214a68642cfeec6b2b92c00e58f"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-30.png",
+      "bytes": 530566,
+      "sha256": "b8c131a47d1f478f19cceb5cbc6415e2fe918ce20831beaf8078baab6f58cb61"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-31.png",
+      "bytes": 493136,
+      "sha256": "a8e160f5efd840b29ab6a297493c383fa985d030347a642353a9965c52ebabaa"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-32.png",
+      "bytes": 500182,
+      "sha256": "8a4b550786906067fce0bf8ffa5b86d270d6aa2d845d3a1eac3e88c9e552dade"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-33.png",
+      "bytes": 364924,
+      "sha256": "a73e0f0c2c20e9d1e7721900c60f3e958b8d7057aac2c9400da1b9d783740ee1"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-34.png",
+      "bytes": 350477,
+      "sha256": "2ef3d2492fc41a768ab6fb3a762c710bbd30a2b8f4ceb80e6a34b92ad26edf2f"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-35.png",
+      "bytes": 480394,
+      "sha256": "5e916b4f64082535e138c0530ed35578eb5ce8d0d8f87cc7ded01b66204cfa6a"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-36.png",
+      "bytes": 463778,
+      "sha256": "02019d283d0b79590fd5895d181961589ab023362a2083175a9d9929747fd6c7"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-37.png",
+      "bytes": 583487,
+      "sha256": "befcd4885ee53ff0248b30f7dfe62ed596af424f5ac9d6dada4ded9d5f9d43b2"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-38.png",
+      "bytes": 566869,
+      "sha256": "f7197f518d37a5a12d07fe50aaca16f440feba6bbb14bb02ba72b80a633ff0fc"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-39.png",
+      "bytes": 438621,
+      "sha256": "57831fc0adc88c17b507f7a042d04d1e3f9fdc0d283cfd264829b035708a4d92"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-40.png",
+      "bytes": 491702,
+      "sha256": "1e8ed541cd1a3d84a7925bec9ecc20970d1862aaec9999d45126b9b3ec702e96"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-41.png",
+      "bytes": 424529,
+      "sha256": "5555db94ea23262d4c6bee046d1318349146c446eab65302e14edd939958475a"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-42.png",
+      "bytes": 362165,
+      "sha256": "2d47b259482d8bd7236ddaa8aea54323f6c1ed08768e6b6984675895ab09856f"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-44.png",
+      "bytes": 530109,
+      "sha256": "f889ef7ff9176e30007fd81a4d98364fc9c408bfc0e09346ad06f90d382f32e7"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-45.png",
+      "bytes": 460044,
+      "sha256": "0b467a3cfa10d57c272c8af5fb94c17d9faa5a4c4e6e0a09c8a09d5431a7bb9c"
+    },
+    {
+      "url": "./manual-pages/worcester-ijunior-6720802047-201312/page-47.png",
+      "bytes": 586936,
+      "sha256": "00b8997f5a058791a410ebc5697f8a0b9c0295e44b3835ef7588cf83804b9030"
     }
   ],
-  "totalBytes": 691457975
+  "totalBytes": 708952446
 }
