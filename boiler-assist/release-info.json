@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.02-r94-full-annual-gas",
+  "appVersion": "2026.12.02-r95-controls-route",
   "preparedOn": "2026-12-02",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -55636,7 +55636,8 @@
     "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 54 to 87 tasks, with 1417 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 7 exact-model annual guides from 120 to 174 tasks, with 1451 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 60 to 88 tasks, with 1463 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 60 to 88 tasks, with 1463 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Repairs the Ideal Logic Combi2 C24 Controls route so existing accepted service-mode instructions can be reached. No technical guide content, settings or annual-completion status is changed."
   ],
   "releaseStatus": "release"
 }

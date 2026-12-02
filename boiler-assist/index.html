@@ -891,7 +891,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
       verify.append(details);
     } else verify.append(node("p", "Unverified legacy data. Check the applicable official manual before relying on these figures."));
     if (b.category !== "gas-fire") {
-      verify.append(node("span", "Servicing coverage: " + serviceCoverageLabel(serviceStatus()), "service-coverage-badge " + serviceStatus()), button("Open Full Service Procedure", () => {
+      verify.append(node("span", "Annual servicing guide: " + serviceCoverageLabel(serviceStatus()), "service-coverage-badge " + serviceStatus()), button("Open Full Service Procedure", () => {
         activeSection = "fullService";
         sectionMenu = false;
         render();
@@ -1277,9 +1277,71 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
     }
   }
 
+  function renderAcceptedServiceTask(t, v, open) {
+    const docs = new Map((v.documents || []).map((d) => [d.id, d]));
+    const links = (parent, refs) => {
+      const unique = new Map(refs.map((r) => [r.documentId + ":" + r.page, r]));
+      const group = node("div", void 0, "full-service-links");
+      for (const r of unique.values()) {
+        const d = docs.get(r.documentId);
+        if (!d) continue;
+        const a = safeLink("PDF p. " + r.page + " \u2197", d.url.split("#")[0] + "#page=" + r.page, "manual-button");
+        if (a) {
+          a.title = d.reference;
+          group.append(a);
+        }
+      }
+      parent.append(group);
+    };
+        const card = node("details", void 0, "full-service-task");
+        card.open = open;
+        card.setAttribute("data-service-task", t.id);
+        card.append(node("summary", t.title), node("span", t.kind === "routine" ? "Routine service" : t.kind === "conditional" ? "Conditional check / cleaning" : "Fault-finding", "service-task-kind " + t.kind));
+        if (t.trigger) card.append(node("p", t.trigger, "service-trigger"));
+        if (t.safety) card.append(node("p", t.safety, "workflow-safety"));
+        card.append(procedureSteps(t.steps));
+        renderOriginalServiceIllustrations(card, t, v);
+        const visibleReadings = (t.readings || []).filter((r) => (!v.setupSelection?.required || v.setupSelection.contexts.some((c) => c.id === testContext)) && (!r.contextId || r.contextId === testContext));
+        if (visibleReadings.length) {
+          const table = node("table", void 0, "full-service-readings");
+          table.setAttribute("aria-label", t.title + " verified readings");
+          const tbody = node("tbody");
+          for (const r of visibleReadings) {
+            const row = node("tr"), name = node("th", r.label), cell = node("td");
+            name.setAttribute("scope", "row");
+            cell.append(node("strong", r.value), node("small", r.conditions));
+            row.append(name, cell);
+            tbody.append(row);
+          }
+          table.append(tbody);
+          card.append(table);
+        }
+        links(card, [...t.steps.flatMap((s) => s.refs), ...(t.readings || []).flatMap((r) => r.refs)]);
+        return card;
+  }
+  function logicCombi2C24Controls() {
+    if (selected.id !== "ideal-logic-combi-2-c24-47-349-93" || selected.manufacturer !== "Ideal" || selected.model !== "Logic Combi 2 C24" || selected.gcNumber !== "47-349-93" || selected.fuel !== "Natural Gas" || !Array.isArray(selected.serviceMode) || selected.serviceMode.length) return null;
+    const view = fullServiceView();
+    if (!view || view.model !== selected.model || view.fuel !== selected.fuel || view.manufacturer !== selected.manufacturer || view.status !== "complete") return null;
+    const documentId = "ideal-logic-combi2-237664-a08-202608";
+    const docs = (view.documents || []).filter(d => d.id === documentId);
+    if (docs.length !== 1 || docs[0].sha256 !== "d60dac575f498b7e7b8a19dd4c84ef48ff8a48230de42f0ee245df39749d1e5e") return null;
+    const all = (view.phases || []).flatMap(p => p.tasks || []);
+    const tasks = ["logic-combi2-lighting", "logic-combi2-max-min"].map(id => all.filter(t => t.id === id));
+    if (tasks.some(matches => matches.length !== 1)) return null;
+    const exact = tasks.map(matches => matches[0]);
+    if (exact.some(t => !t.steps?.length || t.steps.some(step => !step.refs?.length || step.refs.some(ref => ref.documentId !== documentId)))) return null;
+    return { view, tasks: exact };
+  }
+  function renderLogicCombi2C24Controls(content) {
+    const controls = logicCombi2C24Controls();
+    if (!controls) return false;
+    for (const [i, task] of controls.tasks.entries()) content.append(renderAcceptedServiceTask(task, controls.view, i === 0));
+    return true;
+  }
   function renderFullService(content) {
     const v = fullServiceView(), status = serviceStatus();
-    content.append(node("p", "Servicing coverage: " + serviceCoverageLabel(status), "full-service-status " + status));
+    content.append(node("p", "Annual servicing guide: " + serviceCoverageLabel(status), "full-service-status " + status));
     if (!v || v.model !== selected.model || v.fuel !== selected.fuel) {
       content.append(node("p", "The full service library has not been verified for this exact appliance. Existing source notes remain available.", "notice"));
       if (selected.serviceProcedure?.length) content.append(button("Open Additional service notes", () => {
@@ -1319,21 +1381,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
     scope.append(node("summary", "Exact manual and applicability"), node("p", v.applicability || "Check the appliance and burner data plates."));
     for (const d of v.documents || []) scope.append(node("p", d.reference));
     content.append(scope);
-    const docs = new Map((v.documents || []).map((d) => [d.id, d]));
-    const links = (parent, refs) => {
-      const unique = new Map(refs.map((r) => [r.documentId + ":" + r.page, r]));
-      const group = node("div", void 0, "full-service-links");
-      for (const r of unique.values()) {
-        const d = docs.get(r.documentId);
-        if (!d) continue;
-        const a = safeLink("PDF p. " + r.page + " \u2197", d.url.split("#")[0] + "#page=" + r.page, "manual-button");
-        if (a) {
-          a.title = d.reference;
-          group.append(a);
-        }
-      }
-      parent.append(group);
-    };
     const grid = node("div", void 0, "full-service-phases");
     for (const [i, phase] of v.phases.entries()) {
       const block = node("details", void 0, "full-service-phase");
@@ -1345,31 +1392,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
       const body = node("div", void 0, "full-service-body");
       if (!phase.tasks.length) body.append(node("p", status === "identity-only" ? "No manufacturer servicing instructions verified." : "This phase has not yet been fully reviewed for the exact appliance.", "empty"));
       for (const t of phase.tasks) {
-        const card = node("details", void 0, "full-service-task");
-        card.open = phase.tasks.indexOf(t) === 0;
-        card.setAttribute("data-service-task", t.id);
-        card.append(node("summary", t.title), node("span", t.kind === "routine" ? "Routine service" : t.kind === "conditional" ? "Conditional check / cleaning" : "Fault-finding", "service-task-kind " + t.kind));
-        if (t.trigger) card.append(node("p", t.trigger, "service-trigger"));
-        if (t.safety) card.append(node("p", t.safety, "workflow-safety"));
-        card.append(procedureSteps(t.steps));
-        renderOriginalServiceIllustrations(card, t, v);
-        const visibleReadings = (t.readings || []).filter((r) => (!v.setupSelection?.required || v.setupSelection.contexts.some((c) => c.id === testContext)) && (!r.contextId || r.contextId === testContext));
-        if (visibleReadings.length) {
-          const table = node("table", void 0, "full-service-readings");
-          table.setAttribute("aria-label", t.title + " verified readings");
-          const tbody = node("tbody");
-          for (const r of visibleReadings) {
-            const row = node("tr"), name = node("th", r.label), cell = node("td");
-            name.setAttribute("scope", "row");
-            cell.append(node("strong", r.value), node("small", r.conditions));
-            row.append(name, cell);
-            tbody.append(row);
-          }
-          table.append(tbody);
-          card.append(table);
-        }
-        links(card, [...t.steps.flatMap((s) => s.refs), ...(t.readings || []).flatMap((r) => r.refs)]);
-        body.append(card);
+        body.append(renderAcceptedServiceTask(t, v, phase.tasks.indexOf(t) === 0));
       }
       block.append(body);
       grid.append(block);
@@ -2392,10 +2415,16 @@ if((function renderOriginalCdiFpt(parent, selected, context, node, safeLink, ide
       renderCombustion(content);
       return;
     }
+    if (activeSection === "serviceMode" && renderLogicCombi2C24Controls(content)) return;
     const priority = ["chInputNet", "chOutput8060", "dhwOutput", "dhwFlow40Rise", "maxOperatingPressure", "gasRateMax", "maxFlowTemperature", "dhwTemperatureRange"];
     const entries = activeSection === "technicalData" ? Object.entries(selected.technicalData).sort(([a], [b]) => (priority.indexOf(a) < 0 ? 100 : priority.indexOf(a)) - (priority.indexOf(b) < 0 ? 100 : priority.indexOf(b))).map(([key, v]) => ({ ...v, label: v.label || key })) : activeSection === "serviceMode" ? [...selected.serviceMode].sort((a, b) => (["Chimney sweep mode", "Service menu"].includes(a.label) ? ["Chimney sweep mode", "Service menu"].indexOf(a.label) : 2) - (["Chimney sweep mode", "Service menu"].includes(b.label) ? ["Chimney sweep mode", "Service menu"].indexOf(b.label) : 2)) : activeSection === "combustion" ? [...selected.combustion].sort((a, b) => Number(b.label === "Measurement conditions") - Number(a.label === "Measurement conditions")) : selected[activeSection];
     if (!entries.length) {
-      content.append(node("p", activeSection === "combustion" && ["worcester-phase7-47-406-54","worcester-phase7-47-406-56","worcester-phase7-47-311-84","worcester-phase7-47-311-85","worcester-greenstar-12ri-original-ng-41-311-63","worcester-greenstar-15ri-original-ng-41-311-75","worcester-greenstar-18ri-original-ng-41-311-77","worcester-greenstar-24ri-original-ng-41-311-65","worcester-gr8701iw-32-cb-ng-style-v2-7736702580","worcester-gr8701iw-36-cb-ng-style-7736702581","worcester-gr8701iw-32-c-ng-v2-7736702578","worcester-gr8701iw-36-c-ng-7736702579","worcester-gr8701iw-40-c-ng-7736702582","worcester-gr8701iw-45-c-ng-7736702583","worcester-gr8701iw-50-c-ng-7736702584","worcester-greenstar-8000-30kw-system-ng-7736702590","worcester-greenstar-8000-35kw-system-ng-7736702591","worcester-greenstar-8000-30kw-regular-ng-7736702592","worcester-greenstar-8000-35kw-regular-ng-7736702593","worcester-greenstar-8000-40kw-regular-ng-7736702594","worcester-greenstar-8000-45kw-regular-ng-7736702595","worcester-greenstar-8000-50kw-regular-ng-7736702596","worcester-greenstar-8000-f-35kw-combi-ng-7731600297","worcester-greenstar-8000-f-50kw-combi-ng-7731600299","worcester-greenstar-8000-f-50kw-regular-ng-7731600303","worcester-greenstar-ri-compact-27kw-ng-7733600064","worcester-greenstar-ri-compact-30kw-ng-7733600066","worcester-greenstar-i-system-compact-27kw-ng-7733600060","worcester-greenstar-i-system-compact-30kw-ng-7733600062"].includes(selected.id) && content.querySelector(".fan-pressure-test table") ? "Combustion readings are not yet populated for this exact boiler. The sourced fan-pressure test is shown above." : "Unavailable \u2014 no sourced information has been added for this boiler.", "empty"));
+      content.append(node("p", activeSection === "combustion" && ["worcester-phase7-47-406-54","worcester-phase7-47-406-56","worcester-phase7-47-311-84","worcester-phase7-47-311-85","worcester-greenstar-12ri-original-ng-41-311-63","worcester-greenstar-15ri-original-ng-41-311-75","worcester-greenstar-18ri-original-ng-41-311-77","worcester-greenstar-24ri-original-ng-41-311-65","worcester-gr8701iw-32-cb-ng-style-v2-7736702580","worcester-gr8701iw-36-cb-ng-style-7736702581","worcester-gr8701iw-32-c-ng-v2-7736702578","worcester-gr8701iw-36-c-ng-7736702579","worcester-gr8701iw-40-c-ng-7736702582","worcester-gr8701iw-45-c-ng-7736702583","worcester-gr8701iw-50-c-ng-7736702584","worcester-greenstar-8000-30kw-system-ng-7736702590","worcester-greenstar-8000-35kw-system-ng-7736702591","worcester-greenstar-8000-30kw-regular-ng-7736702592","worcester-greenstar-8000-35kw-regular-ng-7736702593","worcester-greenstar-8000-40kw-regular-ng-7736702594","worcester-greenstar-8000-45kw-regular-ng-7736702595","worcester-greenstar-8000-50kw-regular-ng-7736702596","worcester-greenstar-8000-f-35kw-combi-ng-7731600297","worcester-greenstar-8000-f-50kw-combi-ng-7731600299","worcester-greenstar-8000-f-50kw-regular-ng-7731600303","worcester-greenstar-ri-compact-27kw-ng-7733600064","worcester-greenstar-ri-compact-30kw-ng-7733600066","worcester-greenstar-i-system-compact-27kw-ng-7733600060","worcester-greenstar-i-system-compact-30kw-ng-7733600062"].includes(selected.id) && content.querySelector(".fan-pressure-test table") ? "Combustion readings are not yet populated for this exact boiler. The sourced fan-pressure test is shown above." : "No information is listed in this section for this boiler.", "empty"));
+      const annualGuide = fullServiceView();
+      if (annualGuide?.model === selected.model && annualGuide?.fuel === selected.fuel) content.append(button("Open Full Service Procedure", () => {
+        activeSection = "fullService";
+        render();
+      }));
       return;
     }
     if(activeSection === "technicalData") {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "4dfdf70d945f9af8",
+  "buildId": "7b14c35afe58b679",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.02-r94-full-annual-gas",
+  "appVersion": "2026.12.02-r95-controls-route",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -267,8 +267,8 @@
     },
     {
       "url": "./index.html",
-      "bytes": 1586895,
-      "sha256": "0063c9470e718a1c7d8ca69cce22bada8497c700ed3015314a42526d0669c498"
+      "bytes": 1588919,
+      "sha256": "b49c0506651bf7725e16ef7d5f70375ca313f398d7d72019649800c7762351b8"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3240571,
-      "sha256": "bec45c83be02958b4d8ca38171fb7a7268c78d7727d5400470577b17c688195f"
+      "bytes": 3240767,
+      "sha256": "01abed870e7565d5079917d46b9bd4c8afa9b84ebddb4a937a8ee2c9ba6959e6"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -9801,5 +9801,5 @@
       "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d"
     }
   ],
-  "totalBytes": 757322844
+  "totalBytes": 757325064
 }
