@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "4516aff07527319e",
+  "buildId": "aa1bb18c52593b94",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.02-r92-full-annual-gas",
+  "appVersion": "2026.12.02-r93-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15493409,
-      "sha256": "9fa4441e23216ebfb125fa65acaf33b553c0ec14ccc9945eebbc4102b062c269"
+      "bytes": 15532433,
+      "sha256": "d153fcd596688c32683ea23b4ce232dd25a8947afb3a806c75f2381e9cfb5c94"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "38bcceeaa24d4b7266af5fa6c67c19910da0a34559a97a636b9f49d7dba440f1"
+      "sha256": "fe619a37ca730964c1bcc18bf9371d96c3d29af1dfbab69ae5e7023d7b2fd315"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "fbd613a0c329cdee5f06d084aa5033560ef0710a7908d2ff3447b461f5036bad"
+      "sha256": "ad66c7e4e853c01af360c6cb89f665b04503d052038067e93b137b211176be21"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3141283,
-      "sha256": "b85f91b4ecd2516ab293e7eb69fd3e504c4f8d73754e2696ef7b0caa65bbdc56"
+      "bytes": 3212230,
+      "sha256": "f1ab1a18df494abd8670b22b1dfa679766d309bfe29bdbfb6a854f81f93d5805"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2524192,
-      "sha256": "e2fd576afe2211f35f5a75cf8239da5128bfdfbfbbcb688f30a70f2c46b3ddef"
+      "bytes": 2584658,
+      "sha256": "2bd490b71dc6ed31414ddb7b8ba7a005c2642e6bf523fe2ebb5c5ba47d13b0ee"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9569,7 +9569,177 @@
       "url": "./manual-pages/baxi-800-heat-7749898-01/page-55.png",
       "bytes": 293621,
       "sha256": "3f75e078d9a192889549426941fe0ac274b0cf75b030a9afbe3da9f0c900f0b9"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+      "bytes": 308426,
+      "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+      "bytes": 257797,
+      "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+      "bytes": 421936,
+      "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+      "bytes": 346715,
+      "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+      "bytes": 309662,
+      "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+      "bytes": 305326,
+      "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+      "bytes": 321886,
+      "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+      "bytes": 363345,
+      "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+      "bytes": 387422,
+      "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+      "bytes": 377079,
+      "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+      "bytes": 341882,
+      "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+      "bytes": 299489,
+      "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+      "bytes": 349375,
+      "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+      "bytes": 214465,
+      "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+      "bytes": 347950,
+      "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+      "bytes": 319419,
+      "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+      "bytes": 369522,
+      "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+      "bytes": 277429,
+      "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+      "bytes": 316678,
+      "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+      "bytes": 213517,
+      "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+      "bytes": 192344,
+      "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-2.png",
+      "bytes": 279699,
+      "sha256": "9c9943f8255581f9d721eabcb196345cac43c6f751e70380ba208aa8324dacf4"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-7.png",
+      "bytes": 221617,
+      "sha256": "b31aeece8f29fc35025e88db4cabbfe8f665aa72719b9faa42d96622d7bec0e0"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-13.png",
+      "bytes": 217224,
+      "sha256": "ae9cf358ab78f99871c6c4ad5609e260a1f3464e56127f93caa3221cfb47684a"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-15.png",
+      "bytes": 148619,
+      "sha256": "5b03a4f07c3bfd5598846d2331d68d9a83130846faf6d02b0d87ce379b6f3a63"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-16.png",
+      "bytes": 164249,
+      "sha256": "fe2bfa280de01f61d326f59c8460309c35ef70bbd92f001e6530682e9288860e"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-20.png",
+      "bytes": 213326,
+      "sha256": "2770e5c04302bd9429d8acd19bc6620188f2dc92e247cc68b0472dca8aabb73c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-21.png",
+      "bytes": 171397,
+      "sha256": "26c716a21a3707fa129cb83efb709a4351e01e98ae90890cf793f60a2e755f7c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-22.png",
+      "bytes": 223616,
+      "sha256": "9cd4fc1c9eeef16f22215cd8dc7de73e95bb8f90d0b847722bcec3f791c329bf"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-23.png",
+      "bytes": 231795,
+      "sha256": "2632e2569a1e6349910895db88a7c13b6c83b12caf0fd0d7761b8b7617c764d3"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-24.png",
+      "bytes": 263487,
+      "sha256": "f4f6469a08131de0e0451919b7b5c61240a66a6e0433d0768743c1609446132f"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-25.png",
+      "bytes": 213963,
+      "sha256": "a847ab247c0fbfde7e198a4880a14426465deebedfe87b96f8ade87771149dc5"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-28.png",
+      "bytes": 240636,
+      "sha256": "315a16d42108dc0657973e6450af20d27596a001b29a61ebc13fe52af47e22ab"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-rs4-200942-a02/page-31.png",
+      "bytes": 212329,
+      "sha256": "a872eaacfddf5badf2b3fa7c283d718aa169435cfc83d7172429f905429ceed9"
     }
   ],
-  "totalBytes": 743870179
+  "totalBytes": 753484237
 }

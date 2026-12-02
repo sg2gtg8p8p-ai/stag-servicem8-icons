@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.02-r92-full-annual-gas",
+  "appVersion": "2026.12.02-r93-full-annual-gas",
   "preparedOn": "2026-12-02",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8273,6 +8273,118 @@
       "newConditionalTasks": 5,
       "status": "complete",
       "sourceReference": "7749898-01 (3/20)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs3-40-41-349-27",
+      "gcNumber": "41-349-27",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN151907 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs3-50-41-349-28",
+      "gcNumber": "41-349-28",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN151907 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs3-60-41-349-29",
+      "gcNumber": "41-349-29",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN151907 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs3-70-41-349-30",
+      "gcNumber": "41-349-30",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN151907 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs3-80-41-349-31",
+      "gcNumber": "41-349-31",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 26,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN151907 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs485-41-392-78",
+      "gcNumber": "41-392-78",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200942 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs4100-41-392-79",
+      "gcNumber": "41-392-79",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200942 A02 (May 2004)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -53673,6 +53785,1145 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs3-40-41-349-27",
+      "model": "Mexico Super RS3/40",
+      "gcNumber": "41-349-27",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 3,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+          "caption": "Exact model and configured range-rating reference. Confirm the fitted rating before using performance values."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 6,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+          "caption": "Original casing dimensions and service clearance. Maintain safe access and a sound installation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 7,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+          "caption": "Original gas supply, balanced-flue and compartment ventilation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 8,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+          "caption": "Original RS3 system connections and model configuration diagrams."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 9,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+          "caption": "Original RS3 exploded assembly. Identify the actual casing, gas controls, phial and heat-exchanger components."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 11,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+          "caption": "Original RS3/40 and RS3/70 baffle positioning. Do not transfer this arrangement to other models."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 14,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+          "caption": "Original gas and water connections. Check operating inlet pressure and restore filled, vented water circulation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 15,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+          "caption": "Original fully pumped and gravity-hot-water arrangements and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 18,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+          "caption": "Original controls, thermostat phial and commissioning preparation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 19,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+          "caption": "Original manual piezo lighting and specialist pilot-connection test procedures. Keep their distinct operating states separate."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 20,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+          "caption": "Original flame-failure, functional checks and handover procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 21,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+          "caption": "Original annual servicing, isolation and casing access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 22,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and reassembly sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 23,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+          "caption": "Original component restoration and replacement reference. Apply only the procedure for the actual disturbed component."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 24,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+          "caption": "Original gas-control and electrode component procedures. Keep replacement work within its own instructions."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 25,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+          "caption": "Original component procedures and model-bound restoration reference."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 26,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+          "caption": "Original pilot, spark electrode and thermocouple geometry and component procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 27,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+          "caption": "Original injector and component procedures. Restore disturbed gas connections safely."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 28,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+          "caption": "Original fault-chart and thermocouple diagnostic reference. Conditional diagnosis is separate from routine annual checks."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 29,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+          "caption": "Original historical parts and model applicability. Confirm current correct replacement identity before fitting."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 31,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+          "caption": "Original component identification and historical parts reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs3-50-41-349-28",
+      "model": "Mexico Super RS3/50",
+      "gcNumber": "41-349-28",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 3,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+          "caption": "Exact model and configured range-rating reference. Confirm the fitted rating before using performance values."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 6,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+          "caption": "Original casing dimensions and service clearance. Maintain safe access and a sound installation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 7,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+          "caption": "Original gas supply, balanced-flue and compartment ventilation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 8,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+          "caption": "Original RS3 system connections and model configuration diagrams."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 9,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+          "caption": "Original RS3 exploded assembly. Identify the actual casing, gas controls, phial and heat-exchanger components."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 11,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+          "caption": "Original RS3/40 and RS3/70 baffle positioning. Do not transfer this arrangement to other models."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 14,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+          "caption": "Original gas and water connections. Check operating inlet pressure and restore filled, vented water circulation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 15,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+          "caption": "Original fully pumped and gravity-hot-water arrangements and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 18,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+          "caption": "Original controls, thermostat phial and commissioning preparation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 19,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+          "caption": "Original manual piezo lighting and specialist pilot-connection test procedures. Keep their distinct operating states separate."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 20,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+          "caption": "Original flame-failure, functional checks and handover procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 21,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+          "caption": "Original annual servicing, isolation and casing access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 22,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and reassembly sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 23,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+          "caption": "Original component restoration and replacement reference. Apply only the procedure for the actual disturbed component."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 24,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+          "caption": "Original gas-control and electrode component procedures. Keep replacement work within its own instructions."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 25,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+          "caption": "Original component procedures and model-bound restoration reference."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 26,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+          "caption": "Original pilot, spark electrode and thermocouple geometry and component procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 27,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+          "caption": "Original injector and component procedures. Restore disturbed gas connections safely."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 28,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+          "caption": "Original fault-chart and thermocouple diagnostic reference. Conditional diagnosis is separate from routine annual checks."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 29,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+          "caption": "Original historical parts and model applicability. Confirm current correct replacement identity before fitting."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 31,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+          "caption": "Original component identification and historical parts reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs3-60-41-349-29",
+      "model": "Mexico Super RS3/60",
+      "gcNumber": "41-349-29",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 3,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+          "caption": "Exact model and configured range-rating reference. Confirm the fitted rating before using performance values."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 6,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+          "caption": "Original casing dimensions and service clearance. Maintain safe access and a sound installation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 7,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+          "caption": "Original gas supply, balanced-flue and compartment ventilation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 8,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+          "caption": "Original RS3 system connections and model configuration diagrams."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 9,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+          "caption": "Original RS3 exploded assembly. Identify the actual casing, gas controls, phial and heat-exchanger components."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 11,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+          "caption": "Original RS3/40 and RS3/70 baffle positioning. Do not transfer this arrangement to other models."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 14,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+          "caption": "Original gas and water connections. Check operating inlet pressure and restore filled, vented water circulation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 15,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+          "caption": "Original fully pumped and gravity-hot-water arrangements and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 18,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+          "caption": "Original controls, thermostat phial and commissioning preparation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 19,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+          "caption": "Original manual piezo lighting and specialist pilot-connection test procedures. Keep their distinct operating states separate."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 20,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+          "caption": "Original flame-failure, functional checks and handover procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 21,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+          "caption": "Original annual servicing, isolation and casing access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 22,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and reassembly sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 23,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+          "caption": "Original component restoration and replacement reference. Apply only the procedure for the actual disturbed component."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 24,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+          "caption": "Original gas-control and electrode component procedures. Keep replacement work within its own instructions."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 25,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+          "caption": "Original component procedures and model-bound restoration reference."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 26,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+          "caption": "Original pilot, spark electrode and thermocouple geometry and component procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 27,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+          "caption": "Original injector and component procedures. Restore disturbed gas connections safely."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 28,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+          "caption": "Original fault-chart and thermocouple diagnostic reference. Conditional diagnosis is separate from routine annual checks."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 29,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+          "caption": "Original historical parts and model applicability. Confirm current correct replacement identity before fitting."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 31,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+          "caption": "Original component identification and historical parts reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs3-70-41-349-30",
+      "model": "Mexico Super RS3/70",
+      "gcNumber": "41-349-30",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 3,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+          "caption": "Exact model and configured range-rating reference. Confirm the fitted rating before using performance values."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 6,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+          "caption": "Original casing dimensions and service clearance. Maintain safe access and a sound installation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 7,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+          "caption": "Original gas supply, balanced-flue and compartment ventilation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 8,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+          "caption": "Original RS3 system connections and model configuration diagrams."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 9,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+          "caption": "Original RS3 exploded assembly. Identify the actual casing, gas controls, phial and heat-exchanger components."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 11,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+          "caption": "Original RS3/40 and RS3/70 baffle positioning. Do not transfer this arrangement to other models."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 14,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+          "caption": "Original gas and water connections. Check operating inlet pressure and restore filled, vented water circulation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 15,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+          "caption": "Original fully pumped and gravity-hot-water arrangements and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 18,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+          "caption": "Original controls, thermostat phial and commissioning preparation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 19,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+          "caption": "Original manual piezo lighting and specialist pilot-connection test procedures. Keep their distinct operating states separate."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 20,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+          "caption": "Original flame-failure, functional checks and handover procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 21,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+          "caption": "Original annual servicing, isolation and casing access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 22,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and reassembly sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 23,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+          "caption": "Original component restoration and replacement reference. Apply only the procedure for the actual disturbed component."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 24,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+          "caption": "Original gas-control and electrode component procedures. Keep replacement work within its own instructions."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 25,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+          "caption": "Original component procedures and model-bound restoration reference."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 26,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+          "caption": "Original pilot, spark electrode and thermocouple geometry and component procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 27,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+          "caption": "Original injector and component procedures. Restore disturbed gas connections safely."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 28,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+          "caption": "Original fault-chart and thermocouple diagnostic reference. Conditional diagnosis is separate from routine annual checks."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 29,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+          "caption": "Original historical parts and model applicability. Confirm current correct replacement identity before fitting."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 31,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+          "caption": "Original component identification and historical parts reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs3-80-41-349-31",
+      "model": "Mexico Super RS3/80",
+      "gcNumber": "41-349-31",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 21,
+      "images": [
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 3,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f20c2f2d05c11d11c18137ffa2884d55cd37184718e0d31ec4e822fe766fefe1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-3.png",
+          "caption": "Exact model and configured range-rating reference. Confirm the fitted rating before using performance values."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 6,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "7857b4dd8caaf82df4b015d6cb59aad0ea6bd177fb1a63c93f96a3f4bd3c224f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-6.png",
+          "caption": "Original casing dimensions and service clearance. Maintain safe access and a sound installation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 7,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "24e69cb416f6dcbe6d0bb30c91f93b7c1aeab9356df100dd06281b369a7861a6",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-7.png",
+          "caption": "Original gas supply, balanced-flue and compartment ventilation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 8,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6fdc6e21cdbc98073b91a7372cb4cd3148f8dc1f2c412d1b21c7fd4b1760060c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-8.png",
+          "caption": "Original RS3 system connections and model configuration diagrams."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 9,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28cf68af8d060fc372192f073563b15740f06d7af62eea5bf9d03556f86b5584",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-9.png",
+          "caption": "Original RS3 exploded assembly. Identify the actual casing, gas controls, phial and heat-exchanger components."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 11,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dbbe0a407e9c365f1cc55cd8f4dcf360509bc9f7388b3e830d83a33851eb924",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-11.png",
+          "caption": "Original RS3/40 and RS3/70 baffle positioning. Do not transfer this arrangement to other models."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 14,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f8a10e04ad6b29e07d44b27afaf116ed5325e76f925e35d5fc71e13dd21313e1",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-14.png",
+          "caption": "Original gas and water connections. Check operating inlet pressure and restore filled, vented water circulation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 15,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "2c9916d5c0da64cd7ab4101934d30a55804754f95e8dc75e0330f64e1bd88c9e",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-15.png",
+          "caption": "Original fully pumped and gravity-hot-water arrangements and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 18,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6118330b25a4730b3b8f9451ced5db24a1360a51e790f58352947fa895a1621f",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-18.png",
+          "caption": "Original controls, thermostat phial and commissioning preparation."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 19,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "93acb1e8d6a6e53183b635792583ac9548ff4b12ada98b8be2c6db6ae0830372",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-19.png",
+          "caption": "Original manual piezo lighting and specialist pilot-connection test procedures. Keep their distinct operating states separate."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 20,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "f1aa60aa83c439697383bdfaa062179ba5bd5000d3d9fbd5ae43c2da5aa26e0b",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-20.png",
+          "caption": "Original flame-failure, functional checks and handover procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 21,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "0733f22573b1777c3f2c2ae4918464d0d7d32e51a5a7fbc8b462f801d060b03d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-21.png",
+          "caption": "Original annual servicing, isolation and casing access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 22,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "6dfb6025d6779cbc8f0963bd6e77b7a92a2f0827800f721af2519375af80f7e7",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-22.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and reassembly sequence."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 23,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "84f769c1c8360c0fa27b5cbc2e62c55f0b5128272d1ca59468a87a2a730e3dd3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-23.png",
+          "caption": "Original component restoration and replacement reference. Apply only the procedure for the actual disturbed component."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 24,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "28a0e91ef7bdab0d3a62bcce2508c181f7c0f3605a3e1c82a12c9e51c3dce1da",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-24.png",
+          "caption": "Original gas-control and electrode component procedures. Keep replacement work within its own instructions."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 25,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "d3f8af4f4271724b10e330ebcd7fc79dc8cc7a4b4c26eb0896bee9d5906e5b1c",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-25.png",
+          "caption": "Original component procedures and model-bound restoration reference."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 26,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "c887da6a310f191e4df55191648097fff261127c151305b32b5f086da93888bc",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-26.png",
+          "caption": "Original pilot, spark electrode and thermocouple geometry and component procedures."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 27,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "edfc0efd75e08a81b7b39afed4e33808a3c982d4ccd7ee714fb5b5f410909404",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-27.png",
+          "caption": "Original injector and component procedures. Restore disturbed gas connections safely."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 28,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "4da441ea7f502437c8b5b6e305437145e12666af3a5e05595f7dd436690050d3",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-28.png",
+          "caption": "Original fault-chart and thermocouple diagnostic reference. Conditional diagnosis is separate from routine annual checks."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 29,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "91bc918cbff6ba7a7fcc46021da9c2670cf1ad08ace20a4352954016238a2ec4",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-29.png",
+          "caption": "Original historical parts and model applicability. Confirm current correct replacement identity before fitting."
+        },
+        {
+          "documentId": "ideal-mexico-super-rs3-151907-a0",
+          "page": 31,
+          "sourceSHA256": "d63e5add12b71b0d473b28b7fa2369925339cc29570c5d8b40f8a706a10bf7dd",
+          "sha256": "23a4e71f9be87fac63ddf87fc30d89009f9cbc79d6bd55f9e6d83cd2976e799d",
+          "asset": "manual-pages/ideal-mexico-rs3-151907-a0/page-31.png",
+          "caption": "Original component identification and historical parts reference."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs485-41-392-78",
+      "model": "Mexico Super RS485",
+      "gcNumber": "41-392-78",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 13,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 2,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "9c9943f8255581f9d721eabcb196345cac43c6f751e70380ba208aa8324dacf4",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-2.png",
+          "caption": "Original RS485 and RS4100 performance table. Use only the exact fitted model’s hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 7,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "b31aeece8f29fc35025e88db4cabbfe8f665aa72719b9faa42d96622d7bec0e0",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 13,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "ae9cf358ab78f99871c6c4ad5609e260a1f3464e56127f93caa3221cfb47684a",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-13.png",
+          "caption": "Original distinct RS485 and RS4100 baffle diagrams. Fully insert the correct model’s baffles in their illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 15,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "5b03a4f07c3bfd5598846d2331d68d9a83130846faf6d02b0d87ce379b6f3a63",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-15.png",
+          "caption": "Original gas connection and minimum operating inlet pressure requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 16,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "fe2bfa280de01f61d326f59c8460309c35ef70bbd92f001e6530682e9288860e",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-16.png",
+          "caption": "Original filled and vented water-circuit, water-treatment and electrical restoration requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 20,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "2770e5c04302bd9429d8acd19bc6620188f2dc92e247cc68b0472dca8aabb73c",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-20.png",
+          "caption": "Original casing, phial clip and split-pin assembly and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 21,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "26c716a21a3707fa129cb83efb709a4351e01e98ae90890cf793f60a2e755f7c",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-21.png",
+          "caption": "Original electronic Initial Lighting procedure and controls. Follow this exact appliance’s sequence, not RS3 manual piezo ignition."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 22,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "9cd4fc1c9eeef16f22215cd8dc7de73e95bb8f90d0b847722bcec3f791c329bf",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-22.png",
+          "caption": "Original general functional checks and handover instructions. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 23,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "2632e2569a1e6349910895db88a7c13b6c83b12caf0fd0d7761b8b7617c764d3",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 24,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "f4f6469a08131de0e0451919b7b5c61240a66a6e0433d0768743c1609446132f",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-24.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 25,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "a847ab247c0fbfde7e198a4880a14426465deebedfe87b96f8ade87771149dc5",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-25.png",
+          "caption": "Original post-service operational and component-procedure reference. Identify Initial Lighting by title and page despite its cross-reference typo."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 28,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "315a16d42108dc0657973e6450af20d27596a001b29a61ebc13fe52af47e22ab",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure. Do not infer an RS3 thermocouple procedure."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 31,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "a872eaacfddf5badf2b3fa7c283d718aa169435cfc83d7172429f905429ceed9",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-31.png",
+          "caption": "Original model-bound component reference. Confirm the correct current replacement before component work."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs4100-41-392-79",
+      "model": "Mexico Super RS4100",
+      "gcNumber": "41-392-79",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 13,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 2,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "9c9943f8255581f9d721eabcb196345cac43c6f751e70380ba208aa8324dacf4",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-2.png",
+          "caption": "Original RS485 and RS4100 performance table. Use only the exact fitted model’s hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 7,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "b31aeece8f29fc35025e88db4cabbfe8f665aa72719b9faa42d96622d7bec0e0",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation and electrical isolation requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 13,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "ae9cf358ab78f99871c6c4ad5609e260a1f3464e56127f93caa3221cfb47684a",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-13.png",
+          "caption": "Original distinct RS485 and RS4100 baffle diagrams. Fully insert the correct model’s baffles in their illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 15,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "5b03a4f07c3bfd5598846d2331d68d9a83130846faf6d02b0d87ce379b6f3a63",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-15.png",
+          "caption": "Original gas connection and minimum operating inlet pressure requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 16,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "fe2bfa280de01f61d326f59c8460309c35ef70bbd92f001e6530682e9288860e",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-16.png",
+          "caption": "Original filled and vented water-circuit, water-treatment and electrical restoration requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 20,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "2770e5c04302bd9429d8acd19bc6620188f2dc92e247cc68b0472dca8aabb73c",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-20.png",
+          "caption": "Original casing, phial clip and split-pin assembly and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 21,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "26c716a21a3707fa129cb83efb709a4351e01e98ae90890cf793f60a2e755f7c",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-21.png",
+          "caption": "Original electronic Initial Lighting procedure and controls. Follow this exact appliance’s sequence, not RS3 manual piezo ignition."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 22,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "9cd4fc1c9eeef16f22215cd8dc7de73e95bb8f90d0b847722bcec3f791c329bf",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-22.png",
+          "caption": "Original general functional checks and handover instructions. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 23,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "2632e2569a1e6349910895db88a7c13b6c83b12caf0fd0d7761b8b7617c764d3",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 24,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "f4f6469a08131de0e0451919b7b5c61240a66a6e0433d0768743c1609446132f",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-24.png",
+          "caption": "Original burner, pilot and heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 25,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "a847ab247c0fbfde7e198a4880a14426465deebedfe87b96f8ade87771149dc5",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-25.png",
+          "caption": "Original post-service operational and component-procedure reference. Identify Initial Lighting by title and page despite its cross-reference typo."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 28,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "315a16d42108dc0657973e6450af20d27596a001b29a61ebc13fe52af47e22ab",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure. Do not infer an RS3 thermocouple procedure."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200942-a02",
+          "page": 31,
+          "sourceSHA256": "70f3b4c39c5269352337959c30b9a1aa7e3c6c3c3bd0d71f7a3bc79adb2a2f32",
+          "sha256": "a872eaacfddf5badf2b3fa7c283d718aa169435cfc83d7172429f905429ceed9",
+          "asset": "manual-pages/ideal-mexico-rs4-200942-a02/page-31.png",
+          "caption": "Original model-bound component reference. Confirm the correct current replacement before component work."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -53883,7 +55134,8 @@
     "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 3 exact-model annual guides from 54 to 87 tasks, with 1417 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 3 exact-model annual guides from 54 to 87 tasks, with 1417 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 7 exact-model annual guides from 120 to 174 tasks, with 1451 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
