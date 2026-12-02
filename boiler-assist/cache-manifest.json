@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "f889ab05aa2d0fda",
+  "buildId": "97363324802f417e",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.01-r90-full-annual-gas",
+  "appVersion": "2026.12.02-r91-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15419905,
-      "sha256": "318527fc574e71026c718264a912e29ef426233e49c3bafa6c29ec2cc99b2d94"
+      "bytes": 15470257,
+      "sha256": "8c8f6274b5aad17e93edc46a3f8f8bc0f339e167bf7a8e353d7df173e8d75200"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "06a2db3403ebef9ba3199bc1e8f9c1a3d9eadf5bf941bd04ebd62619b795d346"
+      "sha256": "66c9fe16db66d1aba605b8e25233f5fc844afd6be256b9b2a778723de66e879e"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "278885774c805c7869aff23d4056dc033deb603e66ef99bac2ee8aef73c33335"
+      "sha256": "f26b54386f81400900174f1185b012e2a6aac9598c07c172de29a18c5503ccb3"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3054977,
-      "sha256": "5cb13112f28a888d52de75295733ddbbc2aab6a3b9601f91e8e58c9330bf7b16"
+      "bytes": 3104961,
+      "sha256": "4304e1311d53c8680df78ff937c37d2a8bf1654e0009817da3a2edb722396709"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2450698,
-      "sha256": "fe1918b2c42011c6a4bc4c166b7589114198f73b7c81ffa5f58ee9abde872a23"
+      "bytes": 2493310,
+      "sha256": "7ed22413e0ca40b24cae9de13e21b5933ce08b79df13108843ef16c03bf9ac37"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9334,7 +9334,132 @@
       "url": "./manual-pages/vaillant-ecofit-pure-system-0020230533-07/page-54.png",
       "bytes": 240010,
       "sha256": "50feebb93344f2edb7606d18e922be047fa3ba3c56ce5f919d61d9b3a93e44e8"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-8.png",
+      "bytes": 180728,
+      "sha256": "0f173f338f8b952fdfb1f800223182dc0c4d3a36d710c86c3ba9bf08d5e9cf17"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-11.png",
+      "bytes": 225312,
+      "sha256": "a5a42c2acda541933d41e9b2d98e54bd3d78b6b3ec4c7f6cf1af0e4bf65017de"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-12.png",
+      "bytes": 131929,
+      "sha256": "03e313d659e9ef5746dfaf5c70d59febeb3b2553131b13b97346a21770a0ded5"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-13.png",
+      "bytes": 205617,
+      "sha256": "5f66aa7a8e254865449184ff36739eb2b7a7d36413cdfec4aa440318b3d5abc0"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-14.png",
+      "bytes": 134470,
+      "sha256": "ec39e3667956926d1f32915e0ce994ec601a816472183c8d627171c2e27a2b73"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-25.png",
+      "bytes": 209667,
+      "sha256": "5bf3600cd6cbdb58a281515cb47887726ce687b718bcad06b9e6febf66fdc436"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-26.png",
+      "bytes": 180751,
+      "sha256": "4ebf3e4e486f0970738d895c00d60a2c7a6544a8c853cbad31dffb4b23288ef2"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-27.png",
+      "bytes": 153422,
+      "sha256": "e8858d10f11faee3f213f1d56f9aea5ac08a5a13c9446f6ac78b91a7416df68b"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-28.png",
+      "bytes": 163807,
+      "sha256": "b74145fd2a40f9995ad00af9f453953171f783176dea23860fcf8ca5e238f126"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-50.png",
+      "bytes": 141365,
+      "sha256": "e53b6542fbd3373c676df1d50f43732c07d3b90715759db54d02c547cbde8011"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-51.png",
+      "bytes": 215658,
+      "sha256": "b826b19768550e59649f796f9deef390becc010a812a34c84d08d6ede66fb3d0"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-52.png",
+      "bytes": 165655,
+      "sha256": "8bde9e85cd00e192d4a313e2da7812182f95202639796c43e386fe18bf42dd6c"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-53.png",
+      "bytes": 186012,
+      "sha256": "7d997d2de6d73670b2e70848b4713dab04283d784682f49d8b798cdf0528ec08"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-54.png",
+      "bytes": 174726,
+      "sha256": "95fae4a9ce3140a7c5a71c1cb0c19221c361229de181df922b3569b32395fefa"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-59.png",
+      "bytes": 170978,
+      "sha256": "fbfaa4d82b213a130fd9f0bafea22a2d126a1f2869ef9ec42c8a4274115f1d42"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-60.png",
+      "bytes": 159480,
+      "sha256": "2e59261ba565fe67182455d6f4a670cfb35d4e97c18714b279681fa9fc903015"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-61.png",
+      "bytes": 182396,
+      "sha256": "14be55d6dd7e9e1a2e4c437a136a934740c963e7669a4420856155d8def7163d"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-62.png",
+      "bytes": 279526,
+      "sha256": "337190d8e1e2f5add0d6a0489c38b26c65304b7de11b44c3f298c6fc072886f9"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-primary/page-63.png",
+      "bytes": 259620,
+      "sha256": "74c38a3fa8a57e100f77fe39cac7c64e3560a79d1cf332fae1ee306e2c8116e4"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-2.png",
+      "bytes": 187431,
+      "sha256": "8abac94c1af36c8f254be0fcd3e5a81c6be15f8790312df9be46d3bc3247908e"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-48.png",
+      "bytes": 210394,
+      "sha256": "b2d65cf58aaadea5c1feeab7aa3bd99f10f1210c769d8862ce49b57c1a045b92"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-50.png",
+      "bytes": 156247,
+      "sha256": "96491cdc326672fda305ecf5ac5925d501cb063222e5904d2dceb893976f4208"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-51.png",
+      "bytes": 225770,
+      "sha256": "7d993869e6caf3ae0555d3e3f4b614ffebd0af65046d43bab9f5241b4637ef76"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-52.png",
+      "bytes": 176475,
+      "sha256": "5778cbe8dc38f3ec26df28998ecfa4e1c05f59c2a4987ebec87a3957f39e770d"
+    },
+    {
+      "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
+      "bytes": 386829,
+      "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03"
     }
   ],
-  "totalBytes": 733949750
+  "totalBytes": 738956963
 }

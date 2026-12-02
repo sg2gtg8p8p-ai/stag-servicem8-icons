@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.12.01-r90-full-annual-gas",
-  "preparedOn": "2026-12-01",
+  "appVersion": "2026.12.02-r91-full-annual-gas",
+  "preparedOn": "2026-12-02",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
   "gasFires": 43,
@@ -8161,6 +8161,70 @@
       "newConditionalTasks": 5,
       "status": "complete",
       "sourceReference": "0020230533_07",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "navien-ncb-24ldwe-47-709-01",
+      "gcNumber": "47-709-01",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "20038032B,14May2019; 2September2016; PDFpage and printedfolio may differ",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "navien-ncb-28ldwe-47-709-02",
+      "gcNumber": "47-709-02",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "20038032B,14May2019; 2September2016; PDFpage and printedfolio may differ",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "navien-ncb-34ldwe-47-709-03",
+      "gcNumber": "47-709-03",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "20038032B,14May2019; 2September2016; PDFpage and printedfolio may differ",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "navien-ncb-40ldwe-47-709-04",
+      "gcNumber": "47-709-04",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 23,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 6,
+      "status": "complete",
+      "sourceReference": "20038032B,14May2019; 2September2016; PDFpage and printedfolio may differ",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -52206,6 +52270,794 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "navien-ncb-24ldwe-47-709-01",
+      "model": "NCB-24LDWE",
+      "gcNumber": "47-709-01",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 8,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "0f173f338f8b952fdfb1f800223182dc0c4d3a36d710c86c3ba9bf08d5e9cf17",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-8.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 8. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 11,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "a5a42c2acda541933d41e9b2d98e54bd3d78b6b3ec4c7f6cf1af0e4bf65017de",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-11.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 11. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 12,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "03e313d659e9ef5746dfaf5c70d59febeb3b2553131b13b97346a21770a0ded5",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-12.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 12. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 25,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "5bf3600cd6cbdb58a281515cb47887726ce687b718bcad06b9e6febf66fdc436",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-25.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 25. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 26,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "4ebf3e4e486f0970738d895c00d60a2c7a6544a8c853cbad31dffb4b23288ef2",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-26.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 26. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 27,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e8858d10f11faee3f213f1d56f9aea5ac08a5a13c9446f6ac78b91a7416df68b",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-27.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 27. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 28,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b74145fd2a40f9995ad00af9f453953171f783176dea23860fcf8ca5e238f126",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-28.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 28. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 50,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e53b6542fbd3373c676df1d50f43732c07d3b90715759db54d02c547cbde8011",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-50.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 51,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b826b19768550e59649f796f9deef390becc010a812a34c84d08d6ede66fb3d0",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-51.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 52,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "8bde9e85cd00e192d4a313e2da7812182f95202639796c43e386fe18bf42dd6c",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-52.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 53,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "7d997d2de6d73670b2e70848b4713dab04283d784682f49d8b798cdf0528ec08",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-53.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 53. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 54,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "95fae4a9ce3140a7c5a71c1cb0c19221c361229de181df922b3569b32395fefa",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-54.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 54. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 59,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "fbfaa4d82b213a130fd9f0bafea22a2d126a1f2869ef9ec42c8a4274115f1d42",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-59.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 59. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 60,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "2e59261ba565fe67182455d6f4a670cfb35d4e97c18714b279681fa9fc903015",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-60.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 60. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 61,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "14be55d6dd7e9e1a2e4c437a136a934740c963e7669a4420856155d8def7163d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-61.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 61. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 62,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "337190d8e1e2f5add0d6a0489c38b26c65304b7de11b44c3f298c6fc072886f9",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-62.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 62. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 63,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "74c38a3fa8a57e100f77fe39cac7c64e3560a79d1cf332fae1ee306e2c8116e4",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-63.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 63. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 2,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "8abac94c1af36c8f254be0fcd3e5a81c6be15f8790312df9be46d3bc3247908e",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-2.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 2. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 48,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "b2d65cf58aaadea5c1feeab7aa3bd99f10f1210c769d8862ce49b57c1a045b92",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-48.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 48. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 50,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "96491cdc326672fda305ecf5ac5925d501cb063222e5904d2dceb893976f4208",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-50.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 51,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "7d993869e6caf3ae0555d3e3f4b614ffebd0af65046d43bab9f5241b4637ef76",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-51.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 52,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "5778cbe8dc38f3ec26df28998ecfa4e1c05f59c2a4987ebec87a3957f39e770d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-52.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 74,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 74. Use the exact LDWE model and source-specific procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "navien-ncb-28ldwe-47-709-02",
+      "model": "NCB-28LDWE",
+      "gcNumber": "47-709-02",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 8,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "0f173f338f8b952fdfb1f800223182dc0c4d3a36d710c86c3ba9bf08d5e9cf17",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-8.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 8. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 11,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "a5a42c2acda541933d41e9b2d98e54bd3d78b6b3ec4c7f6cf1af0e4bf65017de",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-11.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 11. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 12,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "03e313d659e9ef5746dfaf5c70d59febeb3b2553131b13b97346a21770a0ded5",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-12.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 12. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 25,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "5bf3600cd6cbdb58a281515cb47887726ce687b718bcad06b9e6febf66fdc436",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-25.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 25. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 26,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "4ebf3e4e486f0970738d895c00d60a2c7a6544a8c853cbad31dffb4b23288ef2",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-26.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 26. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 27,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e8858d10f11faee3f213f1d56f9aea5ac08a5a13c9446f6ac78b91a7416df68b",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-27.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 27. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 28,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b74145fd2a40f9995ad00af9f453953171f783176dea23860fcf8ca5e238f126",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-28.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 28. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 50,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e53b6542fbd3373c676df1d50f43732c07d3b90715759db54d02c547cbde8011",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-50.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 51,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b826b19768550e59649f796f9deef390becc010a812a34c84d08d6ede66fb3d0",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-51.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 52,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "8bde9e85cd00e192d4a313e2da7812182f95202639796c43e386fe18bf42dd6c",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-52.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 53,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "7d997d2de6d73670b2e70848b4713dab04283d784682f49d8b798cdf0528ec08",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-53.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 53. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 54,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "95fae4a9ce3140a7c5a71c1cb0c19221c361229de181df922b3569b32395fefa",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-54.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 54. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 59,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "fbfaa4d82b213a130fd9f0bafea22a2d126a1f2869ef9ec42c8a4274115f1d42",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-59.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 59. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 60,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "2e59261ba565fe67182455d6f4a670cfb35d4e97c18714b279681fa9fc903015",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-60.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 60. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 61,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "14be55d6dd7e9e1a2e4c437a136a934740c963e7669a4420856155d8def7163d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-61.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 61. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 62,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "337190d8e1e2f5add0d6a0489c38b26c65304b7de11b44c3f298c6fc072886f9",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-62.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 62. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 63,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "74c38a3fa8a57e100f77fe39cac7c64e3560a79d1cf332fae1ee306e2c8116e4",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-63.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 63. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 2,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "8abac94c1af36c8f254be0fcd3e5a81c6be15f8790312df9be46d3bc3247908e",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-2.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 2. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 48,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "b2d65cf58aaadea5c1feeab7aa3bd99f10f1210c769d8862ce49b57c1a045b92",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-48.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 48. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 50,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "96491cdc326672fda305ecf5ac5925d501cb063222e5904d2dceb893976f4208",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-50.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 51,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "7d993869e6caf3ae0555d3e3f4b614ffebd0af65046d43bab9f5241b4637ef76",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-51.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 52,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "5778cbe8dc38f3ec26df28998ecfa4e1c05f59c2a4987ebec87a3957f39e770d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-52.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 74,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 74. Use the exact LDWE model and source-specific procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "navien-ncb-34ldwe-47-709-03",
+      "model": "NCB-34LDWE",
+      "gcNumber": "47-709-03",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 8,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "0f173f338f8b952fdfb1f800223182dc0c4d3a36d710c86c3ba9bf08d5e9cf17",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-8.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 8. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 11,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "a5a42c2acda541933d41e9b2d98e54bd3d78b6b3ec4c7f6cf1af0e4bf65017de",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-11.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 11. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 12,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "03e313d659e9ef5746dfaf5c70d59febeb3b2553131b13b97346a21770a0ded5",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-12.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 12. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 25,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "5bf3600cd6cbdb58a281515cb47887726ce687b718bcad06b9e6febf66fdc436",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-25.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 25. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 26,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "4ebf3e4e486f0970738d895c00d60a2c7a6544a8c853cbad31dffb4b23288ef2",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-26.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 26. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 27,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e8858d10f11faee3f213f1d56f9aea5ac08a5a13c9446f6ac78b91a7416df68b",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-27.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 27. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 28,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b74145fd2a40f9995ad00af9f453953171f783176dea23860fcf8ca5e238f126",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-28.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 28. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 50,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e53b6542fbd3373c676df1d50f43732c07d3b90715759db54d02c547cbde8011",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-50.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 51,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b826b19768550e59649f796f9deef390becc010a812a34c84d08d6ede66fb3d0",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-51.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 52,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "8bde9e85cd00e192d4a313e2da7812182f95202639796c43e386fe18bf42dd6c",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-52.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 53,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "7d997d2de6d73670b2e70848b4713dab04283d784682f49d8b798cdf0528ec08",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-53.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 53. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 54,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "95fae4a9ce3140a7c5a71c1cb0c19221c361229de181df922b3569b32395fefa",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-54.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 54. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 59,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "fbfaa4d82b213a130fd9f0bafea22a2d126a1f2869ef9ec42c8a4274115f1d42",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-59.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 59. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 60,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "2e59261ba565fe67182455d6f4a670cfb35d4e97c18714b279681fa9fc903015",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-60.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 60. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 61,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "14be55d6dd7e9e1a2e4c437a136a934740c963e7669a4420856155d8def7163d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-61.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 61. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 62,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "337190d8e1e2f5add0d6a0489c38b26c65304b7de11b44c3f298c6fc072886f9",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-62.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 62. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 63,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "74c38a3fa8a57e100f77fe39cac7c64e3560a79d1cf332fae1ee306e2c8116e4",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-63.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 63. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 2,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "8abac94c1af36c8f254be0fcd3e5a81c6be15f8790312df9be46d3bc3247908e",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-2.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 2. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 48,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "b2d65cf58aaadea5c1feeab7aa3bd99f10f1210c769d8862ce49b57c1a045b92",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-48.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 48. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 50,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "96491cdc326672fda305ecf5ac5925d501cb063222e5904d2dceb893976f4208",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-50.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 51,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "7d993869e6caf3ae0555d3e3f4b614ffebd0af65046d43bab9f5241b4637ef76",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-51.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 52,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "5778cbe8dc38f3ec26df28998ecfa4e1c05f59c2a4987ebec87a3957f39e770d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-52.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 74,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 74. Use the exact LDWE model and source-specific procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "navien-ncb-40ldwe-47-709-04",
+      "model": "NCB-40LDWE",
+      "gcNumber": "47-709-04",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 23,
+      "images": [
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 8,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "0f173f338f8b952fdfb1f800223182dc0c4d3a36d710c86c3ba9bf08d5e9cf17",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-8.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 8. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 13,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "5f66aa7a8e254865449184ff36739eb2b7a7d36413cdfec4aa440318b3d5abc0",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-13.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 13. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 14,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "ec39e3667956926d1f32915e0ce994ec601a816472183c8d627171c2e27a2b73",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-14.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 14. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 25,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "5bf3600cd6cbdb58a281515cb47887726ce687b718bcad06b9e6febf66fdc436",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-25.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 25. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 26,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "4ebf3e4e486f0970738d895c00d60a2c7a6544a8c853cbad31dffb4b23288ef2",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-26.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 26. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 27,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e8858d10f11faee3f213f1d56f9aea5ac08a5a13c9446f6ac78b91a7416df68b",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-27.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 27. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 28,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b74145fd2a40f9995ad00af9f453953171f783176dea23860fcf8ca5e238f126",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-28.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 28. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 50,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "e53b6542fbd3373c676df1d50f43732c07d3b90715759db54d02c547cbde8011",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-50.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 51,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "b826b19768550e59649f796f9deef390becc010a812a34c84d08d6ede66fb3d0",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-51.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 52,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "8bde9e85cd00e192d4a313e2da7812182f95202639796c43e386fe18bf42dd6c",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-52.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 53,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "7d997d2de6d73670b2e70848b4713dab04283d784682f49d8b798cdf0528ec08",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-53.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 53. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 54,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "95fae4a9ce3140a7c5a71c1cb0c19221c361229de181df922b3569b32395fefa",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-54.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 54. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 59,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "fbfaa4d82b213a130fd9f0bafea22a2d126a1f2869ef9ec42c8a4274115f1d42",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-59.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 59. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 60,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "2e59261ba565fe67182455d6f4a670cfb35d4e97c18714b279681fa9fc903015",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-60.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 60. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 61,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "14be55d6dd7e9e1a2e4c437a136a934740c963e7669a4420856155d8def7163d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-61.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 61. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 62,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "337190d8e1e2f5add0d6a0489c38b26c65304b7de11b44c3f298c6fc072886f9",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-62.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 62. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-20038032b",
+          "page": 63,
+          "sourceSHA256": "fa15d26b513f6d3ed5f6e6b19b24de35fbf8d3cd8f11c184c1b6aeb77ef161b2",
+          "sha256": "74c38a3fa8a57e100f77fe39cac7c64e3560a79d1cf332fae1ee306e2c8116e4",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-primary/page-63.png",
+          "caption": "Original UK NCB-CE installation/operation manual, PDF page 63. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 2,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "8abac94c1af36c8f254be0fcd3e5a81c6be15f8790312df9be46d3bc3247908e",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-2.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 2. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 48,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "b2d65cf58aaadea5c1feeab7aa3bd99f10f1210c769d8862ce49b57c1a045b92",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-48.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 48. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 50,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "96491cdc326672fda305ecf5ac5925d501cb063222e5904d2dceb893976f4208",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-50.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 50. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 51,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "7d993869e6caf3ae0555d3e3f4b614ffebd0af65046d43bab9f5241b4637ef76",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-51.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 51. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 52,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "5778cbe8dc38f3ec26df28998ecfa4e1c05f59c2a4987ebec87a3957f39e770d",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-52.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 52. Use the exact LDWE model and source-specific procedure."
+        },
+        {
+          "documentId": "ncb-ce-service-2016",
+          "page": 74,
+          "sourceSHA256": "f48214ab05317f5ca12e5a7e733917b0fefffd05bb8c5967e0d14594d824ee4c",
+          "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03",
+          "asset": "manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
+          "caption": "Original UK NCB-CE service manual, PDF page 74. Use the exact LDWE model and source-specific procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -52414,7 +53266,8 @@
     "Expands 3 exact-model annual guides from 54 to 77 tasks, with 1320 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
