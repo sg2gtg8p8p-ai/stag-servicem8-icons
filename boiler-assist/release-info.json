@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.02-r93-full-annual-gas",
+  "appVersion": "2026.12.02-r94-full-annual-gas",
   "preparedOn": "2026-12-02",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8385,6 +8385,70 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "UIN 200942 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs440-41-392-74",
+      "gcNumber": "41-392-74",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200941 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs450-41-392-75",
+      "gcNumber": "41-392-75",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200941 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs460-41-392-76",
+      "gcNumber": "41-392-76",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200941 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-mexico-super-rs470-41-392-77",
+      "gcNumber": "41-392-77",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "UIN 200941 A02 (May 2004)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -54924,6 +54988,442 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs440-41-392-74",
+      "model": "Mexico Super RS440",
+      "gcNumber": "41-392-74",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 2,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "0f5095353d176ed07ebc02a1e529834c16b92116b1836ad5dbbcaeb401b11a8c",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-2.png",
+          "caption": "Original RS440–RS470 model data and performance table. Use the exact model hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 7,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "c256d6338c48fa197f4edd4095c2a18f028755543ca7fd393e3f9584fdd4ff67",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation, interlocks and electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 13,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "298178e46025d7928be93861c8d3b6f56e8960f9462850770fbf95d93780e646",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-13.png",
+          "caption": "Original distinct RS440, RS450/RS460 and RS470 baffle diagrams. Fully insert the correct arrangement in its illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 16,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "547b5eec803768cad551059433b9f64666f7eaa9f0d9c0193dcd084569a65109",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-16.png",
+          "caption": "Original gas inlet, water connections and water-treatment requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 20,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "5fc5f8e44833a2c84e5fb7dcc53657bac1e9992adcaa9a6657f46bd818035c92",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-20.png",
+          "caption": "Original casing, wiring and thermostat phial clip/split-pin restoration and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 21,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "83ff054c7e4ba68281fc96033f550d2c6fe2a2a15dad64daca1ff3381b1335b4",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-21.png",
+          "caption": "Original Frame27 electronic Initial Lighting control legend and ordered operating, pressure and test-point closure sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 22,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e56c21c69f1cc1ec02083089e641fc1462f20c1a9775cd7ceef923445d583663",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-22.png",
+          "caption": "Original General Checks, functional controls and handover reference. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 23,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "060aeec9d56d31034fab547b5203bcc32328daa1c633b94790cd3461f21ad775",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 24,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e6a4aeaa4a0719aceba0dcb1907942ec2c437225fb432fee016ef163de2a58fe",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-24.png",
+          "caption": "Original burner, pilot, heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 25,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "24660557223179a63390c0aee7b162d66f3b2b3088b4a5461bd42ac58fafdcad",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-25.png",
+          "caption": "Original post-service operating and component-procedure reference. Use the actual performance Table2 on page2."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 28,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "13cb93980f821d183eefce27303184c39f8758df4ea35e2dd749dd109f0ce8b5",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure for this electronic ignition generation."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 31,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-31.png",
+          "caption": "Original historical component reference. Establish the exact fitted component and current replacement identity before fitting."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs450-41-392-75",
+      "model": "Mexico Super RS450",
+      "gcNumber": "41-392-75",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 2,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "0f5095353d176ed07ebc02a1e529834c16b92116b1836ad5dbbcaeb401b11a8c",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-2.png",
+          "caption": "Original RS440–RS470 model data and performance table. Use the exact model hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 7,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "c256d6338c48fa197f4edd4095c2a18f028755543ca7fd393e3f9584fdd4ff67",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation, interlocks and electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 13,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "298178e46025d7928be93861c8d3b6f56e8960f9462850770fbf95d93780e646",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-13.png",
+          "caption": "Original distinct RS440, RS450/RS460 and RS470 baffle diagrams. Fully insert the correct arrangement in its illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 16,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "547b5eec803768cad551059433b9f64666f7eaa9f0d9c0193dcd084569a65109",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-16.png",
+          "caption": "Original gas inlet, water connections and water-treatment requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 20,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "5fc5f8e44833a2c84e5fb7dcc53657bac1e9992adcaa9a6657f46bd818035c92",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-20.png",
+          "caption": "Original casing, wiring and thermostat phial clip/split-pin restoration and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 21,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "83ff054c7e4ba68281fc96033f550d2c6fe2a2a15dad64daca1ff3381b1335b4",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-21.png",
+          "caption": "Original Frame27 electronic Initial Lighting control legend and ordered operating, pressure and test-point closure sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 22,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e56c21c69f1cc1ec02083089e641fc1462f20c1a9775cd7ceef923445d583663",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-22.png",
+          "caption": "Original General Checks, functional controls and handover reference. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 23,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "060aeec9d56d31034fab547b5203bcc32328daa1c633b94790cd3461f21ad775",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 24,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e6a4aeaa4a0719aceba0dcb1907942ec2c437225fb432fee016ef163de2a58fe",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-24.png",
+          "caption": "Original burner, pilot, heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 25,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "24660557223179a63390c0aee7b162d66f3b2b3088b4a5461bd42ac58fafdcad",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-25.png",
+          "caption": "Original post-service operating and component-procedure reference. Use the actual performance Table2 on page2."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 28,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "13cb93980f821d183eefce27303184c39f8758df4ea35e2dd749dd109f0ce8b5",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure for this electronic ignition generation."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 31,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-31.png",
+          "caption": "Original historical component reference. Establish the exact fitted component and current replacement identity before fitting."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs460-41-392-76",
+      "model": "Mexico Super RS460",
+      "gcNumber": "41-392-76",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 2,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "0f5095353d176ed07ebc02a1e529834c16b92116b1836ad5dbbcaeb401b11a8c",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-2.png",
+          "caption": "Original RS440–RS470 model data and performance table. Use the exact model hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 7,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "c256d6338c48fa197f4edd4095c2a18f028755543ca7fd393e3f9584fdd4ff67",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation, interlocks and electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 13,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "298178e46025d7928be93861c8d3b6f56e8960f9462850770fbf95d93780e646",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-13.png",
+          "caption": "Original distinct RS440, RS450/RS460 and RS470 baffle diagrams. Fully insert the correct arrangement in its illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 16,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "547b5eec803768cad551059433b9f64666f7eaa9f0d9c0193dcd084569a65109",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-16.png",
+          "caption": "Original gas inlet, water connections and water-treatment requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 20,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "5fc5f8e44833a2c84e5fb7dcc53657bac1e9992adcaa9a6657f46bd818035c92",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-20.png",
+          "caption": "Original casing, wiring and thermostat phial clip/split-pin restoration and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 21,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "83ff054c7e4ba68281fc96033f550d2c6fe2a2a15dad64daca1ff3381b1335b4",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-21.png",
+          "caption": "Original Frame27 electronic Initial Lighting control legend and ordered operating, pressure and test-point closure sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 22,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e56c21c69f1cc1ec02083089e641fc1462f20c1a9775cd7ceef923445d583663",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-22.png",
+          "caption": "Original General Checks, functional controls and handover reference. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 23,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "060aeec9d56d31034fab547b5203bcc32328daa1c633b94790cd3461f21ad775",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 24,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e6a4aeaa4a0719aceba0dcb1907942ec2c437225fb432fee016ef163de2a58fe",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-24.png",
+          "caption": "Original burner, pilot, heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 25,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "24660557223179a63390c0aee7b162d66f3b2b3088b4a5461bd42ac58fafdcad",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-25.png",
+          "caption": "Original post-service operating and component-procedure reference. Use the actual performance Table2 on page2."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 28,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "13cb93980f821d183eefce27303184c39f8758df4ea35e2dd749dd109f0ce8b5",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure for this electronic ignition generation."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 31,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-31.png",
+          "caption": "Original historical component reference. Establish the exact fitted component and current replacement identity before fitting."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-mexico-super-rs470-41-392-77",
+      "model": "Mexico Super RS470",
+      "gcNumber": "41-392-77",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 2,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "0f5095353d176ed07ebc02a1e529834c16b92116b1836ad5dbbcaeb401b11a8c",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-2.png",
+          "caption": "Original RS440–RS470 model data and performance table. Use the exact model hot burner pressure and input references."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 7,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "c256d6338c48fa197f4edd4095c2a18f028755543ca7fd393e3f9584fdd4ff67",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-7.png",
+          "caption": "Original compartment ventilation, water circulation, interlocks and electrical supply requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 13,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "298178e46025d7928be93861c8d3b6f56e8960f9462850770fbf95d93780e646",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-13.png",
+          "caption": "Original distinct RS440, RS450/RS460 and RS470 baffle diagrams. Fully insert the correct arrangement in its illustrated flueways."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 16,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "547b5eec803768cad551059433b9f64666f7eaa9f0d9c0193dcd084569a65109",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-16.png",
+          "caption": "Original gas inlet, water connections and water-treatment requirements."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 20,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "5fc5f8e44833a2c84e5fb7dcc53657bac1e9992adcaa9a6657f46bd818035c92",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-20.png",
+          "caption": "Original casing, wiring and thermostat phial clip/split-pin restoration and electrical/gas commissioning prerequisites."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 21,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "83ff054c7e4ba68281fc96033f550d2c6fe2a2a15dad64daca1ff3381b1335b4",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-21.png",
+          "caption": "Original Frame27 electronic Initial Lighting control legend and ordered operating, pressure and test-point closure sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 22,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e56c21c69f1cc1ec02083089e641fc1462f20c1a9775cd7ceef923445d583663",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-22.png",
+          "caption": "Original General Checks, functional controls and handover reference. Installation flushing is separate from routine annual service."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 23,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "060aeec9d56d31034fab547b5203bcc32328daa1c633b94790cd3461f21ad775",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-23.png",
+          "caption": "Original annual isolation and casing/control access sequence."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 24,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "e6a4aeaa4a0719aceba0dcb1907942ec2c437225fb432fee016ef163de2a58fe",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-24.png",
+          "caption": "Original burner, pilot, heat-exchanger cleaning and ordered reassembly."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 25,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "24660557223179a63390c0aee7b162d66f3b2b3088b4a5461bd42ac58fafdcad",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-25.png",
+          "caption": "Original post-service operating and component-procedure reference. Use the actual performance Table2 on page2."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 28,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "13cb93980f821d183eefce27303184c39f8758df4ea35e2dd749dd109f0ce8b5",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-28.png",
+          "caption": "Original pilot and electrode geometry and component procedure for this electronic ignition generation."
+        },
+        {
+          "documentId": "ideal-mexico-rs4-200941-a02",
+          "page": 31,
+          "sourceSHA256": "a0b12e75ea26a4a696def325e662f9a62aefa47e359ae1db1e52de7a81ce0ac4",
+          "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d",
+          "asset": "manual-pages/ideal-mexico-rs4-200941-a02/page-31.png",
+          "caption": "Original historical component reference. Establish the exact fitted component and current replacement identity before fitting."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -55135,7 +55635,8 @@
     "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 3 exact-model annual guides from 54 to 87 tasks, with 1417 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 7 exact-model annual guides from 120 to 174 tasks, with 1451 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 7 exact-model annual guides from 120 to 174 tasks, with 1451 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 4 exact-model annual guides from 60 to 88 tasks, with 1463 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
