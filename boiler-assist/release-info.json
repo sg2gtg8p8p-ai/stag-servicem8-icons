@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.02-r91-full-annual-gas",
+  "appVersion": "2026.12.02-r92-full-annual-gas",
   "preparedOn": "2026-12-02",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
@@ -8225,6 +8225,54 @@
       "newConditionalTasks": 6,
       "status": "complete",
       "sourceReference": "20038032B,14May2019; 2September2016; PDFpage and printedfolio may differ",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-816-heat-erp-41-470-77",
+      "gcNumber": "41-470-77",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 29,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "7749898-01 (3/20)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-819-heat-erp-41-470-78",
+      "gcNumber": "41-470-78",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 29,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "7749898-01 (3/20)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-825-heat-erp-41-470-79",
+      "gcNumber": "41-470-79",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 29,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 5,
+      "status": "complete",
+      "sourceReference": "7749898-01 (3/20)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -53058,6 +53106,573 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-816-heat-erp-41-470-77",
+      "model": "Baxi 816 Heat",
+      "gcNumber": "41-470-77",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 2,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "0041b6137da3d1cc4042585e8d97caa9eb8c2cd1d7ef83a5842b357468025fde",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-2.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 2. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 14,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "8bea0c0d1a4c850c97cbe7399519bf49c06af2624ac27a05ec8780807ec70d23",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-14.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 14. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 18,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3cafb3f637d53f0347f07936e8f6ac6f15231307d1ded8915e8e045979cf1d6a",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-18.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 18. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 20,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "c90149e7bf4e2a4014efad5a0df4f7f40bd45b1c49b4329c330fdc07f6edb2f3",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-20.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 20. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 21,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "4ee4e79c175548dc85a1170d85eda328b88432797c4a99b12e635ea29a0c9419",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-21.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 21. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 24,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "93255c0f02a692ffabd23948d7856661c97ad59bcdb1a8fe08a850d45186c285",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-24.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 24. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 25,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d5095f1a625bdadffa950ba39fce93a71cceedf1cd2d33bb808926de03a2a2e4",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-25.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 25. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 35,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "22faa2fd016525855344132a7ec399140b3b2caf9ddf33e7821e55cedf8bc818",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-35.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 35. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 40,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "99edfe2e7adc7d9babaa0f3d25262403180e510f1a04c1a8909c44bee8bb46fe",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-40.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 40. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 41,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fb8af55325304eded7d90ffa65528ed7632edbdc2981b7e66076573cee4bfc15",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-41.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 41. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 42,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "9af9469a0a5d9fd347591121027a09c552cbb768ed05800d8665aeba16160e77",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-42.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 42. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 43,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "f59a22b926dbc5bc00ec50960239a99b657b9488f892d89900f9adfc8aab1fd7",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-43.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 43. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 44,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "678b1c2f638ac804654ad9d94dc35a2167178cef7b277296d08c311b6941752c",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-44.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 44. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 45,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "30534cc28a2760650d80e1687fecae053912b51d5904389794473d5e8f0a3854",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-45.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 45. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 46,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "221bdc8591702481da52d9862cd3ec9b7d49f9b6a334f2275b11d8a8d6e5804d",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-46.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 46. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 47,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fc4251cce8a250f883be767f67d9f66ba5caa0c6582e60fa23f87e250ff085ce",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-47.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 47. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 48,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "b87135a0a8cfd87cbfddd7a7c13e87a46bc8e2b1772795d9148f9970964b9f20",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-48.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 48. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 49,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "ff19a787e2829b8fafb9a836415104ae6c1d05a7b121391976bade5d8e6124d1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-49.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 49. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 50,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "aa84f8c497d450b7b0e7295efef6326662e2670c52d5f909762c98c946ccdcf1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-50.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 50. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 51,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "774a0cd81e389bd38d837d8febe6171915e070b140dc3ce460f43f4dd7046939",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-51.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 51. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 52,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d14557b6b843da121aa16236567ccd1190bc7e7576bd10bbf984a38fa541039b",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-52.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 52. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 55,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3f75e078d9a192889549426941fe0ac274b0cf75b030a9afbe3da9f0c900f0b9",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-55.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 55. Match the exact corrected model/GC and the stated procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-819-heat-erp-41-470-78",
+      "model": "Baxi 825 Heat",
+      "gcNumber": "41-470-78",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 2,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "0041b6137da3d1cc4042585e8d97caa9eb8c2cd1d7ef83a5842b357468025fde",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-2.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 2. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 14,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "8bea0c0d1a4c850c97cbe7399519bf49c06af2624ac27a05ec8780807ec70d23",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-14.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 14. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 18,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3cafb3f637d53f0347f07936e8f6ac6f15231307d1ded8915e8e045979cf1d6a",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-18.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 18. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 20,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "c90149e7bf4e2a4014efad5a0df4f7f40bd45b1c49b4329c330fdc07f6edb2f3",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-20.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 20. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 21,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "4ee4e79c175548dc85a1170d85eda328b88432797c4a99b12e635ea29a0c9419",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-21.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 21. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 24,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "93255c0f02a692ffabd23948d7856661c97ad59bcdb1a8fe08a850d45186c285",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-24.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 24. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 25,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d5095f1a625bdadffa950ba39fce93a71cceedf1cd2d33bb808926de03a2a2e4",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-25.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 25. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 35,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "22faa2fd016525855344132a7ec399140b3b2caf9ddf33e7821e55cedf8bc818",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-35.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 35. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 40,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "99edfe2e7adc7d9babaa0f3d25262403180e510f1a04c1a8909c44bee8bb46fe",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-40.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 40. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 41,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fb8af55325304eded7d90ffa65528ed7632edbdc2981b7e66076573cee4bfc15",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-41.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 41. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 42,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "9af9469a0a5d9fd347591121027a09c552cbb768ed05800d8665aeba16160e77",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-42.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 42. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 43,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "f59a22b926dbc5bc00ec50960239a99b657b9488f892d89900f9adfc8aab1fd7",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-43.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 43. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 44,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "678b1c2f638ac804654ad9d94dc35a2167178cef7b277296d08c311b6941752c",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-44.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 44. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 45,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "30534cc28a2760650d80e1687fecae053912b51d5904389794473d5e8f0a3854",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-45.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 45. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 46,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "221bdc8591702481da52d9862cd3ec9b7d49f9b6a334f2275b11d8a8d6e5804d",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-46.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 46. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 47,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fc4251cce8a250f883be767f67d9f66ba5caa0c6582e60fa23f87e250ff085ce",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-47.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 47. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 48,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "b87135a0a8cfd87cbfddd7a7c13e87a46bc8e2b1772795d9148f9970964b9f20",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-48.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 48. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 49,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "ff19a787e2829b8fafb9a836415104ae6c1d05a7b121391976bade5d8e6124d1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-49.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 49. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 50,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "aa84f8c497d450b7b0e7295efef6326662e2670c52d5f909762c98c946ccdcf1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-50.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 50. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 51,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "774a0cd81e389bd38d837d8febe6171915e070b140dc3ce460f43f4dd7046939",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-51.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 51. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 52,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d14557b6b843da121aa16236567ccd1190bc7e7576bd10bbf984a38fa541039b",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-52.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 52. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 55,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3f75e078d9a192889549426941fe0ac274b0cf75b030a9afbe3da9f0c900f0b9",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-55.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 55. Match the exact corrected model/GC and the stated procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-825-heat-erp-41-470-79",
+      "model": "Baxi 830 Heat",
+      "gcNumber": "41-470-79",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 22,
+      "images": [
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 2,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "0041b6137da3d1cc4042585e8d97caa9eb8c2cd1d7ef83a5842b357468025fde",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-2.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 2. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 14,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "8bea0c0d1a4c850c97cbe7399519bf49c06af2624ac27a05ec8780807ec70d23",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-14.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 14. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 18,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3cafb3f637d53f0347f07936e8f6ac6f15231307d1ded8915e8e045979cf1d6a",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-18.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 18. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 20,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "c90149e7bf4e2a4014efad5a0df4f7f40bd45b1c49b4329c330fdc07f6edb2f3",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-20.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 20. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 21,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "4ee4e79c175548dc85a1170d85eda328b88432797c4a99b12e635ea29a0c9419",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-21.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 21. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 24,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "93255c0f02a692ffabd23948d7856661c97ad59bcdb1a8fe08a850d45186c285",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-24.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 24. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 25,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d5095f1a625bdadffa950ba39fce93a71cceedf1cd2d33bb808926de03a2a2e4",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-25.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 25. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 35,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "22faa2fd016525855344132a7ec399140b3b2caf9ddf33e7821e55cedf8bc818",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-35.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 35. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 40,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "99edfe2e7adc7d9babaa0f3d25262403180e510f1a04c1a8909c44bee8bb46fe",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-40.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 40. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 41,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fb8af55325304eded7d90ffa65528ed7632edbdc2981b7e66076573cee4bfc15",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-41.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 41. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 42,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "9af9469a0a5d9fd347591121027a09c552cbb768ed05800d8665aeba16160e77",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-42.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 42. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 43,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "f59a22b926dbc5bc00ec50960239a99b657b9488f892d89900f9adfc8aab1fd7",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-43.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 43. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 44,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "678b1c2f638ac804654ad9d94dc35a2167178cef7b277296d08c311b6941752c",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-44.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 44. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 45,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "30534cc28a2760650d80e1687fecae053912b51d5904389794473d5e8f0a3854",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-45.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 45. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 46,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "221bdc8591702481da52d9862cd3ec9b7d49f9b6a334f2275b11d8a8d6e5804d",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-46.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 46. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 47,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "fc4251cce8a250f883be767f67d9f66ba5caa0c6582e60fa23f87e250ff085ce",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-47.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 47. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 48,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "b87135a0a8cfd87cbfddd7a7c13e87a46bc8e2b1772795d9148f9970964b9f20",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-48.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 48. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 49,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "ff19a787e2829b8fafb9a836415104ae6c1d05a7b121391976bade5d8e6124d1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-49.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 49. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 50,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "aa84f8c497d450b7b0e7295efef6326662e2670c52d5f909762c98c946ccdcf1",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-50.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 50. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 51,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "774a0cd81e389bd38d837d8febe6171915e070b140dc3ce460f43f4dd7046939",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-51.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 51. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 52,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "d14557b6b843da121aa16236567ccd1190bc7e7576bd10bbf984a38fa541039b",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-52.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 52. Match the exact corrected model/GC and the stated procedure."
+        },
+        {
+          "documentId": "baxi-800-heat-7749898-01-2020",
+          "page": 55,
+          "sourceSHA256": "bdb39d23b2d5c709001dbaba0b5a952750c2a697f9071e74a5c0be5e281dcb56",
+          "sha256": "3f75e078d9a192889549426941fe0ac274b0cf75b030a9afbe3da9f0c900f0b9",
+          "asset": "manual-pages/baxi-800-heat-7749898-01/page-55.png",
+          "caption": "Original Baxi 800 Heat reference,7749898-01 page 55. Match the exact corrected model/GC and the stated procedure."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -53267,7 +53882,8 @@
     "Expands 1 exact-model annual guides from 0 to 26 tasks, with 1336 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 1 exact-model annual guides from 8 to 27 tasks, with 1350 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 1 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1724 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 5 exact-model annual guides from 95 to 170 tasks, with 1370 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 5 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 4 exact-model annual guides from 0 to 92 tasks, with 1395 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 3 exact-model annual guides from 54 to 87 tasks, with 1417 total original source-page images. 3 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 3 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

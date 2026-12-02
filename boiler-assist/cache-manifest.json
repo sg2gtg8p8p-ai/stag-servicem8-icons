@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "97363324802f417e",
+  "buildId": "4516aff07527319e",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.02-r91-full-annual-gas",
+  "appVersion": "2026.12.02-r92-full-annual-gas",
   "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15470257,
-      "sha256": "8c8f6274b5aad17e93edc46a3f8f8bc0f339e167bf7a8e353d7df173e8d75200"
+      "bytes": 15493409,
+      "sha256": "9fa4441e23216ebfb125fa65acaf33b553c0ec14ccc9945eebbc4102b062c269"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "66c9fe16db66d1aba605b8e25233f5fc844afd6be256b9b2a778723de66e879e"
+      "sha256": "38bcceeaa24d4b7266af5fa6c67c19910da0a34559a97a636b9f49d7dba440f1"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1586895,
-      "sha256": "f26b54386f81400900174f1185b012e2a6aac9598c07c172de29a18c5503ccb3"
+      "sha256": "fbd613a0c329cdee5f06d084aa5033560ef0710a7908d2ff3447b461f5036bad"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3104961,
-      "sha256": "4304e1311d53c8680df78ff937c37d2a8bf1654e0009817da3a2edb722396709"
+      "bytes": 3141283,
+      "sha256": "b85f91b4ecd2516ab293e7eb69fd3e504c4f8d73754e2696ef7b0caa65bbdc56"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2493310,
-      "sha256": "7ed22413e0ca40b24cae9de13e21b5933ce08b79df13108843ef16c03bf9ac37"
+      "bytes": 2524192,
+      "sha256": "e2fd576afe2211f35f5a75cf8239da5128bfdfbfbbcb688f30a70f2c46b3ddef"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9459,7 +9459,117 @@
       "url": "./manual-pages/navien-ncb-ce-uk-annual-service/page-74.png",
       "bytes": 386829,
       "sha256": "9153687521a03c6b06c25db27f8f3827e0182bb72262076a1399118d85aa9d03"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-2.png",
+      "bytes": 222948,
+      "sha256": "0041b6137da3d1cc4042585e8d97caa9eb8c2cd1d7ef83a5842b357468025fde"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-14.png",
+      "bytes": 197735,
+      "sha256": "8bea0c0d1a4c850c97cbe7399519bf49c06af2624ac27a05ec8780807ec70d23"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-18.png",
+      "bytes": 160460,
+      "sha256": "3cafb3f637d53f0347f07936e8f6ac6f15231307d1ded8915e8e045979cf1d6a"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-20.png",
+      "bytes": 154416,
+      "sha256": "c90149e7bf4e2a4014efad5a0df4f7f40bd45b1c49b4329c330fdc07f6edb2f3"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-21.png",
+      "bytes": 149851,
+      "sha256": "4ee4e79c175548dc85a1170d85eda328b88432797c4a99b12e635ea29a0c9419"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-24.png",
+      "bytes": 280118,
+      "sha256": "93255c0f02a692ffabd23948d7856661c97ad59bcdb1a8fe08a850d45186c285"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-25.png",
+      "bytes": 367364,
+      "sha256": "d5095f1a625bdadffa950ba39fce93a71cceedf1cd2d33bb808926de03a2a2e4"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-35.png",
+      "bytes": 302763,
+      "sha256": "22faa2fd016525855344132a7ec399140b3b2caf9ddf33e7821e55cedf8bc818"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-40.png",
+      "bytes": 204654,
+      "sha256": "99edfe2e7adc7d9babaa0f3d25262403180e510f1a04c1a8909c44bee8bb46fe"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-41.png",
+      "bytes": 63991,
+      "sha256": "fb8af55325304eded7d90ffa65528ed7632edbdc2981b7e66076573cee4bfc15"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-42.png",
+      "bytes": 127883,
+      "sha256": "9af9469a0a5d9fd347591121027a09c552cbb768ed05800d8665aeba16160e77"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-43.png",
+      "bytes": 106325,
+      "sha256": "f59a22b926dbc5bc00ec50960239a99b657b9488f892d89900f9adfc8aab1fd7"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-44.png",
+      "bytes": 247071,
+      "sha256": "678b1c2f638ac804654ad9d94dc35a2167178cef7b277296d08c311b6941752c"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-45.png",
+      "bytes": 189513,
+      "sha256": "30534cc28a2760650d80e1687fecae053912b51d5904389794473d5e8f0a3854"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-46.png",
+      "bytes": 150947,
+      "sha256": "221bdc8591702481da52d9862cd3ec9b7d49f9b6a334f2275b11d8a8d6e5804d"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-47.png",
+      "bytes": 240531,
+      "sha256": "fc4251cce8a250f883be767f67d9f66ba5caa0c6582e60fa23f87e250ff085ce"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-48.png",
+      "bytes": 288981,
+      "sha256": "b87135a0a8cfd87cbfddd7a7c13e87a46bc8e2b1772795d9148f9970964b9f20"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-49.png",
+      "bytes": 232728,
+      "sha256": "ff19a787e2829b8fafb9a836415104ae6c1d05a7b121391976bade5d8e6124d1"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-50.png",
+      "bytes": 255383,
+      "sha256": "aa84f8c497d450b7b0e7295efef6326662e2670c52d5f909762c98c946ccdcf1"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-51.png",
+      "bytes": 291247,
+      "sha256": "774a0cd81e389bd38d837d8febe6171915e070b140dc3ce460f43f4dd7046939"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-52.png",
+      "bytes": 294330,
+      "sha256": "d14557b6b843da121aa16236567ccd1190bc7e7576bd10bbf984a38fa541039b"
+    },
+    {
+      "url": "./manual-pages/baxi-800-heat-7749898-01/page-55.png",
+      "bytes": 293621,
+      "sha256": "3f75e078d9a192889549426941fe0ac274b0cf75b030a9afbe3da9f0c900f0b9"
     }
   ],
-  "totalBytes": 738956963
+  "totalBytes": 743870179
 }
