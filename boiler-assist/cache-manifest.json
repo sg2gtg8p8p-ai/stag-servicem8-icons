@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "buildId": "7b14c35afe58b679",
+  "buildId": "1f7fb9f2b63e3c65",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.02-r95-controls-route",
-  "workerTemplateSHA256": "e2a79b2d4a088d5a3049201d7c55a9237ca8aea203659a89ccccd05151f5a6f4",
+  "appVersion": "2026.12.02-r96-offline-pack-cleanup",
+  "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
       "url": "./age/badge-text-review.mjs",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3240767,
-      "sha256": "01abed870e7565d5079917d46b9bd4c8afa9b84ebddb4a937a8ee2c9ba6959e6"
+      "bytes": 3241147,
+      "sha256": "2e7eb63cf5b64b35d4226c34f76182bfbb1e00954664f0a319d7d9804c9e1ed2"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -9801,5 +9801,5 @@
       "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d"
     }
   ],
-  "totalBytes": 757325064
+  "totalBytes": 757325444
 }

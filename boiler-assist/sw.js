@@ -1,6 +1,6 @@
 'use strict';
-const EXPECTED_BUILD_ID='7b14c35afe58b679';
-const EXPECTED_MANIFEST_SHA256='19bfeec40ab1b9c9933070d5fa374f5c5190dde91ae6a9250342fbed54470d7f';
+const EXPECTED_BUILD_ID='1f7fb9f2b63e3c65';
+const EXPECTED_MANIFEST_SHA256='99b22cad6098f8928010b2bdaecb21160dc12cc5d8b43b49faf4f6f95dcd4bb0';
 const OWNER='stag-boiler-assist-offline-v1:';
 const digest=async bytes=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');
 const base=new URL(self.registration.scope),url=name=>new URL(name,base).href;
@@ -57,6 +57,46 @@ async function download(file){
   }
   throw failure;
 }
+// Optional retirement: uncertainty must never block installation.
+async function retireOldVerifiedPacks(candidateName,candidateManifest){
+ try{
+  const active=self.registration.active;if(!active||active.state!=='activated'||self.registration.waiting)return;
+  const appWindows=async()=>(await self.clients.matchAll({type:'window',includeUncontrolled:true})).filter(c=>{const u=new URL(c.url);return u.origin===base.origin&&u.pathname.startsWith(base.pathname);});
+  const windows=await appWindows();if(windows.length!==1)return;
+  const unchanged=async()=>{if(self.registration.active!==active||active.state!=='activated'||self.registration.waiting)return false;const w=await appWindows();return self.registration.active===active&&active.state==='activated'&&!self.registration.waiting&&w.length===1&&w[0].id===windows[0].id;};
+  const status=await new Promise(resolve=>{
+   const channel=new MessageChannel();let settled=false;
+   const finish=v=>{if(settled)return;settled=true;clearTimeout(timer);try{channel.port1.close();}catch{}try{channel.port2.close();}catch{}resolve(v);};
+   const timer=setTimeout(()=>finish(null),25000);
+   channel.port1.onmessage=e=>finish(e.data);channel.port1.onmessageerror=()=>finish(null);
+   try{active.postMessage({type:'STATUS'},[channel.port2]);}catch{finish(null);}
+  });
+  if(status?.ready!==true||!/^[a-f0-9]{16}$/.test(status.buildId)||!await unchanged())return;
+  const owned=await prefix(),activeName=owned+status.buildId;if(candidateName!==owned+candidateManifest.buildId||activeName===candidateName)return;
+  const rank=v=>{const m=/^(\d{4})\.(\d{2})\.(\d{2})-r(\d+)(?:-[a-z0-9]+)*$/.exec(v||'');if(!m)return null;const[y,mo,d,r]=m.slice(1).map(Number),dt=new Date(Date.UTC(y,mo-1,d));if(!Number.isSafeInteger(r)||dt.getUTCFullYear()!==y||dt.getUTCMonth()!==mo-1||dt.getUTCDate()!==d)return null;return[y,mo,d,r];};
+  const compare=(a,b)=>{for(let i=0;i<a.length;i++)if(a[i]!==b[i])return a[i]<b[i]?-1:1;return 0;};
+  // Old ready markers were committed only after their complete install.
+  const marker=async name=>{
+   if(!name.startsWith(owned))return null;
+   const cache=await caches.open(name),response=await cache.match(url('./__verified_pack'));if(!response?.ok)return null;
+   const m=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await response.arrayBuffer())),version=rank(m.appVersion);
+   if(m.schemaVersion!==1||!/^[a-f0-9]{16}$/.test(m.buildId)||name!==owned+m.buildId||!version||!Array.isArray(m.files)||!m.files.length||!Number.isSafeInteger(m.totalBytes)||m.totalBytes<0)return null;
+   const names=new Set();let total=0;
+   for(const f of m.files){const u=new URL(f.url,base);if(typeof f.url!=='string'||!f.url.startsWith('./')||f.url.includes('..')||u.origin!==base.origin||!u.pathname.startsWith(base.pathname)||u.search||u.hash||names.has(u.href)||!/^[a-f0-9]{64}$/.test(f.sha256)||!Number.isSafeInteger(f.bytes)||f.bytes<0)return null;names.add(u.href);total+=f.bytes;}
+   if(!names.has(url('./index.html'))||!Number.isSafeInteger(total)||total!==m.totalBytes)return null;
+   return{name,cache,manifest:m,version};
+  };
+  const names=await caches.keys();if(!names.includes(activeName))return;
+  const current=await marker(activeName),candidateRank=rank(candidateManifest.appVersion);
+  if(!current||current.manifest.buildId!==status.buildId||current.manifest.files.length!==status.files||current.manifest.totalBytes!==status.totalBytes||!candidateRank||compare(candidateRank,current.version)<=0)return;
+  const older=[];
+  for(const name of names){if(name===activeName||name===candidateName||!name.startsWith(owned))continue;let saved;try{saved=await marker(name);}catch{continue;}if(saved&&compare(saved.version,current.version)<0)older.push(saved);}
+  if(!older.length)return;
+  // Healthy active is the rollback for the pending candidate; no second previous pack is required.
+  if(!await unchanged())return;
+  for(const saved of older){if(compare(saved.version,current.version)>=0||saved.name===activeName||saved.name===candidateName)continue;if(!await unchanged())return;await caches.delete(saved.name);}
+ }catch{} // Cleanup failure must never block install.
+}
 async function install(){
   let raw,m,metadataFailure;
   for(let attempt=0;attempt<3;attempt++){
@@ -65,6 +105,7 @@ async function install(){
   }
   if(!m){await updateNotice({type:'PACK_DOWNLOAD_FAILED',reason:'download',completed:0,total:0});throw metadataFailure;}
   const name=await cacheName(),cache=await caches.open(name),owned=await prefix();
+  await retireOldVerifiedPacks(name,m);
   const previous=(await caches.keys()).filter(key=>key!==name&&key.startsWith(owned));
   // A failed candidate can resume, but cannot announce readiness or activate.
   // Never delete the active version, another app's cache, or user selections.
