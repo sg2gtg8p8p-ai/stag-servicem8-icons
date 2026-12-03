@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.12.02-r96-offline-pack-cleanup",
-  "preparedOn": "2026-12-02",
+  "appVersion": "2026.12.03-r97-full-annual-gas",
+  "preparedOn": "2026-12-03",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1725,
   "gasFires": 43,
@@ -8449,6 +8449,422 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "UIN 200941 A02 (May 2004)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-230-41-387-24",
+      "gcNumber": "41-387-24",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-240-41-387-25",
+      "gcNumber": "41-387-25",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-250-41-387-26",
+      "gcNumber": "41-387-26",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-260-41-387-27",
+      "gcNumber": "41-387-27",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-270-41-387-28",
+      "gcNumber": "41-387-28",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-lxff-280-41-387-29",
+      "gcNumber": "41-387-29",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-230-41-387-01",
+      "gcNumber": "41-387-01",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-240-41-387-02",
+      "gcNumber": "41-387-02",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-250-41-387-03",
+      "gcNumber": "41-387-03",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-260-41-387-04",
+      "gcNumber": "41-387-04",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-270-41-387-05",
+      "gcNumber": "41-387-05",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff-280-41-387-06",
+      "gcNumber": "41-387-06",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "ideal-classic-ff2-100-41-349-71",
+      "gcNumber": "41-349-71",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "UIN111497 A0; publication date unverified",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-30-ff-41-349-87",
+      "gcNumber": "41-349-87",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-40-ff-41-349-88",
+      "gcNumber": "41-349-88",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-50-ff-41-349-89",
+      "gcNumber": "41-349-89",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-60-ff-41-349-90",
+      "gcNumber": "41-349-90",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-70-ff-41-349-91",
+      "gcNumber": "41-349-91",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-80-ff-41-349-92",
+      "gcNumber": "41-349-92",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-100-ff-41-349-93",
+      "gcNumber": "41-349-93",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-30-ff-41-349-94",
+      "gcNumber": "41-349-94",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-40-ff-41-349-95",
+      "gcNumber": "41-349-95",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-50-ff-41-349-96",
+      "gcNumber": "41-349-96",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-60-ff-41-349-97",
+      "gcNumber": "41-349-97",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-70-ff-41-349-98",
+      "gcNumber": "41-349-98",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "henrad-wh-lx-80-ff-41-349-99",
+      "gcNumber": "41-349-99",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 27,
+      "previousServicingTasks": 18,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "U.I.N.153956 A0; edition date not established",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -55424,6 +55840,2688 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-230-41-387-24",
+      "model": "Classic LXFF 230",
+      "gcNumber": "41-387-24",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-240-41-387-25",
+      "model": "Classic LXFF 240",
+      "gcNumber": "41-387-25",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-250-41-387-26",
+      "model": "Classic LXFF 250",
+      "gcNumber": "41-387-26",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-260-41-387-27",
+      "model": "Classic LXFF 260",
+      "gcNumber": "41-387-27",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-270-41-387-28",
+      "model": "Classic LXFF 270",
+      "gcNumber": "41-387-28",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-lxff-280-41-387-29",
+      "model": "Classic LXFF 280",
+      "gcNumber": "41-387-29",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-230-41-387-01",
+      "model": "Classic FF 230",
+      "gcNumber": "41-387-01",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-240-41-387-02",
+      "model": "Classic FF 240",
+      "gcNumber": "41-387-02",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-250-41-387-03",
+      "model": "Classic FF 250",
+      "gcNumber": "41-387-03",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-260-41-387-04",
+      "model": "Classic FF 260",
+      "gcNumber": "41-387-04",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-270-41-387-05",
+      "model": "Classic FF 270",
+      "gcNumber": "41-387-05",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff-280-41-387-06",
+      "model": "Classic FF 280",
+      "gcNumber": "41-387-06",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "ideal-classic-ff2-100-41-349-71",
+      "model": "Classic FF2 100",
+      "gcNumber": "41-349-71",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 3,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+          "caption": "Original UIN111497 A0 page 3. Exact model performance and configured MIN/MID/MAX range-rating references."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 4,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+          "caption": "Original UIN111497 A0 page 4. Exact Natural Gas model and GC applicability."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 7,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+          "caption": "Original UIN111497 A0 page 7. Operating inlet pressure, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 8,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+          "caption": "Original UIN111497 A0 page 8. Compartment ventilation and supported fully pumped water-system conditions."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 21,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+          "caption": "Original UIN111497 A0 page 21. Gas/water connections, earthing, electrical isolation and control interlocks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 24,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+          "caption": "Original UIN111497 A0 page 24. Original lighting controls, Standard/LX airtight casing refit and pressure-test closure."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 25,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+          "caption": "Original UIN111497 A0 page 25. Original control, thermostat and system functional checks."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 26,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+          "caption": "Original UIN111497 A0 page 26. Annual schedule, Standard/LX casing access and burner/air-box release."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 27,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+          "caption": "Original UIN111497 A0 page 27. Fan/flueway cleaning, burner/pilot cleaning and exact reassembly order."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 28,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+          "caption": "Original UIN111497 A0 page 28. Original general checks and component context; no unsupported fault diagnosis."
+        },
+        {
+          "documentId": "ideal-classic-lxff-ff-111497-a0",
+          "page": 29,
+          "sourceSHA256": "2dfd80f053bcc06a2ed8e4e816a1dc3448eb1f034795187882caf86398b22f20",
+          "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9",
+          "asset": "manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+          "caption": "Original UIN111497 A0 page29, Frame58 only: pilot-injector access/refit, shield/electrode retention, separate3–5mm spark gap and25mm pilot-flame geometry. Adjacent replacement sections are not admitted as annual instructions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-30-ff-41-349-87",
+      "model": "WH 30 FF",
+      "gcNumber": "41-349-87",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-40-ff-41-349-88",
+      "model": "WH 40 FF",
+      "gcNumber": "41-349-88",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-50-ff-41-349-89",
+      "model": "WH 50 FF",
+      "gcNumber": "41-349-89",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-60-ff-41-349-90",
+      "model": "WH 60 FF",
+      "gcNumber": "41-349-90",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-70-ff-41-349-91",
+      "model": "WH 70 FF",
+      "gcNumber": "41-349-91",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-80-ff-41-349-92",
+      "model": "WH 80 FF",
+      "gcNumber": "41-349-92",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-100-ff-41-349-93",
+      "model": "WH 100 FF",
+      "gcNumber": "41-349-93",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 12,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 6,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+          "caption": "Original Henrad UIN153956 A0 page6. Frame2 Standard controls-pod pelmet access; not LX."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-30-ff-41-349-94",
+      "model": "WH LX 30 FF",
+      "gcNumber": "41-349-94",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-40-ff-41-349-95",
+      "model": "WH LX 40 FF",
+      "gcNumber": "41-349-95",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-50-ff-41-349-96",
+      "model": "WH LX 50 FF",
+      "gcNumber": "41-349-96",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-60-ff-41-349-97",
+      "model": "WH LX 60 FF",
+      "gcNumber": "41-349-97",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-70-ff-41-349-98",
+      "model": "WH LX 70 FF",
+      "gcNumber": "41-349-98",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "henrad-wh-lx-80-ff-41-349-99",
+      "model": "WH LX 80 FF",
+      "gcNumber": "41-349-99",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 3,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+          "caption": "Original Henrad UIN153956 A0 page3. Exact model performance and configured fixed MIN/MID/MAX references."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 4,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+          "caption": "Original Henrad UIN153956 A0 page4. Exact Natural Gas models and GC applicability."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 7,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+          "caption": "Original Henrad UIN153956 A0 page7. Operating inlet supply, terminal safety and installation conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 8,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+          "caption": "Original Henrad UIN153956 A0 page8. Ventilation, fully pumped water-system and treatment conditions."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 21,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+          "caption": "Original Henrad UIN153956 A0 page21. New35/37 water/control readiness; closed34/36 gas/earthing/isolation/routing."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 24,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+          "caption": "Original Henrad UIN153956 A0 page24. Frame43 controls, airtight casing and pressure-test closure."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 25,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+          "caption": "Original Henrad UIN153956 A0 page25. Standard/LX thermostat and external-control checks."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 26,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+          "caption": "Original Henrad UIN153956 A0 page26. Annual schedule, variant casing removal and burner/air-box access."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 27,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+          "caption": "Original Henrad UIN153956 A0 page27. Fan/flueway/burner-pilot cleaning and reassembly."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 28,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+          "caption": "Original Henrad UIN153956 A0 page28. General checks and conditional sightglass context; no unrelated repair library."
+        },
+        {
+          "documentId": "henrad-wh-lx-153956-a0-service",
+          "page": 29,
+          "sourceSHA256": "8a6ac5b2c5ced8f5b09a5e267e73da010060e802c2824c9be93beb19908a003a",
+          "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a",
+          "asset": "manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+          "caption": "Original Henrad UIN153956 A0 page29. Frame58 pilot/injector access, copper washer, shield/electrode retention and original geometry; adjacent repair sections not admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -55638,7 +58736,8 @@
     "Expands 7 exact-model annual guides from 120 to 174 tasks, with 1451 total original source-page images. 7 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 7 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1718 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 4 exact-model annual guides from 60 to 88 tasks, with 1463 total original source-page images. 4 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 4 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Repairs the Ideal Logic Combi2 C24 Controls route so existing accepted service-mode instructions can be reached. No technical guide content, settings or annual-completion status is changed.",
-    "Retires superseded verified downloads only after the currently active app has passed its full health check. That active pack remains the rollback while the new pack downloads, avoiding the space needed for a third full verified copy. Unknown or concurrent app contexts are skipped; AI pairing, cookies, local storage, settings, guides and backend data are unchanged."
+    "Retires superseded verified downloads only after the currently active app has passed its full health check. That active pack remains the rollback while the new pack downloads, avoiding the space needed for a third full verified copy. Unknown or concurrent app contexts are skipped; AI pairing, cookies, local storage, settings, guides and backend data are unchanged.",
+    "Expands 26 exact-model annual guides from 455 to 702 tasks, with 1486 total original source-page images. 26 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 26 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1699 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

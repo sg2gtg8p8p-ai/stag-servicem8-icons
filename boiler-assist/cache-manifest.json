@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "1f7fb9f2b63e3c65",
+  "buildId": "fde8e8475a91da6c",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.02-r96-offline-pack-cleanup",
+  "appVersion": "2026.12.03-r97-full-annual-gas",
   "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15553317,
-      "sha256": "a6e73dccf9c9809c3eec765c6750353efaad5f4bba09f49d5ad1b80b054c5b21"
+      "bytes": 15771593,
+      "sha256": "b8e073a70b844d44db534ab77164cf4b0d6491e0b45d0abd8e13444451f6f162"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "33d711ad6209b144ec69e3c9b1d967475f973ac96073aa7463b4c1e6b5b91192"
+      "sha256": "d07a569badb216d4a26fff338ac6cc9503e56d2d225ab9b144d22dbc504e86f8"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1588919,
-      "sha256": "b49c0506651bf7725e16ef7d5f70375ca313f398d7d72019649800c7762351b8"
+      "sha256": "692c509a65c4690011e602f26165a9ffca1b74259e5d255a43ec4e99af926b9d"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3241147,
-      "sha256": "2e7eb63cf5b64b35d4226c34f76182bfbb1e00954664f0a319d7d9804c9e1ed2"
+      "bytes": 3415045,
+      "sha256": "d80da092d7659df985f800c2de3eb2aeef8c3b3d35fad1fd4fa000fac88ed984"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2609222,
-      "sha256": "a1e525fda5d45c493c32562645bfd3905411a83ea077ad1654c307b0a5137aee"
+      "bytes": 2765857,
+      "sha256": "b6f91d0898c7a29c7e090a2b00d892d7ee0c358b3dd111ca91089573edcd08ad"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9799,7 +9799,122 @@
       "url": "./manual-pages/ideal-mexico-rs4-200941-a02/page-31.png",
       "bytes": 287409,
       "sha256": "b8b07c0b971c6c24ba3b70212be544d8b9b733039ac333082380ec3731333e9d"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-3.png",
+      "bytes": 382607,
+      "sha256": "c60b442e1da9e2991a528d7f186a1cfdd9c2d2dd996c2f09050e3d5b46d2ea50"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-4.png",
+      "bytes": 316623,
+      "sha256": "0eb0184b80d4652fbca6de619bd088881dd8a19b9f755057e01e78e40176ad9f"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-7.png",
+      "bytes": 556786,
+      "sha256": "aded3924a3fc0f0dcd9bfc6ccfb8a1e57329ec8d2ec32a5ef7b0e6c6b0dd8bdd"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-8.png",
+      "bytes": 613165,
+      "sha256": "2d2633c092ba31a516be96a902e0e1fa47225763c9e60358fa3a8cb8d39aae2a"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-21.png",
+      "bytes": 511371,
+      "sha256": "9b42f8157cf28319c8c945608afdf3e029e05dada7c57687a6072e892e895c9b"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-24.png",
+      "bytes": 555346,
+      "sha256": "d29f4838c6886aef5cd77739d946ea0424015e5b46a5865ff7fbee598eadc57a"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-25.png",
+      "bytes": 430500,
+      "sha256": "0472e2ae3efbaafc6a761d8b365ce1c529662779f56c81dcf443d6d9d6f263a3"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-26.png",
+      "bytes": 485524,
+      "sha256": "9f6a57abb1848c6429ca5d2821996cb11c6d3b8006924767468555e76eaf7c0a"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-27.png",
+      "bytes": 468670,
+      "sha256": "cdc4cabec274bd3d242b4abcdb3f95bdcd8a61924cc4241174dacb3e801c8b4e"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-28.png",
+      "bytes": 393896,
+      "sha256": "d4d0206a6520ebeace39de3a540510b52e82de55fcb3977b354987aa7f5c4d82"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxff-ff-111497-a0/page-29.png",
+      "bytes": 378447,
+      "sha256": "69ac115b35dcf6c377486b439b1c62e36e98607357c832560114f86381f14dc9"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-3.png",
+      "bytes": 357834,
+      "sha256": "df9a1fabaa576aece8cd0edc4f4891bfbe5aba9dea43aca2bdfff0856721ca83"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-4.png",
+      "bytes": 321636,
+      "sha256": "223664ee7509dc7730b2f824bb23a10983a45d71d9e75eb8024d20f0b62b93db"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-6.png",
+      "bytes": 389459,
+      "sha256": "b6aa9c830074b293ddb1033565b5f67a94675ed9cc97f42e940b0462e791440c"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-7.png",
+      "bytes": 593652,
+      "sha256": "4c60a0c968a399abfc939dada3fae1e96bb822a90573c16c4d42ff85ffb619a8"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-8.png",
+      "bytes": 622130,
+      "sha256": "930de13f730ec4dc91d00ec94c348f2759d52de12927da68bf63623ef2fe6b4c"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-21.png",
+      "bytes": 620539,
+      "sha256": "bf2c21dd2321c779a0acccdb1edcaac1bcd4999c637a8ef59885a91e81576cdb"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-24.png",
+      "bytes": 367525,
+      "sha256": "10b5d2426a365f7b232aed502977ab3a639015cf66437f8b5460371758256967"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-25.png",
+      "bytes": 298159,
+      "sha256": "1d5272a5e647fb4fe7d2785412e938b8f2fd82ceaac7d4a23480072b4d46e039"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-26.png",
+      "bytes": 316344,
+      "sha256": "fcd5c0f2ab9b012dd958db3f7152b67d2db30a858fe0b37226804ff04c9affb8"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-27.png",
+      "bytes": 318328,
+      "sha256": "29c0e44d2c0c1888775949057dd77d5d50c4bcbe0d719675ed690262f2942301"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-28.png",
+      "bytes": 272168,
+      "sha256": "d29d4eaa8732360107e1941d420589486f93427b2f767c40bd689564163bb498"
+    },
+    {
+      "url": "./manual-pages/henrad-wh-lx-153956-a0/page-29.png",
+      "bytes": 433418,
+      "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a"
     }
   ],
-  "totalBytes": 757325444
+  "totalBytes": 767878380
 }
