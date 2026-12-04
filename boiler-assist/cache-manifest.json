@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "229c91a85fa2203b",
+  "buildId": "c611a013d05f70a6",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.04-r98-full-annual-gas",
+  "appVersion": "2026.12.04-r99-owner-838-reference",
   "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 16552953,
-      "sha256": "e911aa2b5e44d361e3afe492db1e428e24cb269c8326a81ccd8168f1cef7cb7d"
+      "bytes": 16556978,
+      "sha256": "22deb09f4f401cf4b1305a3a8569f66690aea605bb9689be0d5ad42fda4026cc"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -72,8 +72,8 @@
     },
     {
       "url": "./data/search-index.json",
-      "bytes": 1161926,
-      "sha256": "39fdf2e7577b63eee81cdd478bbdd81581fdd9d12c2d85fee807f0a9832b4852"
+      "bytes": 849297,
+      "sha256": "0168289c0adae4bb0f0ce235f921c0b17ab443f60903aa716057a14b9531e59e"
     },
     {
       "url": "./decoder.js",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "1e3d1ff0aa7be14a8b2522017225be6d89d3acb2ec79847cbacc0ba63a244356"
+      "sha256": "82f299daf6e71ac0f1645165c550bbb0357fa904fc48fd5867cdf4b993320d81"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -267,8 +267,8 @@
     },
     {
       "url": "./index.html",
-      "bytes": 1588919,
-      "sha256": "d806ee30ced9101b69a6a6ba8f385d49878f23e46f1e37b553f88ca2d9be657c"
+      "bytes": 1590234,
+      "sha256": "9b237bf8f5f5e52e9aeac6d94f9d5ebbcee91347e5c693db5496d3bb765728ef"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 4449899,
-      "sha256": "d99fc603fcb719373ce2771a9d994e874830e9f5f0f4ce26775e5c6ae960f709"
+      "bytes": 4450590,
+      "sha256": "0f9c061460d4074253cfcc5e5b960d5c347b9e84250293519d9b608d0c5b9b8c"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 3679380,
-      "sha256": "f543f6a28657b1104f340ed219c3184a33b753faaaa278d1d1054967dc3fc76e"
+      "bytes": 3682076,
+      "sha256": "7fe10a95065c15955dccdbe384e1c3b857342a23c7a8e1b7402b306a8f8fa2fb"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -11864,7 +11864,27 @@
       "url": "./manual-pages/baxi-platinum-5116280-issue2/page-51.png",
       "bytes": 111713,
       "sha256": "5b9263b1cd53ebb186face6570282fd2be998202801f08f4627209f1e3f6f4ce"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-0020209591-01-20150904/page-9.png",
+      "bytes": 312323,
+      "sha256": "aea93463adf18361adfffcd1623c84efca8940e1d05c6b82185a5507a0a4b9bc"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-0020209591-01-20150904/page-25.png",
+      "bytes": 480881,
+      "sha256": "72645d30729bbfea044598a52a5d170f49b6699ef52be828dd7560620153e692"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-0020209591-01-20150904/page-35.png",
+      "bytes": 412127,
+      "sha256": "2b64ab390753cb77e26320ae0e4eadd9f97b1cf6a2c3de50182d4c785056264f"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecotec-plus-0020209591-01-20150904/page-66.png",
+      "bytes": 217371,
+      "sha256": "4ea20555fe86e87e941c21e1f2011f9e7131322d0f82d1883db10503f234fa6f"
     }
   ],
-  "totalBytes": 903913448
+  "totalBytes": 905032248
 }

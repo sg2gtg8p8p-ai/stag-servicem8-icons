@@ -1,8 +1,8 @@
 {
-  "appVersion": "2026.12.04-r98-full-annual-gas",
+  "appVersion": "2026.12.04-r99-owner-838-reference",
   "preparedOn": "2026-12-04",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
-  "boilers": 1725,
+  "boilers": 1726,
   "gasFires": 43,
   "contentChanges": [
     {
@@ -10694,7 +10694,8 @@
       "numericReferenceOnly": true,
       "newReadings": 0,
       "fullGuideClaim": true
-    }
+    },
+    "Adds the distinct Vaillant ecoTEC plus 838 H combi A, GC 47-044-60, product 0010018356, with the correct 2015 manual and two partial reference cards. The existing later 838 remains separate. Full annual coverage is not claimed."
   ],
   "sourcePDFsIncluded": [],
   "newManufacturerIllustrationsIncluded": [
@@ -75716,7 +75717,8 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
-    }
+    },
+    "Vaillant ecoTEC plus 838 R4 exact 2015 manual: four source pages for identity and the explicit partial-reference hold."
   ],
   "liveServiceM8Connection": false,
   "customerDataIncluded": false,
@@ -75932,7 +75934,8 @@
     "Repairs the Ideal Logic Combi2 C24 Controls route so existing accepted service-mode instructions can be reached. No technical guide content, settings or annual-completion status is changed.",
     "Retires superseded verified downloads only after the currently active app has passed its full health check. That active pack remains the rollback while the new pack downloads, avoiding the space needed for a third full verified copy. Unknown or concurrent app contexts are skipped; AI pairing, cookies, local storage, settings, guides and backend data are unchanged.",
     "Expands 26 exact-model annual guides from 455 to 702 tasks, with 1486 total original source-page images. 26 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 26 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1699 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 114 exact-model annual guides from 2004 to 2844 tasks, with 1876 total original source-page images. 114 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 114 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1611 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 114 exact-model annual guides from 2004 to 2844 tasks, with 1876 total original source-page images. 114 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 114 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1611 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Appends one exact UK Natural Gas identity without changing the 1725 existing records. Complete annual labels remain 460; the new guide is partial and retains its finite source hold. No settings, readings, repair or physical-test result is inferred. Publication requires the matching separately reviewed backend append."
   ],
   "releaseStatus": "release"
 }
