@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.04-r101-reference-overview",
+  "appVersion": "2026.12.04-r102-style-reference",
   "preparedOn": "2026-12-04",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1726,
@@ -76951,7 +76951,8 @@
     "Expands 114 exact-model annual guides from 2004 to 2844 tasks, with 1876 total original source-page images. 114 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 114 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1611 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Appends one exact UK Natural Gas identity without changing the 1725 existing records. Complete annual labels remain 460; the new guide is partial and retains its finite source hold. No settings, readings, repair or physical-test result is inferred. Publication requires the matching separately reviewed backend append.",
     "Expands 6 exact-model annual guides from 96 to 123 tasks, with 1915 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Brings existing appliance reference data onto the combustion screen and adds independently checked exact Worcester 8000+36C manufacturer reference figures. Other model reference gaps remain explicit; annual-guide completion counts unchanged."
+    "Brings existing appliance reference data onto the combustion screen and adds independently checked exact Worcester 8000+36C manufacturer reference figures. Other model reference gaps remain explicit; annual-guide completion counts unchanged.",
+    "Adds independently checked original Worcester 8000 Style C/CB Natural Gas reference figures for ten exact models. Shared reference is available from Technical data and Combustion/FGA. Annual-guide completion counts unchanged; remaining model gaps remain unfinished."
   ],
   "releaseStatus": "release"
 }
