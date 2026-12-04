@@ -30,6 +30,16 @@
 .parts-intro{font-size:14px;line-height:1.5}.parts-identity{padding:12px;background:#182225;border:1px solid #4ca49e;border-radius:9px;font-size:13px;overflow-wrap:anywhere}#detailContent label>input[type=search]{display:block;width:100%;margin-top:7px}.parts-tools{display:flex;align-items:center;gap:10px;font-size:14px;margin:14px 0}.parts-tools input{flex:0 0 24px;width:24px;height:24px;min-height:24px}.spare-parts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;min-width:0}.spare-part-card{min-width:0;background:#182225;border:1px solid #40565b;border-radius:11px;padding:16px;overflow-wrap:anywhere}.spare-part-number{display:block;color:#56ddd0;font-size:24px;line-height:1.3;margin:5px 0 10px;letter-spacing:.02em}.spare-part-card h4{margin:8px 0}.parts-item,.parts-source-note,.parts-copy-status{font-size:12px;color:#b8cbce}.parts-condition{padding:10px;border-left:3px solid #ffd390;background:#30291c;font-size:13px;line-height:1.5}.parts-copy{width:100%;min-height:48px}.parts-copy-status input{width:100%}.parts-source-note{display:block;margin-top:6px}.spare-part-card .manual-button{font-size:13px}.parts-conflict{overflow-wrap:anywhere}@media(max-width:760px){.spare-parts-grid{grid-template-columns:1fr}}@media(max-width:380px){.spare-part-card{padding:12px}.spare-part-number{font-size:22px}}
  .return-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.return-button{display:flex;align-items:center;justify-content:center;border:1px solid #4ca49e;border-radius:9px;min-height:48px;padding:12px 16px;text-decoration:none;font-weight:750;background:#073e3c;color:#56ddd0}.return-primary{background:#073e3c;color:#f4f8f8;border-color:#56ddd0}.return-fallback{font-size:12px;color:#b8cbce;margin-bottom:12px}.return-fallback a{display:inline-block;min-height:44px;padding:12px;margin-right:12px}@media(max-width:500px){.return-actions>a{flex:1 1 100%;}}
 .original-service-figure{margin:14px 0;padding:10px;border:1px solid #40565b;border-radius:9px;background:#101719}.original-service-figure img{display:block;width:100%;height:auto;background:white}.original-service-figure figcaption{font-size:13px;line-height:1.5;margin-top:8px;color:#f4f8f8}.original-service-figure a{display:block;min-height:44px;padding:10px 0;color:#56ddd0}
+
+.combustion-reference-overview{max-width:100%;min-width:0;margin:0 0 14px;padding:12px;border:1px solid #40565b;border-radius:9px;background:#182225}
+.combustion-reference-overview h3{margin:0 0 8px;font-size:1.05rem}
+.combustion-reference-overview table{width:100%;table-layout:fixed;border-collapse:collapse}
+.combustion-reference-overview th,.combustion-reference-overview td{vertical-align:top;white-space:normal;overflow-wrap:anywhere;word-break:normal;padding:9px 6px;border-bottom:1px solid #40565b;text-align:left}
+.combustion-reference-overview th{width:36%;font-weight:600}
+.combustion-reference-overview .reference-value{display:block;font-weight:700;line-height:1.4}
+.combustion-reference-overview .reference-context{display:block;margin-top:5px;font-size:.82rem;line-height:1.4;color:#c1cdd0}
+.combustion-reference-overview .reference-source{display:inline-block;margin:5px 8px 0 0;font-size:.8rem}
+@media(max-width:430px){.combustion-reference-overview{padding:9px}.combustion-reference-overview th{width:35%;font-size:.86rem}.combustion-reference-overview td{font-size:.92rem}}
 </style><style data-stag-theme="candidate-20261015">
 :root{color-scheme:dark;--stag-bg:#101719;--stag-surface:#182225;--stag-ink:#f4f8f8;--stag-muted:#b8cbce;--stag-teal:#56ddd0}
 body{background:var(--stag-bg);color:var(--stag-ink);-webkit-text-size-adjust:100%}
@@ -1027,6 +1037,98 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
       grid.append(card);
     }
     content.append(grid);
+  }
+  // Root-admitted manufacturer reference only; no catalogue/FGA object or rule mutation.
+  const combustionReferenceSupplements = [{"status":"EXACT_MODEL_FULL_REFERENCE_SOURCE_CANDIDATE_NOT_LIVE_PENDING_REVIEW","identity":{"id":"worcester-gr8701iw-36-c-ng-7736702579","manufacturer":"Worcester Bosch","range":"Greenstar 8000+","model":"GR8701iW 36 C NG","fuel":"Natural Gas","gcNumber":"47-800-45","productNumber":"7736702579"},"document":{"id":"worcester-8000plus-6721108973-202506","reference":"6721108973 (2025/06)","sha256":"bd28b503cf0156d536b1fc16f54c740a76a5c232cd26fa9526c67c8d7619cc31","url":"https://www.worcester-bosch.co.uk/support/literature/download/release/6721108973/47886","applicability":"Stored exact edition manufacturer applicability11.11.2025 onwards; actual serial/installed arrangement not independently observed."},"ownerRequirement":"Full supplied reference checklist, including flue classification, separate CH/DHW maximum/minimum netINPUT, MAX/MIN CO2/O2/CO, exact FPT bands/context, located working gas pressuresC/E, DHW40Kflow. No third-party numerical values imported.","fields":{"flueClassification":{"value":{"category":"II2H3P","permittedTypes":["C13","C33","C53"],"exactFuel":"Natural Gas G20"},"unit":null,"source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[7]},"evidenceStatus":"OWN_RETAINED_TEXT_NEW_REFERENCE_ADDITION","existingStorage":"Not present as dedicated field in supplied snapshot","conditions":["Exact NG36C identity product7736702579/GC47-800-45; do not import LPG values."],"qualification":"Permitted appliance/flue classifications; actual installed flue arrangement has not been observed. Source category includes LPG provision but this object is NG-only."},"centralHeatingNetInputModulation":{"value":{"minimum":5.1,"maximum":34.4},"unit":"kW","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"EXISTING_REVIEWED_CH_NET_INPUT_PLUS_OWN_TABLE_CONTEXT","existingStorage":"/boiler/technicalData/chInputNet","conditions":["Table row Modulation range, heat input Q."],"qualification":"Distinct from range-rated input adjustment minimum17.2 and from output Pn. Net classification reused from existing reviewed chInputNet; table itself labels heat inputQ."},"centralHeatingRatedInputAdjustmentRange":{"value":{"minimum":17.2,"maximum":34.4},"unit":"kW","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"OWN_RETAINED_TEXT_NEW_CONTEXT_ADDITION","existingStorage":"Not present as separate field in supplied snapshot","conditions":["Table row Adjustment range, rated heat input of heating Qn."],"qualification":"17.2 is the range-rating adjustment lower bound, not minimum burner modulation input5.1."},"domesticHotWaterNetInput":{"value":{"minimum":5.1,"maximum":36.0},"unit":"kW","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"EXISTING_MAXIMUM_PLUS_OWN_RETAINED_TEXT_MINIMUM","existingStorage":"Maximum /boiler/technicalData/dhwInput; minimum not separately stored","conditions":["Maximum Rated heat input DHW (net) QnW36.0; DHW section Minimum heat input5.1."],"qualification":"Neither value is inferred from model36 or DHW output."},"centralHeatingOutputContextOnly":{"value":{"ratedAdjustmentRange80_60C":{"minimum":16.9,"maximum":33.7},"ratedAdjustmentRange50_30C":{"minimum":17.5,"maximum":35.0}},"unit":"kW","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"EXISTING_80_60_OUTPUT_PLUS_OWN_TABLE_CONTEXT","existingStorage":"/boiler/technicalData/chOutput8060","conditions":["These are rated OUTPUT adjustment ranges Pn/Pcond."],"qualification":"Display separately from NET INPUT;16.9 must not be substituted for modulation minimum5.1."},"flueGasCO2":{"value":{"maximumRatedOutput":{"target":9.5,"tolerancePlusMinus":0.4},"minimumRatedOutput":{"target":8.6,"tolerancePlusMinus":0.4}},"unit":"percent","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[63,68,83]},"evidenceStatus":"EXISTING_REVIEWED_FGA","existingStorage":"/boiler/fga/metrics/co2/readings","conditions":["NG Table27; MAX and MIN chimney-sweep modes.","Verify working inlet pressure first; adequate heat dissipation.","CO2 measured10minutes after firing; combustion-chamber cover ON."],"qualification":"Factory gas valve/venturi; check other causes and contact Worcester before adjustment. No generic .004 ratio threshold invented."},"flueGasO2":{"value":{"maximumRatedOutput":4.0,"minimumRatedOutput":5.5},"unit":"percent","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[63]},"evidenceStatus":"EXISTING_REVIEWED_FGA","existingStorage":"/boiler/fga/metrics/o2/readings","conditions":["NG Table27; correct MAX/MIN mode and stable combustion."],"qualification":"No separate O2 tolerance stored or invented; Table27 CO2±0.4 is not relabelled O2 tolerance."},"flueGasCO":{"value":{"maximumRatedOutput":{"operator":"<","value":250},"minimumRatedOutput":{"operator":"<","value":75}},"unit":"ppm","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[63]},"evidenceStatus":"EXISTING_REVIEWED_FGA","existingStorage":"/boiler/fga/metrics/co/readings","conditions":["NG Table27; correct MAX/MIN mode."],"qualification":"Strict less-than; no threshold/equality relaxation."},"fanPressureTest":{"value":{"cleaningAttentionBand":{"from":0,"to":-4.0},"noCleaningBand":{"from":-4.1,"to":-12}},"unit":"mbar","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[45,62,63]},"evidenceStatus":"EXISTING_REVIEWED_GUIDE_READINGS","existingStorage":"/presentation/fullService/boilers/worcester-gr8701iw-36-c-ng-7736702579/phases/*/tasks/ng-modern-fpt-assessment","conditions":["NG exact36C; satisfactory working gas inlet pressure first.","Remove outer/front case following own access; connect gauge at MIXING-DEVICE nipple Fig81.","MAXIMUM rated output in chimney-sweep mode, negative pressure; sufficient CH/DHW heat transfer.","Switch off before gauge removal, refit nipple cap, restore casing/controls and complete gas-air checks."],"qualification":"Not gas-valve pressure or adjustment. Preserve published bands: no rounding, interpolation of −4.0/−4.1 gap or extrapolated automatic pass."},"workingPressureApplianceInletC":{"value":{"minimum":17.5,"maximum":22},"unit":"mbar","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[46,47]},"evidenceStatus":"SEPARATE_PENDING_OWNER_CORRECTION_NOT_LIVE","existingStorage":"prepared/worcester-8000plus-36c-working-pressure-correction-r100-20261204/rows.candidate.NOT-LIVE.json","conditions":["MAX rated output chimney-sweep mode; radiator/zone valves open and sufficient heat transfer.","C is APPLIANCE INLET, distinct from valve inletE."],"qualification":"Nominal20mbar is a separate original table field, not a minimum."},"workingPressureGasValveInletE":{"value":{"minimum":16,"maximum":20.5},"unit":"mbar","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[46,47]},"evidenceStatus":"SEPARATE_PENDING_OWNER_CORRECTION_NOT_LIVE","existingStorage":"prepared/worcester-8000plus-36c-working-pressure-correction-r100-20261204/rows.candidate.NOT-LIVE.json","conditions":["OwnTable18 places GR8701iW36C in NG<40kW group; not40/45/50 group.","Appliance OFF/gas isolator CLOSED for secure gauge connection at actual SIT/Honeywell Fig71 test point.","Open isolator/switch on safely, radiator/zone valves open, MAX chimney-sweep; hot tap alone does not guaranteeMAX.","Outside range: do not continue; rectify or isolate/notify supplier. Exit mode/OFF/close isolator/remove gauge/tighten screw/check tightness/refit cover."],"qualification":"E is gas-valve inlet, not appliance inletC and not FPT mixing nipple."},"nominalGasSupplyContextOnly":{"value":20.0,"unit":"mbar","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"EXISTING_REVIEWED_TECHNICAL","existingStorage":"/boiler/technicalData/gasInletNominal","conditions":[],"qualification":"Preserved original NOMINAL reference; no replacement by16 or declaration of minimum20."},"domesticHotWaterFlowAt40KRise":{"value":{"flow":13.5,"temperatureRise":40,"tolerancePlusMinusPercent":15},"unit":"litres/minute","source":{"documentId":"worcester-8000plus-6721108973-202506","pages":[83]},"evidenceStatus":"EXISTING_REVIEWED_TECHNICAL","existingStorage":"/boiler/technicalData/dhwFlow40Rise","conditions":["Own table Maximum DHW flow rate40°C rise±15%.","Own table minimum MAINS WATER working pressure for max40Kflow1.4bar; minimum for operation0.2bar; maximum standing10bar."],"qualification":"Mains WATER pressures must not be confused with mbar GAS inlet pressures; 35K comparison flow15.2l/min is not the40K value."}},"testMode":{"label":"Chimney sweep mode","value":"1. Run DHW to dissipate heat and prevent overheating. 2. Hold OK for 5 seconds; complete the countdown and confirm Yes. [OK → YES] 3. Select MAX or MIN with UP/DOWN; accepted after 2 seconds. 4. Press OK or BACK to return to normal operation. [OK / BACK] — Automatic timeout: 30 minutes","classification":"manufacturer-specification","sourceIds":["phase1-8000plus-combi-2025-45-20"]},"existingFGAConditions":{"warmUp":[{"label":"warmUp","value":"Measure CO₂ 10 minutes after firing.","classification":"manufacturer-specification","sourceIds":["phase1-8000plus-combi-2025-68-15"],"context":"service","contextIds":["ng"]}],"testMode":[{"label":"testMode","value":"Hold OK for 5 seconds, complete countdown and confirm Yes. UP/DOWN selects MAX/MIN; accepted after 2 seconds. OK or BACK exits; 30-minute automatic timeout.","classification":"manufacturer-specification","sourceIds":["phase1-8000plus-combi-2025-45-16"],"context":"service","contextIds":["ng"]}],"probeLocation":[],"outputCondition":[{"label":"outputCondition","value":"Natural Gas only. Verify inlet pressure before further checks. All CO/CO₂ readings with combustion cover ON; adjustments with cover OFF.","classification":"manufacturer-specification","sourceIds":["phase1-8000plus-combi-2025-68-17"],"context":"service","contextIds":["ng"]}],"adjustmentTolerance":[],"specialConditions":[],"safetyNotes":[{"label":"safetyNotes","value":"Factory-set valve/venturi: check other causes and contact Worcester before adjustment. Do not use Life-generation menu settings or timeouts.","classification":"manufacturer-specification","sourceIds":["phase1-8000plus-combi-2025-63-18"],"context":"service","contextIds":["ng"]}]},"missingAndAmbiguities":[{"field":"DHW_output_rated_maximum_minimum","status":"NOT_IN_REQUESTED_INPUT_FIELDS_AND_NOT_EXPLICITLY_SUPPLIED_BY_OWN_TABLE83","handling":"No DHW output rating inferred from model36 or DHW input36.0."},{"field":"CH_minimum","status":"TWO_DISTINCT_PUBLISHED_CONTEXTS_NOT_A_CONFLICT","handling":"5.1modulation input versus17.2range-rated input adjustment.16.9is80/60output adjustment, not input."},{"field":"actualFlueAndSerial","status":"UNOBSERVED","handling":"Own permitted types/applicability not proof of installed arrangement."},{"field":"CO_CO2_ratio_threshold","status":"NO_NUMERICAL_RATIO_THRESHOLD_IN_THIS_STORED_REFERENCE","handling":"No foreign .004/commissioning threshold invented."}],"frozenSnapshot":{"path":"prepared/r100-full-annual-baxi6-r99-base-20261204/screenshot-reference-data-check/worcester-gr8701iw-36-c-ng-7736702579.json","sha256":"ff4795fcce3b59d868d27397837406cd9c35a7bf22b4b78076d91331c9f2a222"},"separatePressureEvidence":{"path":"prepared/r100-full-annual-baxi6-r99-base-20261204/screenshot-reference-data-check/worcester-8000plus-36c-working-pressure.RETAINED-EVIDENCE.json","sha256":"6b8f9ff236035b9c834b79483d27ba6218849797c000063e7d5f54355ae6a00a"},"existingFPTReadingsExact":[{"label":"Cleaning / attention band","value":"0 to −4.0 mbar","contextId":"ng","interpretation":"manufacturer-cleaning-band","conditions":"NG; MAX rated output; negative fan pressure. Table 26 labels this band for heat-exchanger cleaning/attention.","refs":[{"documentId":"ng-modern-fpt-6721108973","page":62}]},{"label":"No-cleaning band","value":"−4.1 to −12 mbar","contextId":"ng","interpretation":"manufacturer-no-cleaning-band","conditions":"NG; MAX rated output. Preserve the printed bands: values in the gap or outside the table are not an assumed pass. This is not a gas-valve/fan adjustment setting.","refs":[{"documentId":"ng-modern-fpt-6721108973","page":62}]}],"productRecordUnchanged":true,"noLiveInstallationClaim":true}];
+  function renderCombustionReferenceOverview(content) {
+    const scope = selected.fga?.selection, contexts = scope?.contexts || [];
+    const current = contexts.find(c => c.id === testContext);
+    if (scope?.required && !current) return 0;
+    const identityKeys = ["id", "manufacturer", "model", "gcNumber", "productNumber", "fuel"];
+    const guide = fullServiceView();
+    const isOppositeFuel = current && /\b(?:LPG|propane|butane|G30|G31)\b/i.test([current.id,current.label,current.fuel].filter(Boolean).join(" "));
+    const supplement = !isOppositeFuel && combustionReferenceSupplements.find(ref =>
+      identityKeys.every(k => ref.identity[k] === selected[k]) &&
+      ref.identity.fuel === "Natural Gas" &&
+      ref.document.sha256 === "bd28b503cf0156d536b1fc16f54c740a76a5c232cd26fa9526c67c8d7619cc31" &&
+      guide?.model === selected.model && guide?.fuel === selected.fuel &&
+      (guide.documents || []).some(d => d.reference === ref.document.reference &&
+        String(d.url || "").split("#")[0] === ref.document.url &&
+        (!d.sha256 || d.sha256 === ref.document.sha256)));
+    const section = node("section", undefined, "combustion-reference-overview");
+    section.dataset.referenceCoverage = supplement ? "exact-manufacturer-supplement" : "existing-technical-record";
+    section.append(node("h3", supplement ? "Appliance and combustion reference" : "Appliance reference"));
+    const table = node("table"), body = node("tbody");
+    table.setAttribute("aria-label", "Appliance reference on the Combustion and FGA screen");
+    const labels = {
+      flueClassification:"Flue classification",
+      centralHeatingNetInputModulation:"CH net heat input — modulation",
+      centralHeatingRatedInputAdjustmentRange:"CH rated input — adjustment range",
+      domesticHotWaterNetInput:"DHW net heat input",
+      centralHeatingOutputContextOnly:"CH output — context only",
+      flueGasCO2:"Flue gas CO₂",
+      flueGasO2:"Flue gas O₂",
+      flueGasCO:"Flue gas CO",
+      fanPressureTest:"Fan pressure — MAX output",
+      workingPressureApplianceInletC:"Working gas pressure — inlet C at MAX",
+      workingPressureGasValveInletE:"Working gas pressure — valve E at MAX",
+      nominalGasSupplyContextOnly:"Nominal gas supply — not the working minimum",
+      domesticHotWaterFlowAt40KRise:"DHW flow — ΔT 40 K"
+    };
+    const valueLabels = {minimum:"MIN",maximum:"MAX",maximumRatedOutput:"MAX rated output",minimumRatedOutput:"MIN rated output",category:"Category",permittedTypes:"Permitted flue types",exactFuel:"Fuel",ratedAdjustmentRange80_60C:"Output at 80/60 °C",ratedAdjustmentRange50_30C:"Output at 50/30 °C",cleaningAttentionBand:"Cleaning / attention band",noCleaningBand:"No-cleaning band",flow:"Flow",temperatureRise:"Temperature rise",tolerancePlusMinusPercent:"Tolerance ± (%)"};
+    const referenceLabel = key => String(key).replace(/([a-z])([A-Z])/g,"$1 $2").replace(/_/g," ").replace(/^./,c=>c.toUpperCase()).replace(/\bDhw\b/g,"DHW").replace(/\bCh\b/g,"CH");
+    const valueText = value => {
+      if (value === null || value === undefined || value === "") return "Not specified";
+      if (Array.isArray(value)) return value.map(valueText).join(", ");
+      if (typeof value === "object" && Object.keys(value).length === 2 && "operator" in value && "value" in value) return String(value.operator) + String(value.value);
+      if (typeof value === "object" && Object.keys(value).length === 2 && "target" in value && "tolerancePlusMinus" in value) return String(value.target) + " ±" + String(value.tolerancePlusMinus);
+      if (typeof value === "object" && Object.keys(value).length === 2 && "from" in value && "to" in value) return String(value.from) + " to " + String(value.to);
+      if (typeof value === "object") return Object.entries(value).map(([k,v]) => (valueLabels[k] || referenceLabel(k)) + ": " + valueText(v)).join(" · ");
+      return String(value);
+    };
+    const add = (label,value,field,doc) => {
+      const tr=node("tr"),th=node("th",label),td=node("td");th.scope="row";
+      td.append(node("span",value,"reference-value"));
+      const extra=node("details",undefined,"reference-conditions");extra.append(node("summary","Conditions / source"));
+      for(const condition of field?.conditions || [])extra.append(node("small",String(condition),"reference-context"));
+      if(field?.qualification)extra.append(node("small",field.qualification,"reference-context"));
+      if(doc)for(const page of field?.source?.pages || []){
+        const a=safeLink("Manual p. "+page,doc.url+"#page="+page,"reference-source");if(a)extra.append(a);
+      }
+      else if(field?.sourceIds?.length)extra.append(reference(field));
+      if(extra.children.length>1)td.append(extra);
+      tr.append(th,td);body.append(tr);
+    };
+    if (supplement) {
+      section.append(node("p","Natural Gas G20 · " + supplement.document.reference,"section-hint"));
+      for(const [key,field] of Object.entries(supplement.fields))
+        add(labels[key] || key,valueText(field.value)+(field.unit ? " "+field.unit : ""),field,supplement.document);
+    } else {
+      const data=selected.technicalData || {}, multipleContexts=contexts.length>1;
+      const visible=Object.entries(data).filter(([,v]) => v && typeof v==="object" &&
+        (!v.contextIds || v.contextIds.includes(testContext)) &&
+        (!v.contextId || v.contextId===testContext) &&
+        (!v.fuel || v.fuel===selected.fuel) &&
+        (!multipleContexts || Array.isArray(v.contextIds)) &&
+        v.referenceScope!=="historical-conditional");
+      for(const [key,field]of visible)add(field.label || referenceLabel(key),valueText(field.value)+(field.unit ? " "+field.unit : ""),field);
+      const explicitWorkingGasPressure = (key,field) => {
+        const label=referenceLabel(key)+" "+(field.label || "");
+        return !/\bnominal\b/i.test(label) && /\bworking\b/i.test(label) && /\bpressure\b/i.test(label) && /\bgas\b|appliance inlet|valve inlet/i.test(label);
+      };
+      const required=[
+        ["CH heat input",["chInputNet","chInputGross","chInput"],(key,v)=>/^(CH|Central heating).*input/i.test(v.label || referenceLabel(key))],
+        ["DHW heat input",["dhwInputNet","dhwInputGross","dhwInput"],(key,v)=>/^(DHW|Domestic hot water).*input/i.test(v.label || referenceLabel(key))],
+        ["Flue classification",["flueClassification"],(key,v)=>/flue.*classification/i.test(v.label || referenceLabel(key))],
+        ["Minimum working gas pressure — source point",["minimumWorkingGasPressure","minWorkingGasPressure"],explicitWorkingGasPressure],
+        ["DHW flow — source conditions",["dhwFlow40Rise","dhwFlow"],(key,v)=>/^(DHW|Domestic hot water).*flow/i.test(v.label || referenceLabel(key))]
+      ];
+      for(const [label,keys,explicit]of required)if(!visible.some(([key,field])=>keys.includes(key)||explicit(key,field)))
+        add(label,selected.fuel==="Oil"&&label.includes("gas pressure")?"Not applicable to the selected Oil fuel":"Not listed for this exact appliance and confirmed fuel");
+    }
+    table.append(body);section.append(table);
+    if(supplement){const scopeNote=node("details",undefined,"references");scopeNote.append(node("summary","Applicability and test procedures"),node("p",supplement.document.applicability),node("p","Use the manufacturer test procedures and the conditions beside each figure. Existing combustion and fan-pressure procedures remain below."));section.append(scopeNote);}
+    content.append(section);return body.children.length;
   }
   function renderCombustion(content) {
     const groups = formatFga(selected.combustion, selected.fga, testContext);
@@ -2413,6 +2515,7 @@ if((function renderOriginalCdiFpt(parent, selected, context, node, safeLink, ide
         return;
       }
     }
+    if (activeSection === "combustion") renderCombustionReferenceOverview(content);
     if (activeSection === "combustion" && formatFga && selected.combustion.length) {
       renderCombustion(content);
       return;

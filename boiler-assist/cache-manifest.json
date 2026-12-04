@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "e4c0d6d1afcce7a3",
+  "buildId": "9c44021381326ad6",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.04-r100-full-annual-baxi",
+  "appVersion": "2026.12.04-r101-reference-overview",
   "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
@@ -267,8 +267,8 @@
     },
     {
       "url": "./index.html",
-      "bytes": 1590234,
-      "sha256": "ce0769effc9fe776e62bebec26b0dbbff1859fb3f845ff1d3a8e1459646af677"
+      "bytes": 1611428,
+      "sha256": "f6f57398b36fc8e28e37d0647ad3f2561f2e513317e009e46bfd2013d75fa436"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 4510284,
-      "sha256": "52ba1e7c5876fc70438a521f225447211512b139166cc322ac03b0cb2c521eb7"
+      "bytes": 4510535,
+      "sha256": "f2693cb022f83130099aec963bc1687b6672c27923b5984c567a7178c5a999b2"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -12061,5 +12061,5 @@
       "sha256": "9d47e141f53ab5cb422c0d89014eea5b7a7f29857a54a35de3ff8e53a089958a"
     }
   ],
-  "totalBytes": 911787309
+  "totalBytes": 911808754
 }
