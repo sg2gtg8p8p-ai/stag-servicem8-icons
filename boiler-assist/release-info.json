@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.04-r99-owner-838-reference",
+  "appVersion": "2026.12.04-r100-full-annual-baxi",
   "preparedOn": "2026-12-04",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1726,
@@ -10695,7 +10695,103 @@
       "newReadings": 0,
       "fullGuideClaim": true
     },
-    "Adds the distinct Vaillant ecoTEC plus 838 H combi A, GC 47-044-60, product 0010018356, with the correct 2015 manual and two partial reference cards. The existing later 838 remains separate. Full annual coverage is not claimed."
+    "Adds the distinct Vaillant ecoTEC plus 838 H combi A, GC 47-044-60, product 0010018356, with the correct 2015 manual and two partial reference cards. The existing later 838 remains separate. Full annual coverage is not claimed.",
+    {
+      "id": "baxi-baxi-duo-tec-compact-combi-25-47-077-68",
+      "gcNumber": "47-077-68",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 19,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "7844480-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-duo-tec-compact-combi-30-47-077-69",
+      "gcNumber": "47-077-69",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 19,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "7844480-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-duo-tec-compact-combi-36-47-077-70",
+      "gcNumber": "47-077-70",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 19,
+      "previousServicingTasks": 15,
+      "newConditionalTasks": 0,
+      "status": "complete",
+      "sourceReference": "7844480-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-platinum-compact-combi-25-47-077-71",
+      "gcNumber": "47-077-71",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7846425-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-platinum-compact-combi-30-47-077-72",
+      "gcNumber": "47-077-72",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7846425-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-platinum-compact-combi-36-47-077-73",
+      "gcNumber": "47-077-73",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 22,
+      "previousServicingTasks": 17,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7846425-01 (revision01; date unverified)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    }
   ],
   "sourcePDFsIncluded": [],
   "newManufacturerIllustrationsIncluded": [
@@ -75718,7 +75814,925 @@
       "newNumericRules": false,
       "numericReferenceOnly": true
     },
-    "Vaillant ecoTEC plus 838 R4 exact 2015 manual: four source pages for identity and the explicit partial-reference hold."
+    "Vaillant ecoTEC plus 838 R4 exact 2015 manual: four source pages for identity and the explicit partial-reference hold.",
+    {
+      "modelID": "baxi-baxi-duo-tec-compact-combi-25-47-077-68",
+      "model": "Baxi Duo-tec Compact Combi 25",
+      "gcNumber": "47-077-68",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 13,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "16fa01064a93083c725e4e77c703f5bd49b25df7a3766aec62014675870440d9",
+          "asset": "manual-pages/baxi-duotec-compact/page-13.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page13; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 14,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "6a356b8d12a1615c30c5357c3bc198cee6fc19b13bfcbfaf8804908c6dee01d3",
+          "asset": "manual-pages/baxi-duotec-compact/page-14.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page14; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 42,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9e0f1ce6f2e63cd746be8fe1a24d1cd44f7d7440b626be366cb5a7f7e26bcbba",
+          "asset": "manual-pages/baxi-duotec-compact/page-42.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page42; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 48,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "f00a501329dc6b2d39f382bc238430d55d7b2b65a6968b94ff123c813dfdf385",
+          "asset": "manual-pages/baxi-duotec-compact/page-48.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page48; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 49,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "005b15d869fcab1fa2fcc42a41e675b554e09385bdf9dc613ee811349535a66b",
+          "asset": "manual-pages/baxi-duotec-compact/page-49.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page49; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 50,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "dbbd705d2f615a5ff88c5d41b459b1e73f0349f8cdcd50079d9153b0e9b94c51",
+          "asset": "manual-pages/baxi-duotec-compact/page-50.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page50; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 51,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "263c1875a5055fd21c47be24182956b6bb52b1c23346c47fb825ddef9c109dd5",
+          "asset": "manual-pages/baxi-duotec-compact/page-51.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page51; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 52,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "06bc470f53b02a381739bd71764f6cee39921e4d1d2c48b82eebf6207faed2aa",
+          "asset": "manual-pages/baxi-duotec-compact/page-52.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page52; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 54,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "d0a88b170cc328e70bfa7e2d8396ec6f30cc69245a0a0dc496562f4440626299",
+          "asset": "manual-pages/baxi-duotec-compact/page-54.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page54; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 55,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "8d6b0bd4e2de28dcd86a5f49fdcc33ce2c1b9b95318e261ac3c926379a257992",
+          "asset": "manual-pages/baxi-duotec-compact/page-55.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page55; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 56,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9eb4573aaa1eb5d583a0330c2b19d6167a0e8144f21407eb1076380cad7232b0",
+          "asset": "manual-pages/baxi-duotec-compact/page-56.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page56; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 57,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "764e0730970ce28600a9ba7c546e85459fab95dda42598a2f1fe69a53133e446",
+          "asset": "manual-pages/baxi-duotec-compact/page-57.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page57; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 58,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9227f6cc304656ec2c7fe8b7ffdb1a7b1806fcafb09f11df75370b504d9d6943",
+          "asset": "manual-pages/baxi-duotec-compact/page-58.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page58; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 59,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "cc249cb8133be4d0c3fcf43119d4b8c0a1c2eb2459e6fc63328265e9871ead80",
+          "asset": "manual-pages/baxi-duotec-compact/page-59.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page59; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 62,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "eda30e4daac302a4b5bccec64385a3ab2282743760246b937593aa776512a2f6",
+          "asset": "manual-pages/baxi-duotec-compact/page-62.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page62; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 64,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "ed1dd1258b578fbc78e899585effa33ef4f9f078b56e3e51548c64a8be97b4bd",
+          "asset": "manual-pages/baxi-duotec-compact/page-64.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page64; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-duo-tec-compact-combi-30-47-077-69",
+      "model": "Baxi Duo-tec Compact Combi 30",
+      "gcNumber": "47-077-69",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 13,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "16fa01064a93083c725e4e77c703f5bd49b25df7a3766aec62014675870440d9",
+          "asset": "manual-pages/baxi-duotec-compact/page-13.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page13; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 14,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "6a356b8d12a1615c30c5357c3bc198cee6fc19b13bfcbfaf8804908c6dee01d3",
+          "asset": "manual-pages/baxi-duotec-compact/page-14.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page14; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 42,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9e0f1ce6f2e63cd746be8fe1a24d1cd44f7d7440b626be366cb5a7f7e26bcbba",
+          "asset": "manual-pages/baxi-duotec-compact/page-42.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page42; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 48,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "f00a501329dc6b2d39f382bc238430d55d7b2b65a6968b94ff123c813dfdf385",
+          "asset": "manual-pages/baxi-duotec-compact/page-48.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page48; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 49,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "005b15d869fcab1fa2fcc42a41e675b554e09385bdf9dc613ee811349535a66b",
+          "asset": "manual-pages/baxi-duotec-compact/page-49.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page49; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 50,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "dbbd705d2f615a5ff88c5d41b459b1e73f0349f8cdcd50079d9153b0e9b94c51",
+          "asset": "manual-pages/baxi-duotec-compact/page-50.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page50; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 51,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "263c1875a5055fd21c47be24182956b6bb52b1c23346c47fb825ddef9c109dd5",
+          "asset": "manual-pages/baxi-duotec-compact/page-51.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page51; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 52,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "06bc470f53b02a381739bd71764f6cee39921e4d1d2c48b82eebf6207faed2aa",
+          "asset": "manual-pages/baxi-duotec-compact/page-52.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page52; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 54,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "d0a88b170cc328e70bfa7e2d8396ec6f30cc69245a0a0dc496562f4440626299",
+          "asset": "manual-pages/baxi-duotec-compact/page-54.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page54; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 55,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "8d6b0bd4e2de28dcd86a5f49fdcc33ce2c1b9b95318e261ac3c926379a257992",
+          "asset": "manual-pages/baxi-duotec-compact/page-55.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page55; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 56,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9eb4573aaa1eb5d583a0330c2b19d6167a0e8144f21407eb1076380cad7232b0",
+          "asset": "manual-pages/baxi-duotec-compact/page-56.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page56; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 57,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "764e0730970ce28600a9ba7c546e85459fab95dda42598a2f1fe69a53133e446",
+          "asset": "manual-pages/baxi-duotec-compact/page-57.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page57; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 58,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9227f6cc304656ec2c7fe8b7ffdb1a7b1806fcafb09f11df75370b504d9d6943",
+          "asset": "manual-pages/baxi-duotec-compact/page-58.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page58; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 59,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "cc249cb8133be4d0c3fcf43119d4b8c0a1c2eb2459e6fc63328265e9871ead80",
+          "asset": "manual-pages/baxi-duotec-compact/page-59.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page59; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 62,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "eda30e4daac302a4b5bccec64385a3ab2282743760246b937593aa776512a2f6",
+          "asset": "manual-pages/baxi-duotec-compact/page-62.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page62; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 64,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "ed1dd1258b578fbc78e899585effa33ef4f9f078b56e3e51548c64a8be97b4bd",
+          "asset": "manual-pages/baxi-duotec-compact/page-64.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page64; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-duo-tec-compact-combi-36-47-077-70",
+      "model": "Baxi Duo-tec Compact Combi 36",
+      "gcNumber": "47-077-70",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 16,
+      "images": [
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 13,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "16fa01064a93083c725e4e77c703f5bd49b25df7a3766aec62014675870440d9",
+          "asset": "manual-pages/baxi-duotec-compact/page-13.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page13; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 14,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "6a356b8d12a1615c30c5357c3bc198cee6fc19b13bfcbfaf8804908c6dee01d3",
+          "asset": "manual-pages/baxi-duotec-compact/page-14.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page14; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 42,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9e0f1ce6f2e63cd746be8fe1a24d1cd44f7d7440b626be366cb5a7f7e26bcbba",
+          "asset": "manual-pages/baxi-duotec-compact/page-42.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page42; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 48,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "f00a501329dc6b2d39f382bc238430d55d7b2b65a6968b94ff123c813dfdf385",
+          "asset": "manual-pages/baxi-duotec-compact/page-48.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page48; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 49,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "005b15d869fcab1fa2fcc42a41e675b554e09385bdf9dc613ee811349535a66b",
+          "asset": "manual-pages/baxi-duotec-compact/page-49.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page49; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 50,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "dbbd705d2f615a5ff88c5d41b459b1e73f0349f8cdcd50079d9153b0e9b94c51",
+          "asset": "manual-pages/baxi-duotec-compact/page-50.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page50; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 51,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "263c1875a5055fd21c47be24182956b6bb52b1c23346c47fb825ddef9c109dd5",
+          "asset": "manual-pages/baxi-duotec-compact/page-51.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page51; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 52,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "06bc470f53b02a381739bd71764f6cee39921e4d1d2c48b82eebf6207faed2aa",
+          "asset": "manual-pages/baxi-duotec-compact/page-52.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page52; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 54,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "d0a88b170cc328e70bfa7e2d8396ec6f30cc69245a0a0dc496562f4440626299",
+          "asset": "manual-pages/baxi-duotec-compact/page-54.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page54; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 55,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "8d6b0bd4e2de28dcd86a5f49fdcc33ce2c1b9b95318e261ac3c926379a257992",
+          "asset": "manual-pages/baxi-duotec-compact/page-55.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page55; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 56,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9eb4573aaa1eb5d583a0330c2b19d6167a0e8144f21407eb1076380cad7232b0",
+          "asset": "manual-pages/baxi-duotec-compact/page-56.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page56; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 57,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "764e0730970ce28600a9ba7c546e85459fab95dda42598a2f1fe69a53133e446",
+          "asset": "manual-pages/baxi-duotec-compact/page-57.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page57; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 58,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "9227f6cc304656ec2c7fe8b7ffdb1a7b1806fcafb09f11df75370b504d9d6943",
+          "asset": "manual-pages/baxi-duotec-compact/page-58.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page58; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 59,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "cc249cb8133be4d0c3fcf43119d4b8c0a1c2eb2459e6fc63328265e9871ead80",
+          "asset": "manual-pages/baxi-duotec-compact/page-59.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page59; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 62,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "eda30e4daac302a4b5bccec64385a3ab2282743760246b937593aa776512a2f6",
+          "asset": "manual-pages/baxi-duotec-compact/page-62.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page62; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-duotec-compact",
+          "page": 64,
+          "sourceSHA256": "6620e4658b815f6adbc6f37a81fe8458221380c09a4467ee3b0380c36d6bd5d0",
+          "sha256": "ed1dd1258b578fbc78e899585effa33ef4f9f078b56e3e51548c64a8be97b4bd",
+          "asset": "manual-pages/baxi-duotec-compact/page-64.png",
+          "caption": "Exact Duo-tec Compact Combi7844480-01 original PDF page64; applicableNGmodel/context only, no LPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-platinum-compact-combi-25-47-077-71",
+      "model": "Baxi Platinum Compact Combi 25",
+      "gcNumber": "47-077-71",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 1,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d6884b94372c99cf7d3ed770d5dce74568bde1b6285777769afd636cd81e7cf2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-1.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page1; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 13,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2fbff71fd92242fab1267e1a66f8fbee1350c88a06b9c757d3da11a460a4d4ee",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-13.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page13; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 14,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8a980fe896801706d25636688a1d05a4b3599b90723e6f39bc9ce81e7225f1d2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-14.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page14; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 42,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "51240ce33581252a9040cf8af340d8145ce644ef6dc6eac36f3170af87923df0",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-42.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page42; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 48,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "66ede6600208885b9d48a5a24504bd2b3ad305ed586822bfdc5cf09519309519",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-48.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page48; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 49,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "dda46bd6e4bfec429bb54d726c955735e8ed90af5a2cffb8adcdc4047b1ee21c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-49.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page49; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 50,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9efa2bc6fc39724b71f3b9580d8212e69d4da4105487704d9a5ed78f296aa314",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-50.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page50; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 51,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "974ed124d2ede4d52d39d014bbab760670a74fb26c1758da8931681b3e297430",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-51.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page51; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 52,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "4cc0d967b962b08bb97a12e2ffcdbaf70d59717ba281506f49401f2d416e0729",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-52.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page52; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 53,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8687c03b905e7f6a3a56c16760bb9546e4a95dbc37ebeb5b0f45010c6ddaf476",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-53.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page53; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 54,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d542575062fdfa7fbb96f600f5b9c76d5641134df0e04c278ebaf3ed2e27806f",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-54.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page54; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 55,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b480feeca74abb315dd0cec6cf174ea0abc2d8dbbcbb5b600a7435fec7bc063d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-55.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page55; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 56,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b5fb07e41304bb0a4e3e23d7f39db7b9c4a865328362d96acb13520fff929d4c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-56.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page56; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 57,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "228ee8131cc37434586e836e27a15be3a3367f6693c04dd1061cb911001434a4",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-57.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page57; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 58,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "7fb384391df631a8d275e1c2f30aa790f22118585d66f5e828f12287b185c703",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-58.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page58; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 59,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2164501c889a7e2873e16015435ff0efcbe6b1639a4d408e05ec9fd22950ec5d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-59.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page59; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 62,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2db07d6acead1eb8af27e9fe4b278d0d9793dd418eef5c139687443cec42f914",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-62.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page62; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 64,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "50eb16fa480f62d91013f734c4b41fef7c004c005a0aec3eedd2da42058b142d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-64.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page64; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 84,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9d47e141f53ab5cb422c0d89014eea5b7a7f29857a54a35de3ff8e53a089958a",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-84.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page84; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-platinum-compact-combi-30-47-077-72",
+      "model": "Baxi Platinum Compact Combi 30",
+      "gcNumber": "47-077-72",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 1,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d6884b94372c99cf7d3ed770d5dce74568bde1b6285777769afd636cd81e7cf2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-1.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page1; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 13,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2fbff71fd92242fab1267e1a66f8fbee1350c88a06b9c757d3da11a460a4d4ee",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-13.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page13; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 14,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8a980fe896801706d25636688a1d05a4b3599b90723e6f39bc9ce81e7225f1d2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-14.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page14; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 42,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "51240ce33581252a9040cf8af340d8145ce644ef6dc6eac36f3170af87923df0",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-42.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page42; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 48,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "66ede6600208885b9d48a5a24504bd2b3ad305ed586822bfdc5cf09519309519",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-48.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page48; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 49,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "dda46bd6e4bfec429bb54d726c955735e8ed90af5a2cffb8adcdc4047b1ee21c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-49.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page49; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 50,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9efa2bc6fc39724b71f3b9580d8212e69d4da4105487704d9a5ed78f296aa314",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-50.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page50; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 51,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "974ed124d2ede4d52d39d014bbab760670a74fb26c1758da8931681b3e297430",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-51.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page51; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 52,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "4cc0d967b962b08bb97a12e2ffcdbaf70d59717ba281506f49401f2d416e0729",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-52.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page52; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 53,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8687c03b905e7f6a3a56c16760bb9546e4a95dbc37ebeb5b0f45010c6ddaf476",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-53.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page53; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 54,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d542575062fdfa7fbb96f600f5b9c76d5641134df0e04c278ebaf3ed2e27806f",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-54.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page54; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 55,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b480feeca74abb315dd0cec6cf174ea0abc2d8dbbcbb5b600a7435fec7bc063d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-55.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page55; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 56,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b5fb07e41304bb0a4e3e23d7f39db7b9c4a865328362d96acb13520fff929d4c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-56.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page56; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 57,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "228ee8131cc37434586e836e27a15be3a3367f6693c04dd1061cb911001434a4",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-57.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page57; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 58,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "7fb384391df631a8d275e1c2f30aa790f22118585d66f5e828f12287b185c703",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-58.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page58; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 59,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2164501c889a7e2873e16015435ff0efcbe6b1639a4d408e05ec9fd22950ec5d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-59.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page59; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 62,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2db07d6acead1eb8af27e9fe4b278d0d9793dd418eef5c139687443cec42f914",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-62.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page62; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 64,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "50eb16fa480f62d91013f734c4b41fef7c004c005a0aec3eedd2da42058b142d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-64.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page64; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 84,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9d47e141f53ab5cb422c0d89014eea5b7a7f29857a54a35de3ff8e53a089958a",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-84.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page84; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "baxi-baxi-platinum-compact-combi-36-47-077-73",
+      "model": "Baxi Platinum Compact Combi 36",
+      "gcNumber": "47-077-73",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 1,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d6884b94372c99cf7d3ed770d5dce74568bde1b6285777769afd636cd81e7cf2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-1.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page1; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 13,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2fbff71fd92242fab1267e1a66f8fbee1350c88a06b9c757d3da11a460a4d4ee",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-13.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page13; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 14,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8a980fe896801706d25636688a1d05a4b3599b90723e6f39bc9ce81e7225f1d2",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-14.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page14; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 42,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "51240ce33581252a9040cf8af340d8145ce644ef6dc6eac36f3170af87923df0",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-42.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page42; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 48,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "66ede6600208885b9d48a5a24504bd2b3ad305ed586822bfdc5cf09519309519",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-48.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page48; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 49,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "dda46bd6e4bfec429bb54d726c955735e8ed90af5a2cffb8adcdc4047b1ee21c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-49.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page49; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 50,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9efa2bc6fc39724b71f3b9580d8212e69d4da4105487704d9a5ed78f296aa314",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-50.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page50; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 51,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "974ed124d2ede4d52d39d014bbab760670a74fb26c1758da8931681b3e297430",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-51.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page51; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 52,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "4cc0d967b962b08bb97a12e2ffcdbaf70d59717ba281506f49401f2d416e0729",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-52.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page52; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 53,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "8687c03b905e7f6a3a56c16760bb9546e4a95dbc37ebeb5b0f45010c6ddaf476",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-53.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page53; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 54,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "d542575062fdfa7fbb96f600f5b9c76d5641134df0e04c278ebaf3ed2e27806f",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-54.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page54; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 55,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b480feeca74abb315dd0cec6cf174ea0abc2d8dbbcbb5b600a7435fec7bc063d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-55.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page55; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 56,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "b5fb07e41304bb0a4e3e23d7f39db7b9c4a865328362d96acb13520fff929d4c",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-56.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page56; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 57,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "228ee8131cc37434586e836e27a15be3a3367f6693c04dd1061cb911001434a4",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-57.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page57; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 58,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "7fb384391df631a8d275e1c2f30aa790f22118585d66f5e828f12287b185c703",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-58.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page58; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 59,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2164501c889a7e2873e16015435ff0efcbe6b1639a4d408e05ec9fd22950ec5d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-59.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page59; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 62,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "2db07d6acead1eb8af27e9fe4b278d0d9793dd418eef5c139687443cec42f914",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-62.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page62; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 64,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "50eb16fa480f62d91013f734c4b41fef7c004c005a0aec3eedd2da42058b142d",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-64.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page64; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        },
+        {
+          "documentId": "baxi-platinum-compact-7846425-01",
+          "page": 84,
+          "sourceSHA256": "e600404ac81fca004130620c675d9f91051fc70a71e7653918a1cf151f5b1e5e",
+          "sha256": "9d47e141f53ab5cb422c0d89014eea5b7a7f29857a54a35de3ff8e53a089958a",
+          "asset": "manual-pages/baxi-platinum-compact-7846425-01/page-84.png",
+          "caption": "Exact Platinum Compact7846425-01 original PDF page84; applicableNGmodel/contextonly, noLPG/othergenerationtransfer."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    }
   ],
   "liveServiceM8Connection": false,
   "customerDataIncluded": false,
@@ -75935,7 +76949,8 @@
     "Retires superseded verified downloads only after the currently active app has passed its full health check. That active pack remains the rollback while the new pack downloads, avoiding the space needed for a third full verified copy. Unknown or concurrent app contexts are skipped; AI pairing, cookies, local storage, settings, guides and backend data are unchanged.",
     "Expands 26 exact-model annual guides from 455 to 702 tasks, with 1486 total original source-page images. 26 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 26 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1699 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 114 exact-model annual guides from 2004 to 2844 tasks, with 1876 total original source-page images. 114 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 114 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1611 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Appends one exact UK Natural Gas identity without changing the 1725 existing records. Complete annual labels remain 460; the new guide is partial and retains its finite source hold. No settings, readings, repair or physical-test result is inferred. Publication requires the matching separately reviewed backend append."
+    "Appends one exact UK Natural Gas identity without changing the 1725 existing records. Complete annual labels remain 460; the new guide is partial and retains its finite source hold. No settings, readings, repair or physical-test result is inferred. Publication requires the matching separately reviewed backend append.",
+    "Expands 6 exact-model annual guides from 96 to 123 tasks, with 1915 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 6 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1720 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }

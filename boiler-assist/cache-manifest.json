@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "c611a013d05f70a6",
+  "buildId": "e4c0d6d1afcce7a3",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.04-r99-owner-838-reference",
+  "appVersion": "2026.12.04-r100-full-annual-baxi",
   "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 16556978,
-      "sha256": "22deb09f4f401cf4b1305a3a8569f66690aea605bb9689be0d5ad42fda4026cc"
+      "bytes": 16596730,
+      "sha256": "12730f86d6ddfd0a616313128bd3461c5f38cdef54e62ba9f3ac648f435572e2"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "82f299daf6e71ac0f1645165c550bbb0357fa904fc48fd5867cdf4b993320d81"
+      "sha256": "aaac18193b6e71a640c8f43e23846ee3233c61c5870f3af4bd780be4efb6bdb5"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1590234,
-      "sha256": "9b237bf8f5f5e52e9aeac6d94f9d5ebbcee91347e5c693db5496d3bb765728ef"
+      "sha256": "ce0769effc9fe776e62bebec26b0dbbff1859fb3f845ff1d3a8e1459646af677"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 4450590,
-      "sha256": "0f9c061460d4074253cfcc5e5b960d5c347b9e84250293519d9b608d0c5b9b8c"
+      "bytes": 4510284,
+      "sha256": "52ba1e7c5876fc70438a521f225447211512b139166cc322ac03b0cb2c521eb7"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 3682076,
-      "sha256": "7fe10a95065c15955dccdbe384e1c3b857342a23c7a8e1b7402b306a8f8fa2fb"
+      "bytes": 3733085,
+      "sha256": "5bf5fcd95830e2323bc7bd46f802cb42e1bd61b719b5879826c14ac11ed01e21"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -11884,7 +11884,182 @@
       "url": "./manual-pages/vaillant-ecotec-plus-0020209591-01-20150904/page-66.png",
       "bytes": 217371,
       "sha256": "4ea20555fe86e87e941c21e1f2011f9e7131322d0f82d1883db10503f234fa6f"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-13.png",
+      "bytes": 112688,
+      "sha256": "16fa01064a93083c725e4e77c703f5bd49b25df7a3766aec62014675870440d9"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-14.png",
+      "bytes": 145164,
+      "sha256": "6a356b8d12a1615c30c5357c3bc198cee6fc19b13bfcbfaf8804908c6dee01d3"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-42.png",
+      "bytes": 155498,
+      "sha256": "9e0f1ce6f2e63cd746be8fe1a24d1cd44f7d7440b626be366cb5a7f7e26bcbba"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-48.png",
+      "bytes": 100685,
+      "sha256": "f00a501329dc6b2d39f382bc238430d55d7b2b65a6968b94ff123c813dfdf385"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-49.png",
+      "bytes": 94946,
+      "sha256": "005b15d869fcab1fa2fcc42a41e675b554e09385bdf9dc613ee811349535a66b"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-50.png",
+      "bytes": 134850,
+      "sha256": "dbbd705d2f615a5ff88c5d41b459b1e73f0349f8cdcd50079d9153b0e9b94c51"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-51.png",
+      "bytes": 115726,
+      "sha256": "263c1875a5055fd21c47be24182956b6bb52b1c23346c47fb825ddef9c109dd5"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-52.png",
+      "bytes": 86226,
+      "sha256": "06bc470f53b02a381739bd71764f6cee39921e4d1d2c48b82eebf6207faed2aa"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-54.png",
+      "bytes": 115655,
+      "sha256": "d0a88b170cc328e70bfa7e2d8396ec6f30cc69245a0a0dc496562f4440626299"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-55.png",
+      "bytes": 113121,
+      "sha256": "8d6b0bd4e2de28dcd86a5f49fdcc33ce2c1b9b95318e261ac3c926379a257992"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-56.png",
+      "bytes": 134044,
+      "sha256": "9eb4573aaa1eb5d583a0330c2b19d6167a0e8144f21407eb1076380cad7232b0"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-57.png",
+      "bytes": 170977,
+      "sha256": "764e0730970ce28600a9ba7c546e85459fab95dda42598a2f1fe69a53133e446"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-58.png",
+      "bytes": 149578,
+      "sha256": "9227f6cc304656ec2c7fe8b7ffdb1a7b1806fcafb09f11df75370b504d9d6943"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-59.png",
+      "bytes": 125695,
+      "sha256": "cc249cb8133be4d0c3fcf43119d4b8c0a1c2eb2459e6fc63328265e9871ead80"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-62.png",
+      "bytes": 129669,
+      "sha256": "eda30e4daac302a4b5bccec64385a3ab2282743760246b937593aa776512a2f6"
+    },
+    {
+      "url": "./manual-pages/baxi-duotec-compact/page-64.png",
+      "bytes": 204702,
+      "sha256": "ed1dd1258b578fbc78e899585effa33ef4f9f078b56e3e51548c64a8be97b4bd"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-1.png",
+      "bytes": 131195,
+      "sha256": "d6884b94372c99cf7d3ed770d5dce74568bde1b6285777769afd636cd81e7cf2"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-13.png",
+      "bytes": 175232,
+      "sha256": "2fbff71fd92242fab1267e1a66f8fbee1350c88a06b9c757d3da11a460a4d4ee"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-14.png",
+      "bytes": 226216,
+      "sha256": "8a980fe896801706d25636688a1d05a4b3599b90723e6f39bc9ce81e7225f1d2"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-42.png",
+      "bytes": 389042,
+      "sha256": "51240ce33581252a9040cf8af340d8145ce644ef6dc6eac36f3170af87923df0"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-48.png",
+      "bytes": 169122,
+      "sha256": "66ede6600208885b9d48a5a24504bd2b3ad305ed586822bfdc5cf09519309519"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-49.png",
+      "bytes": 160886,
+      "sha256": "dda46bd6e4bfec429bb54d726c955735e8ed90af5a2cffb8adcdc4047b1ee21c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-50.png",
+      "bytes": 231272,
+      "sha256": "9efa2bc6fc39724b71f3b9580d8212e69d4da4105487704d9a5ed78f296aa314"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-51.png",
+      "bytes": 191495,
+      "sha256": "974ed124d2ede4d52d39d014bbab760670a74fb26c1758da8931681b3e297430"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-52.png",
+      "bytes": 137561,
+      "sha256": "4cc0d967b962b08bb97a12e2ffcdbaf70d59717ba281506f49401f2d416e0729"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-53.png",
+      "bytes": 404332,
+      "sha256": "8687c03b905e7f6a3a56c16760bb9546e4a95dbc37ebeb5b0f45010c6ddaf476"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-54.png",
+      "bytes": 205686,
+      "sha256": "d542575062fdfa7fbb96f600f5b9c76d5641134df0e04c278ebaf3ed2e27806f"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-55.png",
+      "bytes": 196904,
+      "sha256": "b480feeca74abb315dd0cec6cf174ea0abc2d8dbbcbb5b600a7435fec7bc063d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-56.png",
+      "bytes": 230106,
+      "sha256": "b5fb07e41304bb0a4e3e23d7f39db7b9c4a865328362d96acb13520fff929d4c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-57.png",
+      "bytes": 295525,
+      "sha256": "228ee8131cc37434586e836e27a15be3a3367f6693c04dd1061cb911001434a4"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-58.png",
+      "bytes": 259267,
+      "sha256": "7fb384391df631a8d275e1c2f30aa790f22118585d66f5e828f12287b185c703"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-59.png",
+      "bytes": 212476,
+      "sha256": "2164501c889a7e2873e16015435ff0efcbe6b1639a4d408e05ec9fd22950ec5d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-62.png",
+      "bytes": 222868,
+      "sha256": "2db07d6acead1eb8af27e9fe4b278d0d9793dd418eef5c139687443cec42f914"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-64.png",
+      "bytes": 534826,
+      "sha256": "50eb16fa480f62d91013f734c4b41fef7c004c005a0aec3eedd2da42058b142d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-compact-7846425-01/page-84.png",
+      "bytes": 141371,
+      "sha256": "9d47e141f53ab5cb422c0d89014eea5b7a7f29857a54a35de3ff8e53a089958a"
     }
   ],
-  "totalBytes": 905032248
+  "totalBytes": 911787309
 }
