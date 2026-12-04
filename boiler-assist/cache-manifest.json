@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "fde8e8475a91da6c",
+  "buildId": "229c91a85fa2203b",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.03-r97-full-annual-gas",
+  "appVersion": "2026.12.04-r98-full-annual-gas",
   "workerTemplateSHA256": "c80ba569f1f5870559855e6d956c6cfb1c1c4e614ea1f29668b3ac2ef71d5080",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 15771593,
-      "sha256": "b8e073a70b844d44db534ab77164cf4b0d6491e0b45d0abd8e13444451f6f162"
+      "bytes": 16552953,
+      "sha256": "e911aa2b5e44d361e3afe492db1e428e24cb269c8326a81ccd8168f1cef7cb7d"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "d07a569badb216d4a26fff338ac6cc9503e56d2d225ab9b144d22dbc504e86f8"
+      "sha256": "1e3d1ff0aa7be14a8b2522017225be6d89d3acb2ec79847cbacc0ba63a244356"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1588919,
-      "sha256": "692c509a65c4690011e602f26165a9ffca1b74259e5d255a43ec4e99af926b9d"
+      "sha256": "d806ee30ced9101b69a6a6ba8f385d49878f23e46f1e37b553f88ca2d9be657c"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 3415045,
-      "sha256": "d80da092d7659df985f800c2de3eb2aeef8c3b3d35fad1fd4fa000fac88ed984"
+      "bytes": 4449899,
+      "sha256": "d99fc603fcb719373ce2771a9d994e874830e9f5f0f4ce26775e5c6ae960f709"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 2765857,
-      "sha256": "b6f91d0898c7a29c7e090a2b00d892d7ee0c358b3dd111ca91089573edcd08ad"
+      "bytes": 3679380,
+      "sha256": "f543f6a28657b1104f340ed219c3184a33b753faaaa278d1d1054967dc3fc76e"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -9914,7 +9914,1957 @@
       "url": "./manual-pages/henrad-wh-lx-153956-a0/page-29.png",
       "bytes": 433418,
       "sha256": "b87258a1b4f032ee03e235d87df58c0c7b17f139d33c7bb9320a22a10df2944a"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-3.png",
+      "bytes": 309493,
+      "sha256": "bd8510b81b52720b0d3d07ff8858ec60d6278aaa9269fe5bf33bef17c8a3dbd4"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-8.png",
+      "bytes": 440513,
+      "sha256": "5092edebbcc5da536626408e84a9352e2edd46648526648e2914845291a8bcd6"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-27.png",
+      "bytes": 341606,
+      "sha256": "5ad795c5fb3c49015be3c94d330bf3ca510031e93d699f539de9dd6faaf48981"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-28.png",
+      "bytes": 313332,
+      "sha256": "3c8d40f7431cedbca458cd31c2ea2c59a42a663617075ae5ed80ec39a25a1e6f"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-29.png",
+      "bytes": 305988,
+      "sha256": "6bdf63b3cd7a2723d4d4880b13e812f08974183b617e71b2c60da62edc66c61c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-30.png",
+      "bytes": 361007,
+      "sha256": "a1c676a2e5142a6de99241eeaee2c7e17670a690273fa572fee8c486308df9e6"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-31.png",
+      "bytes": 392473,
+      "sha256": "863bbe06b41259fc4b68195dcc4f51b56e547f3e61b5b4c1b2a0c3c9d38339de"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-32.png",
+      "bytes": 273190,
+      "sha256": "e14bbb9ceb550fa37b16f31e5cafa5b2dcf1bc9b3553dd2ed2b0d5382ef6fb52"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-33.png",
+      "bytes": 301133,
+      "sha256": "5401ed3a666d60e2da14188b27a1cdf0ad8d0b0ad013ef0f93d02c075e651191"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-34.png",
+      "bytes": 331043,
+      "sha256": "8c7c7f59ade002b9cd542dfd3e23bfa92324f701bea9f7ea5771e91cc9485d1c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-35.png",
+      "bytes": 319067,
+      "sha256": "a49bf6aefc0429b8a0d947b1a4fe6a9217f1bb91828ee839c6f013f6e5bce7c8"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-36.png",
+      "bytes": 283581,
+      "sha256": "13ed20e49f7b4708c29ab66742245cd7160f7d26563e42d72dd8b72d5df8454c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-37.png",
+      "bytes": 342500,
+      "sha256": "368e5ead0d60305e76c908214f5e33e8019fb3f3549507c207e244cae942e11c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-38.png",
+      "bytes": 319381,
+      "sha256": "1e79cad57c4c9f27850d102b23def91d70d942043ef930ea60e03cdc9c361e01"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-39.png",
+      "bytes": 197510,
+      "sha256": "7b0030caec7369d229c709ce5954c78900375b8b49a50d7d40d6f877019317d2"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-ff-153419-a0/page-43.png",
+      "bytes": 192991,
+      "sha256": "e1f42e26c349379bc099884eb8d1a1633cb04f341299d31e5860906c0ea3619a"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-3.png",
+      "bytes": 336255,
+      "sha256": "f092d5f674e7e1bf78b6044e3795e6200f45a65bdb8aa8425ed1c8f6d51bb2a5"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-4.png",
+      "bytes": 322793,
+      "sha256": "5b0119ee4ffc1896750e48388235206148000ed0a23fa53e0e1bbc540779cecb"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-8.png",
+      "bytes": 518402,
+      "sha256": "6da9195b68909ee01e6058f8e6ce6c61882c0cc9481fc7f5fa678e71b6ea66e4"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-27.png",
+      "bytes": 412690,
+      "sha256": "c3f98ea3e79c1a8dc1a51b0026e9b68b6347f270209966425fd796f3c3716e3a"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-28.png",
+      "bytes": 331710,
+      "sha256": "294c767dd96c54abbd96cb4d56631d8a17bcdcb65927c9cf0a8fad668eb512ad"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-29.png",
+      "bytes": 320849,
+      "sha256": "8db8703695b57d67ae4e6dd0ed4ffdec7ea9585eaf101ea2c4f4c16e23cc470b"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-30.png",
+      "bytes": 376228,
+      "sha256": "6efc74063cca16f416edb1f5c845a91c487ec73a6f664bdc6e1e5ddd888c73ea"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-31.png",
+      "bytes": 405035,
+      "sha256": "7270bfabb08f2296f91972e5054b5535e6c5249175664df64c413ebd02694172"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-32.png",
+      "bytes": 278068,
+      "sha256": "565793270678bd185f4b5f36433124977d5ae8823b6bcf94c2d6018b8fcffdfd"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-super-100-125-ff-153420-a0/page-35.png",
+      "bytes": 389118,
+      "sha256": "0b15be718500598a7f3531ae096c99084ad34498da093433adc8d8ea55f8e2f1"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-2.png",
+      "bytes": 371129,
+      "sha256": "7ff74ed79e47f559e958e001160b84c32a9bcb4b8165d7c08ad2ebeb0d906990"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-3.png",
+      "bytes": 458387,
+      "sha256": "9ff838faa23497b49283313db16e304f736a6eefbdd0589d5da92aae3c4be82c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-6.png",
+      "bytes": 655307,
+      "sha256": "bc27d240c9f4989644ae9d35c96d132bfe665e93be0875e450721012f0e32db9"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-7.png",
+      "bytes": 629547,
+      "sha256": "416602f79365df4c877d0b8d7c895809c7a2d706df40dec4ff42bd225390e53c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-26.png",
+      "bytes": 263980,
+      "sha256": "2ca50c9b15a495b76829224e725497d503f552ffc628374211167d083410db86"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-27.png",
+      "bytes": 230531,
+      "sha256": "aade87b1830adb2c11975eb2d0ef4d7f8165ea2410bb8208a7ce7864620eda6d"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-28.png",
+      "bytes": 234349,
+      "sha256": "b33c1da800b27b9ee118e93795a2aa31460be566162fcee7522a71e47353cc26"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-29.png",
+      "bytes": 265804,
+      "sha256": "21a0df532d1e023c0a12248377698e78dcd04e51d70a8ced6cdefacf6765afe6"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-30.png",
+      "bytes": 291976,
+      "sha256": "d40b8bd8300196619c7fc49ad7f5cd3bfb372c0a52c15d046a51ad4a9abc806b"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-31.png",
+      "bytes": 205355,
+      "sha256": "06f207c9bd4f313e379bf121b6913563b9faa998d7c2379126c67f0c517292a0"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-34.png",
+      "bytes": 411541,
+      "sha256": "465aa6eb6f3d90c4e408ca24e26646d1f82292e77d71ede117b2d1111ab1fcf9"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4-200939-a02/page-36.png",
+      "bytes": 442518,
+      "sha256": "270d9bd99e5857c6856bb438c96d8e5b524565e73fab6e5e40e8e88bff27a427"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-2.png",
+      "bytes": 354761,
+      "sha256": "440041e97b0012111b51e838ffacbd3a221fc3f2d56513848f2e8cf11c3f12cb"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-3.png",
+      "bytes": 447589,
+      "sha256": "2ebe220c4bd4062c2f08940ad86f0b67f5f48f5561409819b52f9be682182d64"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-7.png",
+      "bytes": 686152,
+      "sha256": "0fafaf6f7b76e27d20e2474a2712102aeb2f7120c46857a5030bf643fd4a619b"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-26.png",
+      "bytes": 463079,
+      "sha256": "048e4dd7e71abb41efa3d239ffe2f188f520b4fd0f480d9fc14ef3e7da7dc17c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-27.png",
+      "bytes": 229711,
+      "sha256": "7de117a6f14a28ea97d15b757b0bfe8403c599842604254f1ab136d2999985d5"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-28.png",
+      "bytes": 237735,
+      "sha256": "6e2db05560483f7bbd89fdd425d6a77033e6dd6a04e3662822446d99f3e56adb"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-29.png",
+      "bytes": 269330,
+      "sha256": "ee0fbda8cf13550522f34f0433e03437bdf946186bff43af2a9d79d47d51e004"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-30.png",
+      "bytes": 292044,
+      "sha256": "352f4e6b74f758efec66fe18c66da2a1775b722b393665fbd6ff32625497659c"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-31.png",
+      "bytes": 201345,
+      "sha256": "0c819ba8d0808edbe9cded486ae5c0b00fed1e95c98ed3027b57180decbbb490"
+    },
+    {
+      "url": "./manual-pages/ideal-mexico-ff4100-4125-200940-a02/page-34.png",
+      "bytes": 414363,
+      "sha256": "80b80edefed7dcb40f680329c24197b5f071b21b40799fb4af2ba80e2a223be0"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-3.png",
+      "bytes": 254131,
+      "sha256": "952eb651dcadfe6fedee9cfd989f532fa1f9672bdc62c46c8157b73c7d57b386"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-4.png",
+      "bytes": 250361,
+      "sha256": "f8114bf9e29fc95259b3cec6ff64c8c5522df4cb2618afccf3158df7fe44886c"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-5.png",
+      "bytes": 443409,
+      "sha256": "1611c9b059a8ca1ee17225fb2d2ba84490b849b02f785f2b774dcfbe7754f56f"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-7.png",
+      "bytes": 496381,
+      "sha256": "b4fc874119baa9cb3426cf035db4cd73e50ac9fd0a3a7e9b37bdbd5141c730a8"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-8.png",
+      "bytes": 526857,
+      "sha256": "1092bde5d5d139089b69c8120adf879f815c0fc04956dba1fd5ee1b9d54c08dc"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-17.png",
+      "bytes": 400237,
+      "sha256": "75f0bc9509548f6b9c20bdb80e1f11cb519fbe9cf7ec71dc7e90684d3032135d"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-18.png",
+      "bytes": 438095,
+      "sha256": "617f35d20ef4551b6f09086f1c7bedd8abcdd5ad28cc20f4120960f70ab64e4b"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-19.png",
+      "bytes": 398660,
+      "sha256": "66d78483f723fa5354f118fce8aecbb8c1d35599f9204a625e58096eae40f1b0"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-20.png",
+      "bytes": 430793,
+      "sha256": "4423ad26509a0179b92a2aa3af8c3d971acb64ab55224623c162c7bb4aaba39c"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-21.png",
+      "bytes": 295727,
+      "sha256": "abd8aa44bb479ca6e8c15731da7909e2fe87b00fc03068e3fb3ab10ddbe38af8"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-22.png",
+      "bytes": 434911,
+      "sha256": "19b7110a5b10ed25882c918a8e76dd52fa7a3581f1f441f6cf19e770c37a379b"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-26.png",
+      "bytes": 313692,
+      "sha256": "16fc2bac4b58a5f8a760f4451c76c8cb2be186b17d95e1db55d316c8562ee1fb"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-lxrs-rs-111499-a0/page-27.png",
+      "bytes": 265762,
+      "sha256": "d958b2f1b69ddb764907dc84d4388cd4add983da3561f24f5c73b1e3317f789a"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-4.png",
+      "bytes": 269500,
+      "sha256": "beee503c2d975b466790c600dd633c2e778f8ca202ea2f3770e2a61d8dba3ae4"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-5.png",
+      "bytes": 388814,
+      "sha256": "1af45fde1141f1a50e65e35b5158194fe954819fc6388a0ed7ed8231a0d86e98"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-7.png",
+      "bytes": 367190,
+      "sha256": "198d411931f0c9f4de2cefcf128fe3167453d22d7846d51d8fe457c61f0a7a82"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-8.png",
+      "bytes": 678176,
+      "sha256": "91aa3c7a2eed94c22abea762b1430ab3e3c2e97567792b18fd9a5ebd427a4f62"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-9.png",
+      "bytes": 669564,
+      "sha256": "9f874e69b62457c3358744201eabba41b64bbe90cd45f4b7572681cd7fd35550"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-27.png",
+      "bytes": 391082,
+      "sha256": "2205d7e80caeec41acaec3671650fe1c96899785a8c44cbcb26369ea39fbdb8e"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-28.png",
+      "bytes": 328159,
+      "sha256": "e86a6675c4bd5e9551a3765ea4f4b6fd7597ea72a9fe2579bcb7555ff6eb72c2"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-29.png",
+      "bytes": 335337,
+      "sha256": "5f34b1c0f344dd081c19e625fdd94fac750ef3c084dc89b38d63cc325ca5a0df"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-30.png",
+      "bytes": 320786,
+      "sha256": "aeecffef4ef3802fc5079e8dcd351cece02830a284c371579d4b334e84c0421c"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-31.png",
+      "bytes": 266876,
+      "sha256": "c2c58c0638cdef69eefd4122493129c8f9743a897e480804f9dafd7f1090612f"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-33.png",
+      "bytes": 227449,
+      "sha256": "fccb001d7b34c3c0d9035e3c0e12a758114c81df599f445856c237edf999aca8"
+    },
+    {
+      "url": "./manual-pages/ideal-optia-ff-200776-a04-200504/page-34.png",
+      "bytes": 269863,
+      "sha256": "cc950886d2f687bdc9e39644bba8c84393166ae9b1ff7f6b1b532889eab3b5b3"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-4.png",
+      "bytes": 468203,
+      "sha256": "2d7500f0b6afd6671a54f884ab78177edbbc7744c3df4e07940bbef6f93f4c08"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-5.png",
+      "bytes": 224412,
+      "sha256": "4dcd02c29252a88263e7fbd39718599dda3055713eb1e9398f5a27f8142dae47"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-7.png",
+      "bytes": 667338,
+      "sha256": "a5be8d743bf1d58ff3367b9f3a1425f3bb0fd8ebf43002468f8ba7b31daa275f"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-15.png",
+      "bytes": 269922,
+      "sha256": "fd8d01f691961a8bb2bd45bc199f2fdefb993cfefbaabf9c5a72effa16c69948"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-32.png",
+      "bytes": 283687,
+      "sha256": "122817a0518795784b5e51a2ea68e530487fd85cec005d9614c1695a91b3cc6a"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-33.png",
+      "bytes": 382180,
+      "sha256": "36c8a8d24d52da13dfd50cc242a85eb5b0da9d94fbc2ebd87961f425866ef4d5"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-34.png",
+      "bytes": 305206,
+      "sha256": "3905c57dbc0c69b2057e533cc07270dd13f5a3badbf4d7aa73201407cf575c20"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-35.png",
+      "bytes": 232424,
+      "sha256": "5cc46967d0d01c071567d7e653db1ada38a8c86e00c933263b106e2035a67b7e"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-36.png",
+      "bytes": 261558,
+      "sha256": "1bb93c71e84f3c3ef12e0a374e81a9d24294ff3133edae420bca74f4b11f9a1c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-37.png",
+      "bytes": 431209,
+      "sha256": "93ed596a80451672d9a85ca3bc0c595530a710cdcee8b20c18eb72400dda3821"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-38.png",
+      "bytes": 492776,
+      "sha256": "0dd92f27acb52a988364f9d354e8252a3a92390b2f4171a854aae8475cb11130"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-39.png",
+      "bytes": 383854,
+      "sha256": "710005a630dc6bfd4755b3ce79164b40ced2dc2daebaab3e5513faef314b23d0"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-40.png",
+      "bytes": 411016,
+      "sha256": "72a2d1ef606f044ac5b2820f5b42bef7456eca4d325c716f4054c62b8d704e74"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-41.png",
+      "bytes": 348264,
+      "sha256": "7b440e68c3c0937abaf0eb463e9d0d466ea8d29026810349deab3dd3eab12034"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-42.png",
+      "bytes": 300289,
+      "sha256": "bb3a1503adecbe521ab14453bcd1c208c973f273fcad64e1bc4130ad197dd4dc"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-43.png",
+      "bytes": 353568,
+      "sha256": "b2d2f6743f1dc54f89270809a9e9d4fb0872f4189865d98db3e15348b78d1146"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pf-244096-issue4/page-44.png",
+      "bytes": 430007,
+      "sha256": "730b6a82a6fd9bd958a0dfca6d5b34829dabf8e34ae6fe1b14db447c86508ffa"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-4.png",
+      "bytes": 333877,
+      "sha256": "25588f33274c67ab955c32c0d571759e3e12f45a9cb18b60aab20959d9f66d6c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-5.png",
+      "bytes": 150083,
+      "sha256": "38575a8ea77bf59f353a15d2f2da70aa9a28ca9dc1f3fd6c1cbe3e949c00a518"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-7.png",
+      "bytes": 379488,
+      "sha256": "909948957d688c0d264e6dcd692524cec60589a4ee29ac4fdfff98bb48c781ef"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-31.png",
+      "bytes": 208832,
+      "sha256": "929d8390d8713feea1a941e19e3f1e11452f8911161d03f4cf0daaa6522388b9"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-32.png",
+      "bytes": 224134,
+      "sha256": "123504ed1949df7b11afd96c86f70e49c1a72e20b09c4807636346596783046a"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-34.png",
+      "bytes": 197427,
+      "sha256": "f3dc0da15d5dfcc00c553620acd7cbedcd2f4252b28bdb317800d6e8124f0d75"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-35.png",
+      "bytes": 182263,
+      "sha256": "17e8f1284c0f4b4c7a04dff594f8f70713ed71d745577a16dd69e8e446f77434"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-36.png",
+      "bytes": 293347,
+      "sha256": "80077225e897cb9a3cbc427990ad648eca0e688b53c236d2a4d4c6aae205b69b"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-37.png",
+      "bytes": 246611,
+      "sha256": "6ea5e569368cefd404ab79e2c645e676687f59c08007f2518c7b4a570cd8477f"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-39.png",
+      "bytes": 273327,
+      "sha256": "888e0e44f609988be0621638019e725ee7fe3fda6d9b6b10950ab77d19aef07a"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-40.png",
+      "bytes": 231800,
+      "sha256": "35f62fb6f486356d40fec96ff2d194104674b1d1b3f948b2ecfc1c43efcf02a2"
+    },
+    {
+      "url": "./manual-pages/baxi-solo2-pf-230988-22/page-42.png",
+      "bytes": 500952,
+      "sha256": "bb693d8c9a0baf1b81c049dfeca03fb3f4b45991737141f6ce5c37de0cd939a5"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-3.png",
+      "bytes": 380555,
+      "sha256": "f9055c2cd3cd74018e58400ca4a9eded2f17e17e88ab0551fd7dc60e65f45f96"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-12.png",
+      "bytes": 216617,
+      "sha256": "3445ce80d13b6096250d772ce38dc4861906b0a1729d9ca19f8f4d02a00b2d67"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-27.png",
+      "bytes": 601401,
+      "sha256": "06fb92aa440fd0ffc0c0339d1e9f8e17e9eef157193e0bb1077099d995a06acb"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-28.png",
+      "bytes": 252205,
+      "sha256": "4ad2cdb36574e1b85d5a2a51b62358767e491ed3c11c968f5218076783a9d73c"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-29.png",
+      "bytes": 546822,
+      "sha256": "d212dd618f6b12ea08c61746b7185aa360cc35fcba488c6000a2debac779dbf8"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-30.png",
+      "bytes": 553315,
+      "sha256": "55b294747c2771567aa0791f907d6d1eda1704f94b71999abc8dc1b29987ae80"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-31.png",
+      "bytes": 297138,
+      "sha256": "22b9a19b58995df5f7994f012a75bc39f25502c29500a8de222f122858762f17"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-32.png",
+      "bytes": 293987,
+      "sha256": "61b362e2ed271bfe228b055c020e998e57ed1450c7aa07e4f992d1e5c08d2f4e"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-33.png",
+      "bytes": 482392,
+      "sha256": "6a5d6f22c99e36562eb1da03639cde8f29d1c15df2f8cec55b5e2fbff1255c83"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-34.png",
+      "bytes": 425575,
+      "sha256": "672127a529221fe2db599225a3c5266d4e978596612724b23c911dae3143a15a"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-37.png",
+      "bytes": 504949,
+      "sha256": "c65cd6e3e17d3f7f4cb1260587b532196683e018900f6d1caa049b79adf302ac"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-45.png",
+      "bytes": 280693,
+      "sha256": "4a5e403baf958ce85268c53196ae7bdb50351ea4ba377438208feb187c16fd0b"
+    },
+    {
+      "url": "./manual-pages/ideal-minimiser-111813-a05-199702/page-46.png",
+      "bytes": 206231,
+      "sha256": "acf14ac006b7bd9aa834c98c717f0f7dc4309b6489e8a2ade45841a9176d75de"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-4.png",
+      "bytes": 342764,
+      "sha256": "0161c565f34d7ec8edf430f1ec682e743bc32d1563a0b6fb2c240a37b6110054"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-5.png",
+      "bytes": 128281,
+      "sha256": "96263dfa41ed87577de8bda023f057ef0fb13615777043b1c4f5f93b40d18fee"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-7.png",
+      "bytes": 395093,
+      "sha256": "8a235049897acb4352c8211c4d5e6262ff3cfb4baf25bc73e5f229cb445be400"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-32.png",
+      "bytes": 226922,
+      "sha256": "5dd2f1b5af329aa4ae454d9ac4c057f5a9a0fa0834001d476064a84321ed4e24"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-33.png",
+      "bytes": 269934,
+      "sha256": "5ea0f9dd810c55b21d6c9d70d1aaf8f43847928b45f7e22b26ab977c77dc190d"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-35.png",
+      "bytes": 144086,
+      "sha256": "fdc751d8b3ccd018d6681fb3bb70ea96bb5f6d02cc941a4d444c5e9ccfb67411"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-36.png",
+      "bytes": 236789,
+      "sha256": "b1f784ee8d43a70afa2353e1e8192b1b446b9db776722637ed46a1d4bf2dbc03"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-37.png",
+      "bytes": 399376,
+      "sha256": "a7caee725e8ee466a02fe591d1b5abaf73ccebf018c696a8c2c707245a9f6722"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-38.png",
+      "bytes": 346421,
+      "sha256": "4e6e02e37b45cbbc4976ab7c1d441051654338b3c2b067595e7ea0403dc99cef"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-40.png",
+      "bytes": 356539,
+      "sha256": "f3b2828be7bf634a0067d8a969e0a01ea5a3cb907feaefdc546c93c011e2665c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-41.png",
+      "bytes": 308626,
+      "sha256": "628b8a8a63b65ba9a84fef1db881fb425711cffd024d647669f20b0b7c2d2ac1"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-5106276-1/page-42.png",
+      "bytes": 210323,
+      "sha256": "823ea9dd4a7f05ceb4f5b9d8d2907e700952d97c58ad4ca376d15952d65fa67c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-4.png",
+      "bytes": 380447,
+      "sha256": "bbb670be97daf4544f7de417a54a33c577923fe19d9fbc4853b700a28d35497f"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-6.png",
+      "bytes": 118833,
+      "sha256": "130ef7e8e26e767b7cf24f2c7951d726e1247ffb7fa2456949213a1895aebb07"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-8.png",
+      "bytes": 373742,
+      "sha256": "800ec1133a07d63a25c967aa70c905e099c17997ed0db03a22b7e41cb1e93d62"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-32.png",
+      "bytes": 311895,
+      "sha256": "e2dd1c6d80938b8acb2450b083f3925ac40e2c1df0f2b70a1260e2a8679fb889"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-33.png",
+      "bytes": 305254,
+      "sha256": "ef8c226954ec42d523b0f53ca471908736827ad95f0887b110239b1664aa8357"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-35.png",
+      "bytes": 119701,
+      "sha256": "794237fd22f53d3a02097223aa168aa623eeddfdcd16b6519f11b85e25c91be7"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-36.png",
+      "bytes": 265673,
+      "sha256": "d923300c06f1cca3296bbd1385daf6239cb604f77f6b410460920e67567fc8f1"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-37.png",
+      "bytes": 379591,
+      "sha256": "5b6c2b9e7ae49434ab97402706bd7808b5f1f2c656aa4a5640b8318ea369b017"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-38.png",
+      "bytes": 375342,
+      "sha256": "c1f02dc3a0e607d02408d3f913cbb7aecb2d553e698ba0db2e67d1a9fb41689f"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-40.png",
+      "bytes": 343787,
+      "sha256": "6703eeaafdcb81569be74b3469b6b3d247222ee6e7bc88cee3f2663291c31330"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-41.png",
+      "bytes": 359512,
+      "sha256": "98859fcff516f2dca0eff6a0a6171ad1c5f72d37d59a46ed1b7ec8465aa6e5dd"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-43.png",
+      "bytes": 205338,
+      "sha256": "1f6da24ca9203aa71b56ccd8d9c7afce7ce705808c0b644fc056de483b3e2d4e"
+    },
+    {
+      "url": "./manual-pages/baxi-solo3-pfl-system-5106278-1/page-45.png",
+      "bytes": 215028,
+      "sha256": "41a7c1897f40ab273d9288814221530df5238e2036836bcab5238ce6dc21b717"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-3.png",
+      "bytes": 219615,
+      "sha256": "94b99b728d7ad60e5d19b52ad165f3d38a77d6d762c3d8209e87d76183d14c2d"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-8.png",
+      "bytes": 416473,
+      "sha256": "d17e4afa477be0168e5746578c14efe07ed0cb68eddd271d6f9b77bad3e51fdc"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-14.png",
+      "bytes": 207830,
+      "sha256": "308d8a4ec803ff78a354c7f7c038a1c3d0da0334d7381b0f28d94a922af17a05"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-15.png",
+      "bytes": 225473,
+      "sha256": "d21eb3c286824ac4ac93e0b6deb4cd22b116448cd7fc643589c32c7a738ab4c2"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-18.png",
+      "bytes": 229094,
+      "sha256": "a9c23f740e26771a0782f1f8c557483c38ffdc2bb4c86cf2764d8fc615706a94"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-21.png",
+      "bytes": 210775,
+      "sha256": "846b95aa8f6bf32fa90774a3bcb296b1fcf72b0e71db1d650d142898e17729c3"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-28.png",
+      "bytes": 421856,
+      "sha256": "b86df8de0f087333802392e1693b86505aaf5ff8dcbb905c8889584cc0cfe541"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-29.png",
+      "bytes": 520271,
+      "sha256": "3c93ad28492fb30f88ee6b925c7a0f38b31409b63747d58ba5f92e4a394381fb"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-30.png",
+      "bytes": 390799,
+      "sha256": "95cdd08293595c5773cf7d73e84419827e179875858f0ef4c520d9716e9933b2"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-31.png",
+      "bytes": 503456,
+      "sha256": "781d4fba12058b3bfaefa2ed4015389382a2a79c3dc97dd180917ce0475b678b"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-32.png",
+      "bytes": 482132,
+      "sha256": "d5358c94fcfe16a035a942e4803b58fdac1d50769eb1a002befca763d4f0aba1"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-33.png",
+      "bytes": 356786,
+      "sha256": "756d6338fe35d99b225a0cfadd805c8a5991e6dd4b087768c9b2ac46c726ebbd"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-34.png",
+      "bytes": 436652,
+      "sha256": "fc2975e22947590b80b6c6212a54dbb7fd15c5a150ea98a2ba9633e55eb9cfc7"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-35.png",
+      "bytes": 418353,
+      "sha256": "f11171327a22cace6644f58bd1e880febe47bb5e3670858f03bb3f553103f5e6"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-37.png",
+      "bytes": 302336,
+      "sha256": "6e6ac02cb33b8a70c4c5b60c7f2c2c135b69df45f25028b67b12101ea2f9c728"
+    },
+    {
+      "url": "./manual-pages/henrad-se-153960-a0-service/page-40.png",
+      "bytes": 429579,
+      "sha256": "38bebfe502104e2c2e52f78246f5b649e73e07977f9915300cc350f58412a4df"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-8.png",
+      "bytes": 319272,
+      "sha256": "42a7065cf0ec58f7c066256265523956d04d86c2b28cda29c15725e673be8e8e"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-12.png",
+      "bytes": 537165,
+      "sha256": "45049c3b1bbb6c8ed64d9b06953c20e4c62d52bb02b0011c1723a077af41dcc0"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-39.png",
+      "bytes": 293407,
+      "sha256": "83f120d62d692c344053a24cd18d8fecb281ebcaec55b0b5a01822bb636799af"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-40.png",
+      "bytes": 398059,
+      "sha256": "ec52d242720f9d2039f3a2d834c9ce5a270d126fbeb50e24bf9908fa68e7e734"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-41.png",
+      "bytes": 274923,
+      "sha256": "06862ee403b82ff0e57c5bd2250ebd768eea24c679e043793d687ef74f6be51a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-42.png",
+      "bytes": 286757,
+      "sha256": "bde73c8d0fc814f1ca7138e6f7e73d0e2d81c9e9161c9a54b313d658d71bebbe"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-43.png",
+      "bytes": 501199,
+      "sha256": "04698fcc6fd719ebfa77526a32520e43e9c121373c189ae3bf24a44b73d6b494"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-44.png",
+      "bytes": 593345,
+      "sha256": "c9b7e4482ff943cb9a77e115587f18d6153fa81da85b1eace8568412ffd1ff4b"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-45.png",
+      "bytes": 544805,
+      "sha256": "7f719f41e7fc8bcb02423a9c9811a45e39d7b531a9b39a2b47eae06715a7821a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-46.png",
+      "bytes": 701319,
+      "sha256": "83c43bb0bdc2d8c69e08dfcc742bfbd448304c487f2ce18960f76e42ee00b79f"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-47.png",
+      "bytes": 632574,
+      "sha256": "8d200b677cd5ba95d9bac935d86ece7f62d9a243be35e3e9cbb21d0283c4b40e"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-49.png",
+      "bytes": 750732,
+      "sha256": "df1237aeac7426f25c37bf92d8281891aaf1b51e5e074eb50cd466d767528211"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-50.png",
+      "bytes": 687601,
+      "sha256": "0fef99a74aaa4ef38bf8b121044df557ed0fb70beaf70c4650b6c48ad54f4e4d"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-54.png",
+      "bytes": 140427,
+      "sha256": "1db85a8a80f8d78cbc74772a1a0242819137d06d484270feafd4370904fd23b7"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-55.png",
+      "bytes": 221850,
+      "sha256": "66cb71250174c544ceda4f5dedadc4a6ef07e31a408a2a810e98fcb0ac7e1664"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-66.png",
+      "bytes": 291476,
+      "sha256": "6afcf07fee9072029a6f23c42b784cf31f0f70f2551ed76c6e8678d57ffa51db"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-heat-219010-a04/page-67.png",
+      "bytes": 393495,
+      "sha256": "588fa59e63a1e492253e57aa3f65f193cd4b4a11eac89aa0cff150c195b2f462"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-1.png",
+      "bytes": 95085,
+      "sha256": "d6f9dc3de5d440a5266c7e7ef67b75b1b7cd9a53d70e30d2f64139d25b534f17"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-3.png",
+      "bytes": 121811,
+      "sha256": "10cb06f481ab942b51dfa56dded2a8d6b05af4ac5f0fe7cc7818038beb7e1370"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-4.png",
+      "bytes": 286849,
+      "sha256": "53cbf5d606d6cb7c407d80b31b484edf9bbe5864debe853ddc9d003e94cdad98"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-5.png",
+      "bytes": 284210,
+      "sha256": "bb4d94aadb78fbb7b159bf5be78ade5d1de902f3cf94f4aaee8aeadc31e30ced"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-8.png",
+      "bytes": 453359,
+      "sha256": "7062e4222432420c5f42e659889325317709e2c31a9a6429f80a98c7233db510"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-35.png",
+      "bytes": 229601,
+      "sha256": "5daf89cd068f87054acf2de4246a03e97312a79303e95269696c8e00489c1afb"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-36.png",
+      "bytes": 304774,
+      "sha256": "24a0891282ba449c7b19a88cee74e962fa467365209d087261ed99435b318869"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-37.png",
+      "bytes": 359758,
+      "sha256": "086c694b7277ce87bc79f25d34de1c58e237f1293f8386006bff027774207295"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-38.png",
+      "bytes": 383949,
+      "sha256": "942d7a36049227be295da6439cd19a3c2accfc00b69a81d864114d9a7c2f3c5a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-39.png",
+      "bytes": 366103,
+      "sha256": "c5157fccfac339a38133993478ef2f01e1aa053292317f39b76b541888b2817c"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-40.png",
+      "bytes": 471626,
+      "sha256": "14d98bc1ca30e2ff9caad2b28b10bc26683c1df0a022e681f242ea1f9ca1b576"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-41.png",
+      "bytes": 542765,
+      "sha256": "6c68116e2219d468c4a9b223d862cd313cf347a5130d37649e20f2be9b5b2a89"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-42.png",
+      "bytes": 485457,
+      "sha256": "fb9163cb1ed673e04626b07192c457852de944685fbb44e4ce2696b6b8d83e22"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-44.png",
+      "bytes": 638507,
+      "sha256": "483f1a6cefb16c81f2afae04e31fcbfab66b602adf5046d6f50a825abfa33bd1"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-45.png",
+      "bytes": 577691,
+      "sha256": "7be01fdf83ee0dc1d803042584984442d4449f414a0d1277eb92dccb1593cbbd"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-46.png",
+      "bytes": 401136,
+      "sha256": "8308ee594f2be14d89cb68b1bf56b341a41331268f8c9cf7a8391946d819be60"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-49.png",
+      "bytes": 643802,
+      "sha256": "c08dde3384b40406172723caccfd68d2248ca89f84c94975789a9e1708dfe1e2"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-60.png",
+      "bytes": 215913,
+      "sha256": "7b25a6de64ed86a546174d4664c7a3c530c7cf3c9024ac8ca97fd38ef2e98562"
+    },
+    {
+      "url": "./manual-pages/ideal-original-logic-heat-205862-a06-service/page-61.png",
+      "bytes": 319271,
+      "sha256": "46d285a937910878c25b85d4589532a4e9e8072e56769e4a238f870a44c75fc9"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-10.png",
+      "bytes": 201757,
+      "sha256": "05609cc5a2942236432c72bfc8b6d0b0c2d33a587cebdb472cc668b3d0de6267"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-13.png",
+      "bytes": 256525,
+      "sha256": "5a16232e6bd82c7ee1c909c7c6553c2ff75dffef48e141a7ce4a978cb4fb9b31"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-32.png",
+      "bytes": 220274,
+      "sha256": "01744154f88db91d9b5bcd19a02cf88403355f36996048d321152e2f093c5506"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-33.png",
+      "bytes": 191337,
+      "sha256": "87fe614acf743aa2c67a7ec42d85162d8078cabe0030c10aa0e136ad5a7f43f6"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-34.png",
+      "bytes": 140328,
+      "sha256": "d1c0361f9a441ec7d8f6ee8bacfd6c37173febed1137f7ea52d713ee12580a9b"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-35.png",
+      "bytes": 215683,
+      "sha256": "e76e448da7936728466cd0c5441215a7a44163e5ef24f8d4b907201ed8c3e3d0"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-36.png",
+      "bytes": 210727,
+      "sha256": "cbb8c522af4831a034e5b5d9e18523eb017a27477e86a2cd48d7ac39e0a5ed5b"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-37.png",
+      "bytes": 228266,
+      "sha256": "084d99d852f356709e21e26223b35fac67ee1b8ac6f32e4b0970f957c60c3272"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-38.png",
+      "bytes": 245098,
+      "sha256": "3127e4267585dc08e37f343a18a7dcd6f3cf891b67b26022ce10be7d798b4ec5"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-39.png",
+      "bytes": 253616,
+      "sha256": "1f4cc3c828ad5461bca6366d8dd4699af4fc8b4f42c01c6bedf926e329a697f6"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-44.png",
+      "bytes": 249163,
+      "sha256": "729b0d298b84e4dc82386cad74234bd96b251088068a46f08251469f68e6ec03"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-45.png",
+      "bytes": 287355,
+      "sha256": "f32d0baea621b225c875f61cb1846fe587958e38337a2d3861774cbb12925134"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-48.png",
+      "bytes": 148264,
+      "sha256": "f7227a90f0502989ebea2b2c99e1799ef69b71f990054512339cb1fe60f5a1d3"
+    },
+    {
+      "url": "./manual-pages/baxi-megaflo-he-5122328-3/page-52.png",
+      "bytes": 75644,
+      "sha256": "0ef1ea8de522e492f79820ec97a47e7d80b64ac4d2220f216cf7032e2457f386"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-7.png",
+      "bytes": 286905,
+      "sha256": "cc78c36583f312907a8e3c03d85a1d0b0164f4e0fc6992a6bd0783b61fc5a135"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-9.png",
+      "bytes": 280680,
+      "sha256": "14a8acd4d449966295d1ef5eb690d98b8e55255b533d489058518d94ebb7e5e4"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-10.png",
+      "bytes": 361100,
+      "sha256": "ab89d057395465a6715915cf823f85634597baa2172607a065bae894557aef2c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-11.png",
+      "bytes": 147567,
+      "sha256": "729cc1dd7cfae05b48882bc69a0a6f0ac46dca9341ebb1e213bd3912214559f8"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-12.png",
+      "bytes": 182680,
+      "sha256": "5014e93e37cb4cc7e0ea3ad471d372275edd08bc344ee0958b7cd142363cda17"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-34.png",
+      "bytes": 327382,
+      "sha256": "c1b8178e31d2d0d8612285399abd14d7a9cf83abd67ee8e7270ef74f6ba7166c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-37.png",
+      "bytes": 369043,
+      "sha256": "231b783b75a80aac6e276fd8a0e34caa81aefe7de298e7cdebe1754a83b0c503"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-38.png",
+      "bytes": 326141,
+      "sha256": "a133ff3aee523ce97293d3c3cf53053d9dabc9d4275b5d1de60ae60dbd3e4017"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-39.png",
+      "bytes": 428548,
+      "sha256": "d22e6efe2458d55bd3c5626641f87f9058fdff00fb8597e04723254d06c667a0"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-40.png",
+      "bytes": 495120,
+      "sha256": "e78e284b42cabf4254b364ee6b564745191e540a1773661d82b71a7a0df5a180"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-41.png",
+      "bytes": 396556,
+      "sha256": "8e212bfd0f353e243f572e069b85f0edb8531bfc2a8058aaa2204b56ce6f42be"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-44.png",
+      "bytes": 336301,
+      "sha256": "6e4001168f85b344822c0183c86e8f2177669895b6394f499d0c59635e6474b2"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-45.png",
+      "bytes": 420987,
+      "sha256": "6ebc89e73538aba0788e5ccbd3cd2fa26ef96c79f62f74dc88d9aa85762d2827"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-46.png",
+      "bytes": 402023,
+      "sha256": "4c2146897cedbd68996da41700f677e0bfe84c3187e4f2dd074da8054ab5dd34"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-47.png",
+      "bytes": 240110,
+      "sha256": "042e80a21de2bf4ba7ac25bdcba25959b0fb8d6b7ed4aeaf0c2c9ab3b15a4402"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-49.png",
+      "bytes": 253095,
+      "sha256": "eca39f11c573fa4bb36de1b3750ca22e70972cb6bfc4804b0731bb9cf5edd37d"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-50.png",
+      "bytes": 96686,
+      "sha256": "b5e0fda1e5606d716b31ed6b7f304d03e623ad6a6747f13c8696f58ad81ee8ea"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-51.png",
+      "bytes": 198344,
+      "sha256": "305b64049216222f2e9551b1536861eb24dbabde2215e2bff74909d49f537501"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-52.png",
+      "bytes": 201198,
+      "sha256": "a47a83a83ab63c64bf4847f29be437a5e92903900ec624050cf7142e12f5ff97"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-53.png",
+      "bytes": 125381,
+      "sha256": "46154568b3e3aeea289b37a006d4cfa34e93238c833cd3247bdd4f321ccd171c"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-54.png",
+      "bytes": 97445,
+      "sha256": "351ce46d2a2a45f5198d108439463fb38df0ff92ffbb6c8f66ba39d5dbf112da"
+    },
+    {
+      "url": "./manual-pages/baxi-solo-he-5120309-issue3/page-55.png",
+      "bytes": 72093,
+      "sha256": "768a1861ef5f71c315c1b6ce95683d93c9e5e2f3ae2f3e4639f4c56bbde44df1"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-3.png",
+      "bytes": 584930,
+      "sha256": "49028f8bb6907b3235aced505daf730055fed33f78677acc70fbb65093dd0726"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-4.png",
+      "bytes": 506853,
+      "sha256": "e70a8183005d92661a20e85904e282592f90a15baf801d36c39f083e96adadfc"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-5.png",
+      "bytes": 598012,
+      "sha256": "c9765cd17e7ffee5d100c635c9efeb29fb326002d762ac0e6fcc46c2b1604628"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-6.png",
+      "bytes": 221431,
+      "sha256": "db7748c3adb28b5b028c6817783eb65e46ac111801b046c90903149ac7160f87"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-7.png",
+      "bytes": 236387,
+      "sha256": "77bc87c1c5f5f47bb661932df7053596a6258f63cb9ecfe4fceac723f180d09e"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-8.png",
+      "bytes": 252953,
+      "sha256": "e82cb731144469e5b64e0163bd01e111b9e3ccb4c05583f1fe67fa24dff57601"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-9.png",
+      "bytes": 449314,
+      "sha256": "ce698a45724755aa0fced9bd6bbabe60377b2b558adde8f524609cd560a949dc"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-10.png",
+      "bytes": 449630,
+      "sha256": "ffa8d7524e3163c041aaba12110857376188fca549a24763f2030e8c45609ae7"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-11.png",
+      "bytes": 182523,
+      "sha256": "bb8bfb517a16dffe14040116b2448810e628ad04418520b608c44ab882269960"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-12.png",
+      "bytes": 551454,
+      "sha256": "ba92b5abaa0b71de79d6e0b3d72329c7b537fff02b7ee719f6dffc166f565145"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-13.png",
+      "bytes": 112301,
+      "sha256": "baaef5e63bb9e6402edd6e58f5221fb2b930e5b360f0497115bc1de2028b5b32"
+    },
+    {
+      "url": "./manual-pages/baxi-boston-rs-235322-issue5/page-14.png",
+      "bytes": 149315,
+      "sha256": "e7ed673ae379f239349e6ce1d09d2e1f8c54fd9760f82b191d5fb6a3a9dd5696"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-8.png",
+      "bytes": 337559,
+      "sha256": "fa8476928a3b614a4891b3d11e9e4eee5e54a09811997b1527c1d39cd5c56eb4"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-12.png",
+      "bytes": 540360,
+      "sha256": "79b2b67285dd4046f709d52c1d4e5f863c3b25561e2471aecee97f62b6691e49"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-15.png",
+      "bytes": 375432,
+      "sha256": "e7e38eee6ef9399ed10d48578c67461d0f085224cbb0feff6829a1f3b10b6908"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-30.png",
+      "bytes": 378083,
+      "sha256": "3ec5fe9dd619f73b8769aadd9481488edb2ec2bb76d7f5361422da6a9a51065f"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-35.png",
+      "bytes": 293354,
+      "sha256": "413030f99d3d88acf5451a1107564238a570047a9fec1b96155dd4090083df8d"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-36.png",
+      "bytes": 454497,
+      "sha256": "e854a17238084755a620985d301464eb9b96e05a61a8d605e793766898182a66"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-37.png",
+      "bytes": 303817,
+      "sha256": "a965907ca96a2365028ce32c5a84d8b61a6edea7853cab55e1fb38635256bced"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-38.png",
+      "bytes": 350264,
+      "sha256": "8cf5938cdbb60dafd3ac2cf4a28ede76c8e802d0140d7dafaae689e5c2aaa75a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-39.png",
+      "bytes": 507956,
+      "sha256": "583728a22039fddfb8fadf41418dca39d065557560f24e156d17408cb0e8634a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-40.png",
+      "bytes": 578080,
+      "sha256": "eb0b4b8424b28388e9948c4a721ddee4ad855b5c04caccef930835c1530190f7"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-41.png",
+      "bytes": 564430,
+      "sha256": "0307d6926f73d540fa8b479ddbd1879db6da28ef3d9d49e24f5223b4a359140b"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-42.png",
+      "bytes": 720806,
+      "sha256": "0b280d3f065fd13154b088a12d0838717076749c689c617ed0b8a1240a74f196"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-43.png",
+      "bytes": 615061,
+      "sha256": "81db65c1e5877b10c926c9e5c1e3402491e985e9021c91cfe8a939a054e96ee6"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-45.png",
+      "bytes": 905993,
+      "sha256": "03154708c1c8646b9c19c3a5e9f3a871da3f49b9665673ce438afdc257910dee"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-46.png",
+      "bytes": 864368,
+      "sha256": "3421f8ea760256b3d34d60bbd5acff0f24215025a33bf0eb55b4031f4eb13abb"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-48.png",
+      "bytes": 552471,
+      "sha256": "3ec925244841589eb5ecc82c7e82fbf9e148c2f059e0965c9a797d373d247cef"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-51.png",
+      "bytes": 690028,
+      "sha256": "6d01da6d8e5d8b77db31d8d41860d15286f9fc22000cd4f8fbf5e327b642dc3c"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-53.png",
+      "bytes": 550270,
+      "sha256": "161ba875b230f174d2e4e8fee915d579a812e7972b80567cf4435bd0df16bf2f"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-54.png",
+      "bytes": 193561,
+      "sha256": "9c01b5e0cdf93d09987b9b8b0cad04da637ffc0118cbdfad414c94e63c2c6f8b"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-55.png",
+      "bytes": 291129,
+      "sha256": "f55a77ede052a5121a6fb7411fdaf2ee9a0afd411557eb06a12d5a0851cc2b4a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-64.png",
+      "bytes": 291712,
+      "sha256": "a2d21d1b82763b9394c1de8aa398c3d90017ff8e8516eba882c9c9e9252d84f0"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-system-219009-a04/page-65.png",
+      "bytes": 393636,
+      "sha256": "4902af3b12f4f5523365ce7e4cb1b97df945e96e82c179eac0590a84deee1284"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-8.png",
+      "bytes": 445131,
+      "sha256": "87b5ed6792ac8e4baaa1d04df9709f6518d62efc7c16722760036ef018265cf6"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-9.png",
+      "bytes": 296991,
+      "sha256": "52480b02a3f79863fb5356e9c91de44c18c314afb8df3158d84027aeaa986d83"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-10.png",
+      "bytes": 344634,
+      "sha256": "8a2b3ae078f443d7263d411023ce0040a57bd8960cba6c5ed780f0dd07ec25a6"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-12.png",
+      "bytes": 174886,
+      "sha256": "a9eb797d2b9aa6a83136b1349d89ab5dafb13982f7b3172e9d4079faadfe5660"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-13.png",
+      "bytes": 339981,
+      "sha256": "73a84be78ce9f7d10f57a3e7933dcdd4d99ca5ce2e1ef3258a7069b2965b7a03"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-32.png",
+      "bytes": 285400,
+      "sha256": "81632d4a801ff5551b5a055d4288cdf8d96288618372cc8fff8d42e85ac6afdc"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-33.png",
+      "bytes": 291612,
+      "sha256": "6e0717fc3827c527447595bd428bfd2fd6cec80ea7f447c89606c0dcca8718a3"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-34.png",
+      "bytes": 306661,
+      "sha256": "66f566d577bc102f5f6e49153e6ca51f3dc9cd8711a20b7b565aee222039f242"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-35.png",
+      "bytes": 277512,
+      "sha256": "a0ffb6e8a51b7042affd50374dac67323b10caa6837a47c7c3e3cf59703c9d17"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-36.png",
+      "bytes": 161426,
+      "sha256": "5772a8f82e6323335dac63f7e72413af174141d739f3d76b4fea4d0cf40841a2"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-37.png",
+      "bytes": 414330,
+      "sha256": "7e5619f9a6ed07d0ab538ba0dfd8eabe1ec70225b39f4a3e422df8e8eb932e3b"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-38.png",
+      "bytes": 444808,
+      "sha256": "fe1ac63223f8499fc42e7de791856eebc8efde9450d56f191d6bcc9c171f1cb0"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-39.png",
+      "bytes": 272167,
+      "sha256": "731bd3a7590a595a60bf952299963fb73545d15d6d9c773b9e7395a1bb086296"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-40.png",
+      "bytes": 328734,
+      "sha256": "d243f2f23ab86abdaa16a0fcbca7f7c3ca76289eb164f0281f7c00629c17a582"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-41.png",
+      "bytes": 359404,
+      "sha256": "55efa01a3259ec2291b7c4037eb99c521e633f95b9420423c288ce56a38ca139"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-43.png",
+      "bytes": 314140,
+      "sha256": "81a6ccdbccac32a0b9b1c00b29b29e9dba616b72cb037cdb07374738c0a55631"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-47.png",
+      "bytes": 420232,
+      "sha256": "d279a582ca221a01f5ee7031632951eb700853d1d54d6437f9823bff7ac3d41b"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-48.png",
+      "bytes": 408340,
+      "sha256": "f7838fdd017c3c1739495256ebcd0e627d70eb375988360243fee069d7efe845"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-49.png",
+      "bytes": 229624,
+      "sha256": "06446fe7ab109be447a362c762c542e50432f21a81ec79a98d6706ddfaddd32b"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-51.png",
+      "bytes": 210274,
+      "sha256": "a47f599a66070c807bdd1b10fd8b2042b3948bb8b68480875d2480f2adda7082"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-52.png",
+      "bytes": 176651,
+      "sha256": "2f88bd63497399d8f236cf816cc3f4307e3c278f9173b117988cf0299ebbf10a"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-53.png",
+      "bytes": 181525,
+      "sha256": "2a1e6094f099306bf02f290886cd5d1ab0eda31445695fee49f11e32aeca18d7"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-54.png",
+      "bytes": 105157,
+      "sha256": "9586f1271b1bbfd9156f37fe7fe50f842387a90a1676238319c943618439f5a8"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-55.png",
+      "bytes": 160129,
+      "sha256": "4d078d40f31ca658c9b24610639c01ae1de57a1a81b7d8ce410af628d99298ce"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-hea-5121651-issue6/page-56.png",
+      "bytes": 127589,
+      "sha256": "a1c8c6cdfbf7c2992428f09b9f3ba7dbcce303afcd8d3622794fe590290a5c0d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-8.png",
+      "bytes": 411039,
+      "sha256": "bba3a71c4b7b6e83e0a59e764dd40fa0a3d8708c66e8013468a445e026da1ad6"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-9.png",
+      "bytes": 271709,
+      "sha256": "fb1d57b850ed2ba2e981f11fca41c615439d807e52d6929456ae96badf357b7a"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-10.png",
+      "bytes": 312028,
+      "sha256": "0056cd678d9912cc5d03d167078a950ba790d166264636cf39b773a88e00f72d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-12.png",
+      "bytes": 169475,
+      "sha256": "0906ecb4ef227248f753154824cf0d56a7af091ad9660b4fb8f5375327991cc9"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-13.png",
+      "bytes": 302368,
+      "sha256": "78b29a5e40ec8f886bc489b3b475ab64ec987f1135efa01bbbc9033acdce269e"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-32.png",
+      "bytes": 261122,
+      "sha256": "341b6e417cba61a4782021f65fba6a2a58c2b12c4e968aefa0993df740b25e33"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-33.png",
+      "bytes": 258841,
+      "sha256": "3a06c7c4213f9efa193ef37f3b623133cdb972cab290412def5a92e58b7ae411"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-35.png",
+      "bytes": 254816,
+      "sha256": "c46b959a2d62894fc7d5db2eb37390ba475e2894e4f4ebffa6377d5ce88e3f27"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-36.png",
+      "bytes": 149747,
+      "sha256": "0b2cb7e12b222375943f0130594bf83bbfc12f755fb16cb6e231f5417124d57f"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-37.png",
+      "bytes": 280199,
+      "sha256": "4bd88c2aefdec5cf23b583fbe7b5e648c0f9c96846f922c69ecdfee4acd980e0"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-38.png",
+      "bytes": 411603,
+      "sha256": "d4d6481b25c639c04e33a77e1535f135a79605ed2a42c02cbb1b6b95a2844d28"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-39.png",
+      "bytes": 250244,
+      "sha256": "f03f3755c0b68ab00529f2e34c28bcb61cf545a438c9a952573324957b4f680c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-40.png",
+      "bytes": 302517,
+      "sha256": "837ccc329a005656d97f7136e1909e660f69ceefe5254f1680933fdd6e44ac61"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-41.png",
+      "bytes": 330756,
+      "sha256": "e24100fe70c6985279223a088c94735245dca8a6b940363d85ac02d33d64b012"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-43.png",
+      "bytes": 287096,
+      "sha256": "d70d5756684c0386d5f3455e89d986e092e247af1c73514b40d16b2839561333"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-47.png",
+      "bytes": 327462,
+      "sha256": "49fb46973728db6d314591cf77c71a7626ba0eebfc4f9166922268362b3cd7bb"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-48.png",
+      "bytes": 372588,
+      "sha256": "ad93fe222185dcb41124fd97eac6278c6ee63f62f25b9bcdb272b3032cc6c645"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-49.png",
+      "bytes": 212820,
+      "sha256": "c9bba43c36f6217714fe38bf43c76af890b4c9532912a3c56d3166dfeddbe45e"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-51.png",
+      "bytes": 190256,
+      "sha256": "17f0984ea24ab7630e6c61e2ae4befa8f2284f550736dd5e4b34ec6b1a145a13"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-52.png",
+      "bytes": 156036,
+      "sha256": "e378e7f2ba7d3caa42f8771eab07032112fcfb4a6c2e14911bc14f05e4e19a9d"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-53.png",
+      "bytes": 160292,
+      "sha256": "54ea6108f2dd7920c9dfc0b819a2b3318599c86ea56be59346e2e894482f10f8"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-54.png",
+      "bytes": 96619,
+      "sha256": "721d4b37ebc01bd1d886775d7cfb8b31b9d94130b48957af372bff5d65d787e9"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-55.png",
+      "bytes": 144221,
+      "sha256": "73be654e9940c8bf2a3ee04cf43904c48dbba428dcde4bc97734db1ba442e785"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-he-5121651-issue2/page-56.png",
+      "bytes": 116370,
+      "sha256": "a19428bf8df9c3c5228e6f1d01ab7cdeb6af1737c69443b0116f980c1c514d83"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-3.png",
+      "bytes": 235961,
+      "sha256": "4a885bdc4816195339fb74f008c0fa4b56292355f43218a199e04e59b73ea885"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-5.png",
+      "bytes": 286302,
+      "sha256": "e153871df5dc355ca144b442b8f21d350f99553e6398c57464ae40b439e61c10"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-24.png",
+      "bytes": 475939,
+      "sha256": "8a5545763aa9d41889179f5dcfc44ec42d09853a360474d14f4553a9f4618f28"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-25.png",
+      "bytes": 431549,
+      "sha256": "345639286cb7472ebf58f91db3aaebe62dc870429394ef17a0a258143dd441ba"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-26.png",
+      "bytes": 388148,
+      "sha256": "eb7e624c7e3ee7f73d8c4214178e9f4151e8542ffff96b5774911c56be0bfd69"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-27.png",
+      "bytes": 403538,
+      "sha256": "a322ca198636ef3f040ccb4875d14c45ee0b67ac79ae58691218de23b36ddc0d"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-28.png",
+      "bytes": 330170,
+      "sha256": "31aa71d4cb3117c3d7ef3e987efbb994545f1720d1585e97c72292e40f50b605"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-29.png",
+      "bytes": 353255,
+      "sha256": "5e6e2dc6d0a73146ae23126f827dcfff5d06b9a897fbac24d611619144953f12"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-ff2-156647-a01/page-30.png",
+      "bytes": 315560,
+      "sha256": "06075b1b456f5e0bdc402afccdf9c059bc80cdf0301b5df691590094b70aa667"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-2.png",
+      "bytes": 273029,
+      "sha256": "8d5994c42f117cca97bd319f360f8f9fbdda35f2031d665fc802b71ceac9ad0d"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-5.png",
+      "bytes": 325047,
+      "sha256": "75cfaadb23d082a35cc5ce69286660705c67aebb9c6a16380f61f147bad841a6"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-25.png",
+      "bytes": 426807,
+      "sha256": "6517078851270ecb1e41cdbb41ceaf629c40d2102373f07c7a717abcd8cca8af"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-26.png",
+      "bytes": 398339,
+      "sha256": "e27d04f4b75e03957cbe7196f2a54bf9e844f6070951aa5ab2164c8769237272"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-27.png",
+      "bytes": 364877,
+      "sha256": "1b0c0d848d4e5ad406e94cca2a02ad64c83091a041221ab2a1763eadf234e0ae"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-28.png",
+      "bytes": 372352,
+      "sha256": "8f3be7be7185e9e49276cc9a01af6cd5c099497ebc8e7f656dd92e235c6f469e"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-29.png",
+      "bytes": 316932,
+      "sha256": "2bfc0d105a715cedfc0643e52d05b847b8a50e667cfd9fdcd008960427ad988f"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-31.png",
+      "bytes": 318404,
+      "sha256": "1c64d5a579ed33576f07418b9fcf1abeededeca3840346db1e4c0552d5d75ef0"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-slimline-157020-a04/page-32.png",
+      "bytes": 361763,
+      "sha256": "009ba50be897ca6b1b32636d58b75949479a1baade2ed15a646db79f137196d0"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-2.png",
+      "bytes": 229020,
+      "sha256": "a5530a9a5f6aaf54cdbc0bade09942ec994de751e6d3095493e379f575f6ed80"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-18.png",
+      "bytes": 276800,
+      "sha256": "d1a55e51f6eef61b7e0b4542b0eb9837e305451225bfd377e7b1019543337479"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-19.png",
+      "bytes": 337416,
+      "sha256": "68bb638fa49b351def19d12716e1fdef94232d6ced66e9dfa20db5af6c0b8813"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-20.png",
+      "bytes": 325381,
+      "sha256": "d391f45bbc2cfd4dfdab9c5ed902f77537e271a615682cbaf8200ffe8a76551b"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-21.png",
+      "bytes": 342678,
+      "sha256": "08104e22c5a1cb7aaf2074d0a7bcc2ed192063699cfce03a6b688c373aa802a9"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-22.png",
+      "bytes": 340493,
+      "sha256": "1c454426566f01aecd5b08472b419b0bf5df1654b250e2283915bf57b0af3497"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-23.png",
+      "bytes": 259479,
+      "sha256": "be02f00c48972e12c04430faeba850022db79a9c59d52e1cd486ac0ed4fc9903"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-24.png",
+      "bytes": 317469,
+      "sha256": "44a413eb6a387dcb1ecf99a6a434dbd69b60d6cefa328b6be57bd41bdaf54d2c"
+    },
+    {
+      "url": "./manual-pages/ideal-classic-rs-157757-a04/page-25.png",
+      "bytes": 335730,
+      "sha256": "4cbb999d315e77cd187f24ccc2a1edde7f1696a7b54012f364767c1d29488aea"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-8.png",
+      "bytes": 409803,
+      "sha256": "7377eb4b1b17787e5b92d2b2cd0cebea2a5b65d81266a98b30d70a74dd7481a5"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-9.png",
+      "bytes": 270964,
+      "sha256": "5dce186f5b545cae080360861d4433830f876d06251ffa6a4a5a40dae9f6d2ff"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-12.png",
+      "bytes": 525758,
+      "sha256": "c71a44c70f91310f4254d4390e878f20f90796b210df38d5d008fffc22f1160b"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-30.png",
+      "bytes": 356465,
+      "sha256": "77581cfa5e4c03e23436e99f4bce284d773738c706995eec157e5ad6b6b89cd5"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-31.png",
+      "bytes": 592625,
+      "sha256": "13fa98befc9424a4c39b6935cff1bf50a0f69d7e08952a87ae84e7631c38ae2c"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-35.png",
+      "bytes": 309893,
+      "sha256": "4575ca7e0c128443497887e30359ab8dfbee835988b6631a86d11e1862236f7a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-36.png",
+      "bytes": 432728,
+      "sha256": "f3bddc75605ad93f60403e1bdac60593191e5a7a42e9542cb6cf5cc48309621a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-38.png",
+      "bytes": 383466,
+      "sha256": "36b4d71b6fa7cf750b57609cd4aa744f20ba33045e5bd0b0654df74e0aaff197"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-39.png",
+      "bytes": 427072,
+      "sha256": "c056eff9754ebb2d8137b7d12177e164f4a427defaaf6e769c165a89edf4d57e"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-40.png",
+      "bytes": 220144,
+      "sha256": "ab9af3185fded7d9ba260359719d8be78735a27d2296e5bdfa4abe0d6a487729"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-41.png",
+      "bytes": 412481,
+      "sha256": "0aab458c5f918878a8740c9fdc6134b58450babe3c7b2df61900344e52ed90d3"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-43.png",
+      "bytes": 517566,
+      "sha256": "44e763674f940498b36c5a81550211501e9dddf92df8d56f1fcef5a4de80acf5"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-44.png",
+      "bytes": 577467,
+      "sha256": "2ab7023753b269c423f6a043d0b8fd94c5086b9cc0ef5dd459458e8ff0c08295"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-45.png",
+      "bytes": 603453,
+      "sha256": "3e2d66f1b1b87e8ccf4edb10dd3e481eb874d39fa0b288731a20daea9086a35f"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-46.png",
+      "bytes": 707587,
+      "sha256": "480b8220a30c608e0428b217cd4c1ffefe1d53ab59be25f05f977a596634fd0f"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-47.png",
+      "bytes": 674073,
+      "sha256": "8d406a3960bbe2ac6914b32e0773c495dea34ff1a1a172ce6ac8609761338e87"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-49.png",
+      "bytes": 716466,
+      "sha256": "f4959bdd26b06f9befa39fd0e5c0cb5b60730ef2fba9127eeb28f38fa32778ce"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-50.png",
+      "bytes": 779583,
+      "sha256": "76143cd2ec246f3864f8c398796729ddf00b61de4bf1c34d5d2fa7afb9fb77b2"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-51.png",
+      "bytes": 562409,
+      "sha256": "7f8f492d5442d0476df1f88c1605af0d8551b43a011974d6141c96f47b05e1de"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-53.png",
+      "bytes": 547186,
+      "sha256": "b59ea53d34aa3676645b75f8802b9e43f0034bd009fa84d713a7e131aa370be6"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-54.png",
+      "bytes": 652229,
+      "sha256": "9e094be2efd7a013c384570487a8c6b1f2d809642f7abc5039846127f88fd06a"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-58.png",
+      "bytes": 512193,
+      "sha256": "95234bf096329df70ea6ee66c07f71596299fa2c7492b45aad0850e3adfa12c9"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-72.png",
+      "bytes": 209215,
+      "sha256": "065fb5026cf41d0256b635b9bb6d34cfcad8edfa4af0c0d34742a4b3c5f952bb"
+    },
+    {
+      "url": "./manual-pages/ideal-original-max-combi-222362-a01/page-73.png",
+      "bytes": 392743,
+      "sha256": "35ff5d6bffd6d2cc483e3e2e0583edc7f9861c68856ee86dc83e10117a8858fe"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-7.png",
+      "bytes": 373517,
+      "sha256": "4fee3724ecf805d2be0d980a5dd154de01a16604c333e904aa69133b2b39889c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-8.png",
+      "bytes": 264363,
+      "sha256": "7ae173d450e884528924445ecf389597793101beb657655042cc42102f4b0389"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-9.png",
+      "bytes": 224453,
+      "sha256": "fa85f48defbd513ede74f9c278e10e3b98b0a84ce08d04223f175533f5dafbbe"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-10.png",
+      "bytes": 224085,
+      "sha256": "cd5553102531591ac9c4eca638c58adbc1ffb543f00524fc7a40e421ddb20277"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-11.png",
+      "bytes": 223825,
+      "sha256": "73f363635174702abbddba4bc67e297eb6c423d9f25412125e3116504317f98a"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-13.png",
+      "bytes": 190788,
+      "sha256": "79b8f920b29ffd47bd5c0f70daa84bfb23412269e97b34af06bfda8d881fa709"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-14.png",
+      "bytes": 309781,
+      "sha256": "7dfb5d96f792b1ac799f2eb0962aae0039322efb616d8d3159502904d435319b"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-27.png",
+      "bytes": 262213,
+      "sha256": "dfffe54ce7dfd956026fb54686811f7251de22db536fe93504eb43dbdb5118d6"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-28.png",
+      "bytes": 212371,
+      "sha256": "3632385beba271c7b4ba5492ef0c3d3f17d3dfb5cb2c020d36956c0ca3f13846"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-29.png",
+      "bytes": 346038,
+      "sha256": "e3aba4c6a534c772744444e4c527eed3bc284858226c0bfd665a7cf3a7780bf5"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-30.png",
+      "bytes": 240092,
+      "sha256": "301f508d17271c109e4840df0f70a7aeebc4c8e9d7cc6d1b9d570357f30ad7b6"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-31.png",
+      "bytes": 134451,
+      "sha256": "f37a63cb86eb6612f230a0faf1659fbdf515f113f087e58c978f1def2283b290"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-32.png",
+      "bytes": 250324,
+      "sha256": "0003617d0027064643d00d1bfdd5be50cf16607d7d8b193daa970f264cad94c4"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-33.png",
+      "bytes": 394318,
+      "sha256": "8bfa83610a07f0397e8db36abdfeb752234c2dab1703b75fef0ae2d2e4e10797"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-34.png",
+      "bytes": 242271,
+      "sha256": "a280f8e2eedf586cc140d606c8c90aa6f9280b56541de4de064e87dc9971489a"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-35.png",
+      "bytes": 295752,
+      "sha256": "4be54980c566339f676eaae0e777f5c656c7053c6f59787a01ed6908cbdb2cf9"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-36.png",
+      "bytes": 323131,
+      "sha256": "22716e9a5dc34b2a145cd5d3f79912bde4a6c4062c83c5b9ab81d9a4ca146f91"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-37.png",
+      "bytes": 363139,
+      "sha256": "c8acf3eca935e9892f46b8be6ed41aeeccc5abfc1390180e06ac9bf2716fa473"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-38.png",
+      "bytes": 278563,
+      "sha256": "994660240f3663ea267dbd4390b243f8aadd7d67be5e640ea6dc42aac51070d7"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-42.png",
+      "bytes": 303202,
+      "sha256": "966bc27152a612b7faae35db62df0f335ccd51c0a98a8ec0115863431970998c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-43.png",
+      "bytes": 343948,
+      "sha256": "256540f9058f05a925aee2465333749f5ec32281ddcea30b26cef19f5e9e5a53"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-44.png",
+      "bytes": 224751,
+      "sha256": "63bb1cd055bb00c546bea3cffe3693eadf33c47c78c15c2937f4266ecf533d22"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-46.png",
+      "bytes": 183687,
+      "sha256": "65b7af7e527318c4cf66e726cd0c347f825b821b1cafff7fbeddb125bf337d00"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-47.png",
+      "bytes": 144790,
+      "sha256": "981fee7da98c29ffed4677ffabd92f4493d23c41f52529c8604be2334c17fe4b"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-48.png",
+      "bytes": 158178,
+      "sha256": "c446820ed6937a91ad45f09e3747ff81244889d69c522b10ad2627803e17b950"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-49.png",
+      "bytes": 93601,
+      "sha256": "584391b89a1dd2032f1f60f49dda9df0e9b06f6d60afdca1ef6e32fe0421138c"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-50.png",
+      "bytes": 141940,
+      "sha256": "385fdf68ba57ac0de02c913623532722c5a454eeb8e7808221a0032596ea4836"
+    },
+    {
+      "url": "./manual-pages/baxi-platinum-5116280-issue2/page-51.png",
+      "bytes": 111713,
+      "sha256": "5b9263b1cd53ebb186face6570282fd2be998202801f08f4627209f1e3f6f4ce"
     }
   ],
-  "totalBytes": 767878380
+  "totalBytes": 903913448
 }
