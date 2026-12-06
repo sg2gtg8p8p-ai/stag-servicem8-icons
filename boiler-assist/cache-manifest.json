@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "686cebe48b522ab5",
+  "buildId": "720e506fb41e2bef",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.06-r106-full-annual-gas20",
+  "appVersion": "2026.12.06-r107-home35-annual",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17426846,
-      "sha256": "0f198a6d57fab37b33fceaa3dfd35ab0cd6fc3f5fb22339de09ad5fe9c5edd6e"
+      "bytes": 17430014,
+      "sha256": "fea87d3305b2cd5ec5f887b58a319a8ec32782603ee3d7fba353d0b0d1708b08"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -98,7 +98,7 @@
     {
       "url": "./help/ai-client.mjs",
       "bytes": 8814,
-      "sha256": "b146c3a57ad39a668f6098b4b653501d0c2f50b18b896f0e921dbdf6928b04c8"
+      "sha256": "23d99bc1189acdbef5216af2e47d7b13e2ef809e679b9f3f0b5a8ae7fb4d52c6"
     },
     {
       "url": "./help/baxi400-heat-fault-guard.mjs",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1709994,
-      "sha256": "7e5071938c3a420358a6c3a8085ba64e5620e291f8314bd73c35a440a2ce3080"
+      "sha256": "8e6789b8e19d567edca2fa4a1f2888b66ce3df58a9d50f21c28d6f1fe3cc1ea1"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5312411,
-      "sha256": "3ebd208f873e52e0a47069f099dbe2cef448d5e5185395b0d5f95d95c35a1615"
+      "bytes": 5319516,
+      "sha256": "ea03c9a0ae27b6d4e31d560c77e88983528d2bc5c0fbe6efa577d38dce3aaad6"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4572914,
-      "sha256": "fffb584d51214cf634396dd686f66b01118d0b7b9a0f87fede2e6e57f19a5f4f"
+      "bytes": 4578425,
+      "sha256": "aada2b3a414e58ab1c6c05e3d0553b8e8ddec608619c9b4d06af4de8fefeae1d"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -14595,7 +14595,62 @@
       "bytes": 194029,
       "sha256": "2abc48cb7f6bce1cb46e366d9acfd7200472d9f07790f35ac334fb050f57a982",
       "sourceSHA256": "bc3c0cf25ef02802455f0a7be77a3e27e60701104ead9862ba303b874fb3dc70"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-5.png",
+      "bytes": 365316,
+      "sha256": "fe7a61635e6838ff6b18758e6d973dd1061623e387914a653afa241f5c775930"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-8.png",
+      "bytes": 710348,
+      "sha256": "e05101875e2de48528cd0d72b508af9c4f12cfb3232d60cc704318e84e9d78cf"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-10.png",
+      "bytes": 636493,
+      "sha256": "5d562b374cfa5c7d92ff176f129832c8217b93de005279ab04d23fdabf5c6fc2"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-15.png",
+      "bytes": 780237,
+      "sha256": "59ab0c04f7b0dfd59bdaedbfcb8818447a17b7d48a0ff1ae06d4e9bfd2120752"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-17.png",
+      "bytes": 663421,
+      "sha256": "f7a895fa4fcabd24e633d8624101f1a31c8880c7b83a943f30a2b71d7368f0dd"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-18.png",
+      "bytes": 779171,
+      "sha256": "2e83db5881dcc1f77e9091d7d90956630453ef228e11e2efe775f6f6def37d6c"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-22.png",
+      "bytes": 696885,
+      "sha256": "089ceee2b55bf8fdb5a2fe71bde1093469f55cf6ff1c288590276f8e8f16f462"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-23.png",
+      "bytes": 734470,
+      "sha256": "482b0fbf8a334f30466a68d67b88e11bd2f1240ee3e3c41c87d6abf02dee247c"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-24.png",
+      "bytes": 700392,
+      "sha256": "2bd386ae39aa67e73a5ccb71567c056cf66824e8cef0be80cbb77b90ed0062de"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-25.png",
+      "bytes": 651968,
+      "sha256": "7e5752c3c05f5f0d2c10a09b664642380ea90a450aab987debfa751fc468cfb6"
+    },
+    {
+      "url": "./manual-pages/vaillant-home-0020224355-01/page-39.png",
+      "bytes": 624932,
+      "sha256": "64934631df18233ea0a0d7115b092abadaf4247214bb3345ba5c718e9a5c6383"
     }
   ],
-  "totalBytes": 1052442062
+  "totalBytes": 1059801479
 }

@@ -1,6 +1,6 @@
 // The phone holds only a revocable, budget-limited device token. Never an API key.
 export const AI_ENDPOINT='https://18.170.128.213';
-export const CATALOGUE_SHA256='0f198a6d57fab37b33fceaa3dfd35ab0cd6fc3f5fb22339de09ad5fe9c5edd6e';
+export const CATALOGUE_SHA256='fea87d3305b2cd5ec5f887b58a319a8ec32782603ee3d7fba353d0b0d1708b08';
 export const REFERENCE_QUESTIONS=Object.freeze({dimensions:'dimensions weight',output:'output',notes:'notes',manuals:'manuals',fullService:'service',serviceMode:'mode',adjustments:'gas valve',combustion:'combustion',parts:'parts',faultCodes:'fault codes'});
 const STORAGE_KEY='stag-ai-device-v1',MAX_REPLY=160*1024;
 function fail(message){throw Error(message);}

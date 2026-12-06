@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.06-r106-full-annual-gas20",
+  "appVersion": "2026.12.06-r107-home35-annual",
   "preparedOn": "2026-12-06",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1727,
@@ -11990,6 +11990,22 @@
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "vaillant-home-combi-35-a-47-044-64",
+      "gcNumber": "47-044-64",
+      "productNumber": "0010019932",
+      "fuel": "Natural Gas",
+      "servicingTasks": 19,
+      "previousServicingTasks": 16,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "0020224355_01 (12.10.2016)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
       "newReadings": 0,
       "fullGuideClaim": true
     }
@@ -89933,6 +89949,107 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "vaillant-home-combi-35-a-47-044-64",
+      "model": "HOME COMBI 35-A (H-GB)",
+      "gcNumber": "47-044-64",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 11,
+      "images": [
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 5,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "fe7a61635e6838ff6b18758e6d973dd1061623e387914a653afa241f5c775930",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-5.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 8,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "e05101875e2de48528cd0d72b508af9c4f12cfb3232d60cc704318e84e9d78cf",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-8.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 10,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "5d562b374cfa5c7d92ff176f129832c8217b93de005279ab04d23fdabf5c6fc2",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-10.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 15,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "59ab0c04f7b0dfd59bdaedbfcb8818447a17b7d48a0ff1ae06d4e9bfd2120752",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-15.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 17,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "f7a895fa4fcabd24e633d8624101f1a31c8880c7b83a943f30a2b71d7368f0dd",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-17.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 18,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "2e83db5881dcc1f77e9091d7d90956630453ef228e11e2efe775f6f6def37d6c",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-18.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 22,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "089ceee2b55bf8fdb5a2fe71bde1093469f55cf6ff1c288590276f8e8f16f462",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-22.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 23,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "482b0fbf8a334f30466a68d67b88e11bd2f1240ee3e3c41c87d6abf02dee247c",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-23.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 24,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "2bd386ae39aa67e73a5ccb71567c056cf66824e8cef0be80cbb77b90ed0062de",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-24.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 25,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "7e5752c3c05f5f0d2c10a09b664642380ea90a450aab987debfa751fc468cfb6",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-25.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        },
+        {
+          "documentId": "vaillant-home-combi-0020224355-01",
+          "page": 39,
+          "sourceSHA256": "1bd003c5e57c37814e75c38ecfd610a08b166ab2afa572660990591b96d8c743",
+          "sha256": "64934631df18233ea0a0d7115b092abadaf4247214bb3345ba5c718e9a5c6383",
+          "asset": "manual-pages/vaillant-home-0020224355-01/page-39.png",
+          "caption": "Original HOME 0020224355_01 instructions; follow the exact fitted-component diagrams and source conditions."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
     }
   ],
   "liveServiceM8Connection": false,
@@ -90157,7 +90274,8 @@
     "Appends one exact UK Natural Gas identity without changing the 1726 existing records. Complete annual labels advance from 466 to 467 only for the independently accepted own annual guide. No physical-test result is inferred. Publication requires the matching separately reviewed four-file backend append.",
     "Expands 21 exact-model annual guides from 0 to 426 tasks, with 2054 total original source-page images. 21 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 21 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1706 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 34 exact-model annual guides from 363 to 737 tasks, with 2218 total original source-page images. 34 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 34 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1693 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 20 exact-model annual guides from 0 to 352 tasks, with 2317 total original source-page images. 20 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 20 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1707 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 20 exact-model annual guides from 0 to 352 tasks, with 2317 total original source-page images. 20 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 20 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1707 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 1 exact-model annual guides from 16 to 19 tasks, with 2328 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1726 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
   ],
   "releaseStatus": "release"
 }
