@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "720e506fb41e2bef",
+  "buildId": "dc9d197d1a64a88b",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.06-r107-home35-annual",
+  "appVersion": "2026.12.06-r108-baxi-system2-ng6",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17430014,
-      "sha256": "fea87d3305b2cd5ec5f887b58a319a8ec32782603ee3d7fba353d0b0d1708b08"
+      "bytes": 17507622,
+      "sha256": "6c531a281f5947f0ecbeb3a426d7cc99c79d20238db44be1a8a16a4271a0e1d1"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -267,8 +267,8 @@
     },
     {
       "url": "./index.html",
-      "bytes": 1709994,
-      "sha256": "8e6789b8e19d567edca2fa4a1f2888b66ce3df58a9d50f21c28d6f1fe3cc1ea1"
+      "bytes": 1715294,
+      "sha256": "375557d2eb580b195ce8634731bbcf2423f9451a35a3347be869cb29d3bbc094"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5319516,
-      "sha256": "ea03c9a0ae27b6d4e31d560c77e88983528d2bc5c0fbe6efa577d38dce3aaad6"
+      "bytes": 5391283,
+      "sha256": "d97b8f5a4ae42ec532cfe42f5d9bf41c90e8f77a2bccef422121ef4c94f42900"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4578425,
-      "sha256": "aada2b3a414e58ab1c6c05e3d0553b8e8ddec608619c9b4d06af4de8fefeae1d"
+      "bytes": 4639421,
+      "sha256": "f74a6729e1b2579a12ac3322918f3974a504933f7d250f8344676ec847850855"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -14650,7 +14650,107 @@
       "url": "./manual-pages/vaillant-home-0020224355-01/page-39.png",
       "bytes": 624932,
       "sha256": "64934631df18233ea0a0d7115b092abadaf4247214bb3345ba5c718e9a5c6383"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-7.png",
+      "bytes": 255208,
+      "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-9.png",
+      "bytes": 338286,
+      "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-12.png",
+      "bytes": 240481,
+      "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-23.png",
+      "bytes": 355275,
+      "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-26.png",
+      "bytes": 420656,
+      "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-27.png",
+      "bytes": 339368,
+      "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-28.png",
+      "bytes": 146843,
+      "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-31.png",
+      "bytes": 338910,
+      "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-32.png",
+      "bytes": 365369,
+      "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-33.png",
+      "bytes": 247165,
+      "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-34.png",
+      "bytes": 215123,
+      "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-36.png",
+      "bytes": 351549,
+      "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-37.png",
+      "bytes": 329590,
+      "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-38.png",
+      "bytes": 238568,
+      "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-41.png",
+      "bytes": 259587,
+      "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-42.png",
+      "bytes": 273931,
+      "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-44.png",
+      "bytes": 375870,
+      "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-45.png",
+      "bytes": 327798,
+      "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-46.png",
+      "bytes": 475539,
+      "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1"
+    },
+    {
+      "url": "./manual-pages/baxi-system2-7875579-01/page-56.png",
+      "bytes": 369560,
+      "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251"
     }
   ],
-  "totalBytes": 1059801479
+  "totalBytes": 1066281826
 }

@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.06-r107-home35-annual",
+  "appVersion": "2026.12.06-r108-baxi-system2-ng6",
   "preparedOn": "2026-12-06",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1727,
@@ -12003,6 +12003,102 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "0020224355_01 (12.10.2016)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-615-2-41-884-01",
+      "gcNumber": "41-884-01",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-618-2-41-884-02",
+      "gcNumber": "41-884-02",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-624-2-41-884-03",
+      "gcNumber": "41-884-03",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-818-2-41-470-99",
+      "gcNumber": "41-470-99",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-824-2-41-884-09",
+      "gcNumber": "41-884-09",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "baxi-baxi-830-2-41-884-08",
+      "gcNumber": "41-884-08",
+      "productNumber": null,
+      "fuel": "Natural Gas / LPG",
+      "servicingTasks": 22,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 1,
+      "status": "complete",
+      "sourceReference": "7875579-01 (06/24)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": false,
@@ -90050,6 +90146,1044 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-615-2-41-884-01",
+      "model": "Baxi 615-2",
+      "gcNumber": "41-884-01",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-618-2-41-884-02",
+      "model": "Baxi 618-2",
+      "gcNumber": "41-884-02",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-624-2-41-884-03",
+      "model": "Baxi 624-2",
+      "gcNumber": "41-884-03",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-818-2-41-470-99",
+      "model": "Baxi 818-2",
+      "gcNumber": "41-470-99",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-824-2-41-884-09",
+      "model": "Baxi 824-2",
+      "gcNumber": "41-884-09",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "baxi-baxi-830-2-41-884-08",
+      "model": "Baxi 830-2",
+      "gcNumber": "41-884-08",
+      "fuel": "Natural Gas / LPG",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 20,
+      "images": [
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 7,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f7981644248996384428aa33c207a07f0f789b4e52f51226440fbb7efff6bbf",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-7.png",
+          "caption": "Own7875579-01 original page7; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 9,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "60ee904a9380ea3046f09fe989d7673065d4020af864c1097afc1a5280942ba8",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-9.png",
+          "caption": "Own7875579-01 original page9; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 12,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "b1b94a22b95189bbb7f8cdefd099b4743b2da0cc49f3ed281066793a28aa6efe",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-12.png",
+          "caption": "Own7875579-01 original page12; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 23,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "fb0c0724e90f798d16c339aa7ff6271876a1517b53bd2a0caa57473956e76f27",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-23.png",
+          "caption": "Own7875579-01 original page23; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 26,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "8bd14658eb9f051e1851a13bd305187349a84eba9f614df75a4fe9c4baf1ac50",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-26.png",
+          "caption": "Own7875579-01 original page26; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 27,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e03d251ddad8a1202e4d3433c0b2b9aca59afe36b4629624cc2f789d2dfda81",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-27.png",
+          "caption": "Own7875579-01 original page27; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 28,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "08eb53da515fdf94438b5c4d0d7e0135f7354d788fef25e308b519a9cc290b6b",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-28.png",
+          "caption": "Own7875579-01 original page28; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 31,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6f3a2f5855fa4e36fc225c49ed076cc2c257a95364fff3c05bbb1a09754fe93a",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-31.png",
+          "caption": "Own7875579-01 original page31; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 32,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "288d9e1edc73915ebea4bdd8cbfbc982dc327997116435943fc20cf9927214c9",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-32.png",
+          "caption": "Own7875579-01 original page32; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 33,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "eeceaf8ec04136f2fcc2b880ce4c56b7f3601f0fe3cb9784cba23767348a3341",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-33.png",
+          "caption": "Own7875579-01 original page33; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 34,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "2f88abc70980c84b4c23886461430df752b0d235a25feb5d1ffbc430054ca259",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-34.png",
+          "caption": "Own7875579-01 original page34; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 36,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "658701fdf812fdbd6bdeec419e80a9c7818a1056b0c316c23c2b4383b47bcfd3",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-36.png",
+          "caption": "Own7875579-01 original page36; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 37,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "59b089e63d01f2f7dda8d82bdc49ac1389dd2381d2bde04166fffee1cadb0a39",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-37.png",
+          "caption": "Own7875579-01 original page37; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 38,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "a21e36a3ae1e91ed54e0cf5e1b2288107c30509b016a88504c7aaea8f8d26274",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-38.png",
+          "caption": "Own7875579-01 original page38; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 41,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "d399b3eb22e33e6e80fdf720b5cd6c09a6ed0677dd4cf9945f386888ba4ff06c",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-41.png",
+          "caption": "Own7875579-01 original page41; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 42,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6c663f0fdb5362eef8995b93b2f85eb1ed23b62d559b61f80c7b2abe1bffe810",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-42.png",
+          "caption": "Own7875579-01 original page42; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 44,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "6ddc6c62a8a4d34199e5bd392e639e12ac370102c4e68346fb40bcb5a494a8e0",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-44.png",
+          "caption": "Own7875579-01 original page44; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 45,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "51b222b07c11ce68154f571e8d726d0fd632c496972f375b7a6901d37ae873c1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-45.png",
+          "caption": "Own7875579-01 original page45; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 46,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "21a7c26a7f1ff5096404aae73190177aa825e2f7550ddd9595336c647c973fb1",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-46.png",
+          "caption": "Own7875579-01 original page46; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        },
+        {
+          "documentId": "baxi-system2-7875579-01",
+          "page": 56,
+          "sourceSHA256": "a583ede82425ba765ecc8a6c2be69f0d7d5a6793f7e3e1ab60dc9840f9a05424",
+          "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251",
+          "asset": "manual-pages/baxi-system2-7875579-01/page-56.png",
+          "caption": "Own7875579-01 original page56; exact System2 model/size and G20 branch only. Generic combi, installation, replacement and othergas portions are not silently admitted."
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
     }
   ],
   "liveServiceM8Connection": false,
@@ -90275,7 +91409,8 @@
     "Expands 21 exact-model annual guides from 0 to 426 tasks, with 2054 total original source-page images. 21 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 21 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1706 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 34 exact-model annual guides from 363 to 737 tasks, with 2218 total original source-page images. 34 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 34 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1693 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 20 exact-model annual guides from 0 to 352 tasks, with 2317 total original source-page images. 20 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 20 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1707 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
-    "Expands 1 exact-model annual guides from 16 to 19 tasks, with 2328 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1726 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances."
+    "Expands 1 exact-model annual guides from 16 to 19 tasks, with 2328 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1726 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
+    "Expands 6 exact-model annual guides from 0 to 132 tasks, with 2348 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
   ],
   "releaseStatus": "release"
 }
