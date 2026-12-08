@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "dc9d197d1a64a88b",
+  "buildId": "d613b8188d1baaa6",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.06-r108-baxi-system2-ng6",
+  "appVersion": "2026.12.07-r109-ng-oil18",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17507622,
-      "sha256": "6c531a281f5947f0ecbeb3a426d7cc99c79d20238db44be1a8a16a4271a0e1d1"
+      "bytes": 17623410,
+      "sha256": "933616ee2832818735ed0d802d9580053cd348ec0036b6377de494f7892e123c"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -267,8 +267,8 @@
     },
     {
       "url": "./index.html",
-      "bytes": 1715294,
-      "sha256": "375557d2eb580b195ce8634731bbcf2423f9451a35a3347be869cb29d3bbc094"
+      "bytes": 1715319,
+      "sha256": "f89591d78b458205ac45329362e4320a576311e0ee30fb1240324d6fda4d1732"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5391283,
-      "sha256": "d97b8f5a4ae42ec532cfe42f5d9bf41c90e8f77a2bccef422121ef4c94f42900"
+      "bytes": 5570565,
+      "sha256": "43df04ab14dc83b9040d32b72a54e730fcf7c51a31708eba148e87cedbc691fe"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4639421,
-      "sha256": "f74a6729e1b2579a12ac3322918f3974a504933f7d250f8344676ec847850855"
+      "bytes": 4705933,
+      "sha256": "1a80e1fca25e59457e8be47d7232c16b9c4e34a85667049627bab2e5d9f7d235"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -14750,7 +14750,177 @@
       "url": "./manual-pages/baxi-system2-7875579-01/page-56.png",
       "bytes": 369560,
       "sha256": "5e1e0af5a85f1cce22e11e125805a28019b6026d554db74cc5dd8dcfe4371251"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-1.png",
+      "bytes": 182437,
+      "sha256": "fea94002c93a32bcff1705d9e0d21ee04c8c9f3db4d74364ba4107541ba10062"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-10.png",
+      "bytes": 208009,
+      "sha256": "bb57476294e20577fcef23ea8ffc363c7b65965c95777c89544a06a875289298"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-33.png",
+      "bytes": 445056,
+      "sha256": "d69db581ccb2012a59c756ce4cc09c207d528df99d5829936b983d9c9e3045c8"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-36.png",
+      "bytes": 412527,
+      "sha256": "57f537651ae0eec6a81906b1af70b5a6ffaa63793aab30e24a605ce0332d4601"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-37.png",
+      "bytes": 266806,
+      "sha256": "5e144fc4c7a7ca4ab142f54482dce983587aa3a3dce2e07c114f8776a93b5c42"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-39.png",
+      "bytes": 351966,
+      "sha256": "f1e71d4148bdbee23790f12a32c38be49e403d97187cfe3475b323c2b8554760"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-40.png",
+      "bytes": 472087,
+      "sha256": "1dcc777721e61684d83ec10bdfbd1b4aedec4b56399a18dbc846586dda1d1afd"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-41.png",
+      "bytes": 411718,
+      "sha256": "4592423105770863e5b2387202e5fe2f57e0003be536b4ee160d68973a20c087"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-42.png",
+      "bytes": 288948,
+      "sha256": "675200429f6ca9310b38adb63cfce77cc206787f830a33a8632c51280e797c5a"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-43.png",
+      "bytes": 294833,
+      "sha256": "854790185224d94d6168f2009264a49c068c85c6c88125fc8c99f2c46509f332"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-44.png",
+      "bytes": 566187,
+      "sha256": "787310fd84202e77706d9da95809bf4b875f81bec418ebafc5aa45151e4a22c3"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-45.png",
+      "bytes": 485405,
+      "sha256": "36ca52ff75661795181434a93698841132abfddfa80eba0e7b127848209443af"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-48.png",
+      "bytes": 457576,
+      "sha256": "328a7187a0959ab40b4154788d89c0f06a81755faf66e47702c35cb2406fd5c4"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-49.png",
+      "bytes": 527740,
+      "sha256": "044ff487cb89821ab6521df87d6f7cf5fe86d0c835c7ed12242fc5246d6e9707"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-50.png",
+      "bytes": 486037,
+      "sha256": "321e5d2cd52ad77d058b3e379ddc2b0607482bfe18421e7f711c16dc58835aa8"
+    },
+    {
+      "url": "./manual-pages/greenstar-si-compact-erp-6720813278-201507/page-51.png",
+      "bytes": 506134,
+      "sha256": "01cc70ac5685651683987cffa24ad08d333f372efa9b7e4709bc05a3f8f49a6a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-1.png",
+      "bytes": 460168,
+      "sha256": "ac8978d3ac236548f0427e3ec1e3b1896336e249cb8bbb54811ff9e4c290fde1"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-4.png",
+      "bytes": 428199,
+      "sha256": "d07f6435e09dae606ed6f7d1040bc97a2fb17c53156dbbe53d03f05430a0f204"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-5.png",
+      "bytes": 226204,
+      "sha256": "614ffbc3658f27e546bb100de8d57b6751eb561dd3ae8a8b39acc0c06bb1e52d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-6.png",
+      "bytes": 235421,
+      "sha256": "5d521a90326f9569f563d7ec484738a140125636b5c26df1aa2176b2329d05d3"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-14.png",
+      "bytes": 462804,
+      "sha256": "e7815c31dea2b8f80eacf9e7a2362ee211596ce1a2efa62cab627ab468d18d2a"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-15.png",
+      "bytes": 355333,
+      "sha256": "196a5863d43f7939b25a89d744c5c83e5561b097fbea8389e4e45a3e0af3ddbf"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-34.png",
+      "bytes": 500202,
+      "sha256": "bedb4dea2a2be8f3a6e99cb86e907efd1ba426c912789ea8f2bbf92636f30801"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-36.png",
+      "bytes": 137388,
+      "sha256": "d8fb3520f75f111d1e81790735e16f2218209f97441e9dec626854a7f5848a01"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-37.png",
+      "bytes": 377625,
+      "sha256": "0bc306926ae2fd77d44c27cf2a3ca3d6f2d570cd90cb8cf8aa884567e644e340"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-38.png",
+      "bytes": 207429,
+      "sha256": "78b48cef4071827e493625d811daa57605b42d5a87b5874190be289c452d7c6e"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-39.png",
+      "bytes": 248394,
+      "sha256": "a047164f9b19898320b6f6fd38d6c94eecbfd59421b38f1c0e9a190f1fff3c16"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-40.png",
+      "bytes": 427054,
+      "sha256": "c7568022fae004b513a973bb97ee8019d65570bed14ce8a737caae533d6f7e23"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-41.png",
+      "bytes": 444586,
+      "sha256": "bbc8d4251113da4ab6dfb93b53d36de04d166d6fc5cf4fa8e56e349069791e28"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-42.png",
+      "bytes": 465240,
+      "sha256": "b001b38c8765ff0915fa5d93978ba06563d8b946aaa8c1850a66037d679bf86d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-43.png",
+      "bytes": 430042,
+      "sha256": "16ea8fbf4d341f421af445e39aaa1570b0d55d6b669a92ded8936a18cd26d29d"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-44.png",
+      "bytes": 336140,
+      "sha256": "491b0bef0b5f69053e629365905d0d6ae37182e70b8f8bb3f4edc0622b630579"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-54.png",
+      "bytes": 380756,
+      "sha256": "365169152ddc1ae00079a5efe7141bc298477c0f0e45717493f5aef55f32aa00"
+    },
+    {
+      "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-55.png",
+      "bytes": 509807,
+      "sha256": "096bbd7ac94e768d3f79654eb1a70e7e8702362ed2f680932b76d3383a147d98"
     }
   ],
-  "totalBytes": 1066281826
+  "totalBytes": 1079639691
 }
