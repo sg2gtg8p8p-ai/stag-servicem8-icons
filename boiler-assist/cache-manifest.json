@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "d613b8188d1baaa6",
+  "buildId": "9cdacb154aca46b1",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.07-r109-ng-oil18",
+  "appVersion": "2026.12.09-r110-hideaway-bf2-ng",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17623410,
-      "sha256": "933616ee2832818735ed0d802d9580053cd348ec0036b6377de494f7892e123c"
+      "bytes": 17644986,
+      "sha256": "5c6dc72d6331b291f6f149e32908cb1951717a1a8a713cdb5ab90b1afab690c4"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1715319,
-      "sha256": "f89591d78b458205ac45329362e4320a576311e0ee30fb1240324d6fda4d1732"
+      "sha256": "30f23a5122e37b7428263eb4f57812a7cb498290e71a6882d3e9c0d258cef2d9"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5570565,
-      "sha256": "43df04ab14dc83b9040d32b72a54e730fcf7c51a31708eba148e87cedbc691fe"
+      "bytes": 5578760,
+      "sha256": "4557ff47584e712e19ddec2d992077047d6a1e0aa044cc7f6990a8bd55934840"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4705933,
-      "sha256": "1a80e1fca25e59457e8be47d7232c16b9c4e34a85667049627bab2e5d9f7d235"
+      "bytes": 4712435,
+      "sha256": "7e252d99858606ac90d05fe29ea0767073436086d980218c3c1787deae77cff1"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -14920,7 +14920,87 @@
       "url": "./manual-pages/vaillant-ecomax-834177-13-gb-200504/page-55.png",
       "bytes": 509807,
       "sha256": "096bbd7ac94e768d3f79654eb1a70e7e8702362ed2f680932b76d3383a147d98"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-1.png",
+      "bytes": 333962,
+      "sha256": "aee79704a30ebb9456f2e8cf93bdd143c7a18e19246672ffd5294c0d25f731b6"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-5.png",
+      "bytes": 402697,
+      "sha256": "4e63292355ec320be9019d68b26b79f9f9750a6540ad53399c9845f3682c9dd1"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-6.png",
+      "bytes": 531413,
+      "sha256": "109afd1e95f01a8e7746fd6dd0f74403d2c14e6e656d6c1661ae01ac2d26f5b7"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-15.png",
+      "bytes": 425314,
+      "sha256": "560e7266ef96a744f68b6283e895122443bad519ac7910a09f47a6091d065274"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-16.png",
+      "bytes": 327669,
+      "sha256": "55dedb61e5bd26057b346f3b6f4179c1541743f55da328055d1502cec07bd817"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-17.png",
+      "bytes": 473907,
+      "sha256": "e8c42c036e2a4dfaecda076e491baad53bb75b61be95706edc6bdf61417cafea"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-18.png",
+      "bytes": 401047,
+      "sha256": "8ecc074b200ac59fb0a41079b51e298e024648962f230c0d9f56d96273141029"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-30/page-19.png",
+      "bytes": 453070,
+      "sha256": "e1f37986327451b7449538f00e36e8cc971aee86d96e312e998dfeb343adef7d"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-1.png",
+      "bytes": 321299,
+      "sha256": "a3d438d217e7613bbd58f3c93991eff2932421c2d06a35abf5c39539f6303566"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-5.png",
+      "bytes": 372358,
+      "sha256": "c5855b85414eb22719fb998097b8d345b986a6547ea27b4901f51980f21b8021"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-6.png",
+      "bytes": 521069,
+      "sha256": "abd4b1137f0372cdaf1873275e8d86a5c5bd4b948597a2caafdb647ef74c9de4"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-15.png",
+      "bytes": 423703,
+      "sha256": "dcb71e774875eab83a8ea32f64db86a85eefd7e8869ba5e993bb700a735422e0"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-16.png",
+      "bytes": 324474,
+      "sha256": "375d441f1b470d10227f6261471ecb26e47bb104aee97553aa8ce60ef9efadec"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-17.png",
+      "bytes": 449371,
+      "sha256": "38e40debb41d986edb415d0bef7ce92a0f7c3344612ae90e3f6ab2efd38daf66"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-18.png",
+      "bytes": 404112,
+      "sha256": "3be58290ce6194071e7f71598ba99a5d5c166e55fdb7ee1892373f746f0e8727"
+    },
+    {
+      "url": "./manual-pages/hideaway-exact-28/page-19.png",
+      "bytes": 431640,
+      "sha256": "cfd123544ad669df2f46a27ea1245d842fb4c81f4350583d5445e473734c9ec8"
     }
   ],
-  "totalBytes": 1079639691
+  "totalBytes": 1086273069
 }

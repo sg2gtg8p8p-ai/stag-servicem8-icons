@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.12.07-r109-ng-oil18",
-  "preparedOn": "2026-12-07",
+  "appVersion": "2026.12.09-r110-hideaway-bf2-ng",
+  "preparedOn": "2026-12-09",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1727,
   "gasFires": 43,
@@ -12390,6 +12390,38 @@
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-hideaway-100b-41-313-26",
+      "gcNumber": "41-313-26",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "221764B.11.00",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "glowworm-hideaway-120b-41-313-28",
+      "gcNumber": "41-313-28",
+      "productNumber": null,
+      "fuel": "Natural Gas",
+      "servicingTasks": 24,
+      "previousServicingTasks": 10,
+      "newConditionalTasks": 2,
+      "status": "complete",
+      "sourceReference": "221433A.10.98",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
       "newReadings": 0,
       "fullGuideClaim": true
     }
@@ -94442,6 +94474,144 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": false
+    },
+    {
+      "modelID": "glowworm-hideaway-100b-41-313-26",
+      "model": "Hideaway 100B",
+      "gcNumber": "41-313-26",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 8,
+      "images": [
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 1,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "aee79704a30ebb9456f2e8cf93bdd143c7a18e19246672ffd5294c0d25f731b6",
+          "asset": "manual-pages/hideaway-exact-30/page-1.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 5,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "4e63292355ec320be9019d68b26b79f9f9750a6540ad53399c9845f3682c9dd1",
+          "asset": "manual-pages/hideaway-exact-30/page-5.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 6,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "109afd1e95f01a8e7746fd6dd0f74403d2c14e6e656d6c1661ae01ac2d26f5b7",
+          "asset": "manual-pages/hideaway-exact-30/page-6.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 15,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "560e7266ef96a744f68b6283e895122443bad519ac7910a09f47a6091d065274",
+          "asset": "manual-pages/hideaway-exact-30/page-15.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 16,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "55dedb61e5bd26057b346f3b6f4179c1541743f55da328055d1502cec07bd817",
+          "asset": "manual-pages/hideaway-exact-30/page-16.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 17,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "e8c42c036e2a4dfaecda076e491baad53bb75b61be95706edc6bdf61417cafea",
+          "asset": "manual-pages/hideaway-exact-30/page-17.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 18,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "8ecc074b200ac59fb0a41079b51e298e024648962f230c0d9f56d96273141029",
+          "asset": "manual-pages/hideaway-exact-30/page-18.png"
+        },
+        {
+          "documentId": "hideaway-exact-30",
+          "page": 19,
+          "sourceSHA256": "bc1b57efa0b1e814f4a34aa4674acddefaf0a977a684043b52e6110cedb4d816",
+          "sha256": "e1f37986327451b7449538f00e36e8cc971aee86d96e312e998dfeb343adef7d",
+          "asset": "manual-pages/hideaway-exact-30/page-19.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "glowworm-hideaway-120b-41-313-28",
+      "model": "Hideaway 120B",
+      "gcNumber": "41-313-28",
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 8,
+      "images": [
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 1,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "a3d438d217e7613bbd58f3c93991eff2932421c2d06a35abf5c39539f6303566",
+          "asset": "manual-pages/hideaway-exact-28/page-1.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 5,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "c5855b85414eb22719fb998097b8d345b986a6547ea27b4901f51980f21b8021",
+          "asset": "manual-pages/hideaway-exact-28/page-5.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 6,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "abd4b1137f0372cdaf1873275e8d86a5c5bd4b948597a2caafdb647ef74c9de4",
+          "asset": "manual-pages/hideaway-exact-28/page-6.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 15,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "dcb71e774875eab83a8ea32f64db86a85eefd7e8869ba5e993bb700a735422e0",
+          "asset": "manual-pages/hideaway-exact-28/page-15.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 16,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "375d441f1b470d10227f6261471ecb26e47bb104aee97553aa8ce60ef9efadec",
+          "asset": "manual-pages/hideaway-exact-28/page-16.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 17,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "38e40debb41d986edb415d0bef7ce92a0f7c3344612ae90e3f6ab2efd38daf66",
+          "asset": "manual-pages/hideaway-exact-28/page-17.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 18,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "3be58290ce6194071e7f71598ba99a5d5c166e55fdb7ee1892373f746f0e8727",
+          "asset": "manual-pages/hideaway-exact-28/page-18.png"
+        },
+        {
+          "documentId": "hideaway-exact-28",
+          "page": 19,
+          "sourceSHA256": "c1e50ba43194f22181e13f4012125ee3e56df62027a464f663e233110172a93e",
+          "sha256": "cfd123544ad669df2f46a27ea1245d842fb4c81f4350583d5445e473734c9ec8",
+          "asset": "manual-pages/hideaway-exact-28/page-19.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -94669,7 +94839,8 @@
     "Expands 20 exact-model annual guides from 0 to 352 tasks, with 2317 total original source-page images. 20 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 20 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1707 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 1 exact-model annual guides from 16 to 19 tasks, with 2328 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1726 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 0 to 132 tasks, with 2348 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
-    "Expands 18 exact-model annual guides from 209 to 369 tasks, with 2382 total original source-page images. 18 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1709 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
+    "Expands 18 exact-model annual guides from 209 to 369 tasks, with 2382 total original source-page images. 18 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1709 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
+    "Expands 2 exact-model annual guides from 20 to 48 tasks, with 2398 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
   ],
   "releaseStatus": "release"
 }
