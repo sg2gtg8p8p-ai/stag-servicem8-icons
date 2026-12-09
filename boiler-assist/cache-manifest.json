@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "9cdacb154aca46b1",
+  "buildId": "5bf3d09eb81938fb",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.09-r110-hideaway-bf2-ng",
+  "appVersion": "2026.12.09-r113-worcester-ri-compact-ng",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17644986,
-      "sha256": "5c6dc72d6331b291f6f149e32908cb1951717a1a8a713cdb5ab90b1afab690c4"
+      "bytes": 17664962,
+      "sha256": "c8f8ac140046b2bd4a2496d46e55bd28a9dca7c58ef43c294936747528ccc1c4"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1715319,
-      "sha256": "30f23a5122e37b7428263eb4f57812a7cb498290e71a6882d3e9c0d258cef2d9"
+      "sha256": "c1f9b4cf7122a785a142a7bce9f06406c2592608490a6d793a1000fde2662bc7"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5578760,
-      "sha256": "4557ff47584e712e19ddec2d992077047d6a1e0aa044cc7f6990a8bd55934840"
+      "bytes": 5588703,
+      "sha256": "29d33b7b10b2a8eae8b91271c751919e44901150dd31e5509a7028b37c10d237"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4712435,
-      "sha256": "7e252d99858606ac90d05fe29ea0767073436086d980218c3c1787deae77cff1"
+      "bytes": 4720805,
+      "sha256": "9062a3da76f140cc32ea89d187359fd8204189256427322628cc02e4c029ae63"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -15000,7 +15000,57 @@
       "url": "./manual-pages/hideaway-exact-28/page-19.png",
       "bytes": 431640,
       "sha256": "cfd123544ad669df2f46a27ea1245d842fb4c81f4350583d5445e473734c9ec8"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-31.png",
+      "bytes": 359837,
+      "sha256": "48a89f26abf27444237acd76672b750e6a2e2a893a74adc3a5c5fbe1852f4d06"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-33.png",
+      "bytes": 202368,
+      "sha256": "4f42b3d428185c3161fcc2c69b03bf58bed7f1e6b295181ae4768f9b3e65622f"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-35.png",
+      "bytes": 263386,
+      "sha256": "bf2e13d491abd177708064a88b3a754637ee79fc0ecfc48f0c1f09a82e5aff71"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-36.png",
+      "bytes": 360991,
+      "sha256": "d5550bcf3340f947bbbc5a804c0acf7fa83f5e22d9e546bd72e6e00a8d56cf61"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-41.png",
+      "bytes": 258606,
+      "sha256": "03f822dde62d0d4bdd2bf15c5a96dda43d135f4ec5af98442b8d5a1b263c584c"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-42.png",
+      "bytes": 290611,
+      "sha256": "02059b0ee2eb9ef4a67f0dff76b8e00a26bc3ebff9539337a8de94efb81287c8"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-45.png",
+      "bytes": 410138,
+      "sha256": "9c8e31ac70e93dd559f6b76ca33ed0f7edc3fb86c9dd42ff6488a6962d3cde6b"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-46.png",
+      "bytes": 405830,
+      "sha256": "ba85f3ba12e7c30557b780156d333a6bf3b81c498c0e8c8b691cc9ebd303fc2f"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-47.png",
+      "bytes": 368074,
+      "sha256": "b326737d68b9c3aa6373f6e7b9817315e52d7f4329dcd9c36ee033190a78f07b"
+    },
+    {
+      "url": "./manual-pages/worcester-ri-compact-2015/page-48.png",
+      "bytes": 355959,
+      "sha256": "345f51ab64cfd6a1e9e8b9339859e6a1d6d8c41f19796dd180220fb57700537c"
     }
   ],
-  "totalBytes": 1086273069
+  "totalBytes": 1089587158
 }
