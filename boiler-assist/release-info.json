@@ -1,5 +1,5 @@
 {
-  "appVersion": "2026.12.09-r110-hideaway-bf2-ng",
+  "appVersion": "2026.12.09-r113-worcester-ri-compact-ng",
   "preparedOn": "2026-12-09",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1727,
@@ -12419,6 +12419,38 @@
       "newConditionalTasks": 2,
       "status": "complete",
       "sourceReference": "221433A.10.98",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-greenstar-ri-compact-27kw-ng-7733600064",
+      "gcNumber": null,
+      "productNumber": "7733600064",
+      "fuel": "Natural Gas",
+      "servicingTasks": 28,
+      "previousServicingTasks": 2,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "6720813282 (2015/07)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "worcester-greenstar-ri-compact-30kw-ng-7733600066",
+      "gcNumber": null,
+      "productNumber": "7733600066",
+      "fuel": "Natural Gas",
+      "servicingTasks": 28,
+      "previousServicingTasks": 2,
+      "newConditionalTasks": 9,
+      "status": "complete",
+      "sourceReference": "6720813282 (2015/07)",
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
@@ -94612,6 +94644,172 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-greenstar-ri-compact-27kw-ng-7733600064",
+      "model": "Greenstar Ri Compact 27kW NG",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 10,
+      "images": [
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 31,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "48a89f26abf27444237acd76672b750e6a2e2a893a74adc3a5c5fbe1852f4d06",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-31.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 33,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "4f42b3d428185c3161fcc2c69b03bf58bed7f1e6b295181ae4768f9b3e65622f",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-33.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 35,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "bf2e13d491abd177708064a88b3a754637ee79fc0ecfc48f0c1f09a82e5aff71",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-35.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 36,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "d5550bcf3340f947bbbc5a804c0acf7fa83f5e22d9e546bd72e6e00a8d56cf61",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-36.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 41,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "03f822dde62d0d4bdd2bf15c5a96dda43d135f4ec5af98442b8d5a1b263c584c",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-41.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 42,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "02059b0ee2eb9ef4a67f0dff76b8e00a26bc3ebff9539337a8de94efb81287c8",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-42.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 45,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "9c8e31ac70e93dd559f6b76ca33ed0f7edc3fb86c9dd42ff6488a6962d3cde6b",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-45.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 46,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "ba85f3ba12e7c30557b780156d333a6bf3b81c498c0e8c8b691cc9ebd303fc2f",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-46.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 47,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "b326737d68b9c3aa6373f6e7b9817315e52d7f4329dcd9c36ee033190a78f07b",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-47.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 48,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "345f51ab64cfd6a1e9e8b9339859e6a1d6d8c41f19796dd180220fb57700537c",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-48.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
+    },
+    {
+      "modelID": "worcester-greenstar-ri-compact-30kw-ng-7733600066",
+      "model": "Greenstar Ri Compact 30kW NG",
+      "gcNumber": null,
+      "fuel": "Natural Gas",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 10,
+      "images": [
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 31,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "48a89f26abf27444237acd76672b750e6a2e2a893a74adc3a5c5fbe1852f4d06",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-31.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 33,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "4f42b3d428185c3161fcc2c69b03bf58bed7f1e6b295181ae4768f9b3e65622f",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-33.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 35,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "bf2e13d491abd177708064a88b3a754637ee79fc0ecfc48f0c1f09a82e5aff71",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-35.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 36,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "d5550bcf3340f947bbbc5a804c0acf7fa83f5e22d9e546bd72e6e00a8d56cf61",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-36.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 41,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "03f822dde62d0d4bdd2bf15c5a96dda43d135f4ec5af98442b8d5a1b263c584c",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-41.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 42,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "02059b0ee2eb9ef4a67f0dff76b8e00a26bc3ebff9539337a8de94efb81287c8",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-42.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 45,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "9c8e31ac70e93dd559f6b76ca33ed0f7edc3fb86c9dd42ff6488a6962d3cde6b",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-45.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 46,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "ba85f3ba12e7c30557b780156d333a6bf3b81c498c0e8c8b691cc9ebd303fc2f",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-46.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 47,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "b326737d68b9c3aa6373f6e7b9817315e52d7f4329dcd9c36ee033190a78f07b",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-47.png"
+        },
+        {
+          "documentId": "ng-modern-fpt-6720813282",
+          "page": 48,
+          "sourceSHA256": "65c4d83277e6fc739c4d058aa29b279db2e79164f71240564302338e1f130c18",
+          "sha256": "345f51ab64cfd6a1e9e8b9339859e6a1d6d8c41f19796dd180220fb57700537c",
+          "asset": "manual-pages/worcester-ri-compact-2015/page-48.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": true
     }
   ],
   "liveServiceM8Connection": false,
@@ -94840,7 +95038,8 @@
     "Expands 1 exact-model annual guides from 16 to 19 tasks, with 2328 total original source-page images. 1 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1726 records and boiler fields remain exact. AI remembered-session behavior remains exact; only catalogue binding advances.",
     "Expands 6 exact-model annual guides from 0 to 132 tasks, with 2348 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
     "Expands 18 exact-model annual guides from 209 to 369 tasks, with 2382 total original source-page images. 18 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1709 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
-    "Expands 2 exact-model annual guides from 20 to 48 tasks, with 2398 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
+    "Expands 2 exact-model annual guides from 20 to 48 tasks, with 2398 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
+    "Expands 2 exact-model annual guides from 4 to 56 tasks, with 2408 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
   ],
   "releaseStatus": "release"
 }
