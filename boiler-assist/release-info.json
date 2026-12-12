@@ -1,6 +1,6 @@
 {
-  "appVersion": "2026.12.09-r113-worcester-ri-compact-ng",
-  "preparedOn": "2026-12-09",
+  "appVersion": "2026.12.12-r115-viessmann-b1ga-ng",
+  "preparedOn": "2026-12-12",
   "catalogueBaseline": "Accepted Boiler Assist v1.0.4",
   "boilers": 1727,
   "gasFires": 43,
@@ -12454,6 +12454,86 @@
       "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
       "newNumericRules": false,
       "numericReferenceOnly": true,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "viessmann-vitodens-100-w-b1ga-11-kw-b1ga",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Not specified",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "6194585 GB (3/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "viessmann-vitodens-100-w-b1ga-16-kw-b1ga",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Not specified",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "6194585 GB (3/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "viessmann-vitodens-100-w-b1ga-19-kw-b1ga",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Not specified",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "6194585 GB (3/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "viessmann-vitodens-100-w-b1ga-25-kw-b1ga",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Not specified",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "6194585 GB (3/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
+      "newReadings": 0,
+      "fullGuideClaim": true
+    },
+    {
+      "id": "viessmann-vitodens-100-w-b1ga-32-kw-b1ga",
+      "gcNumber": null,
+      "productNumber": null,
+      "fuel": "Not specified",
+      "servicingTasks": 20,
+      "previousServicingTasks": 0,
+      "newConditionalTasks": 3,
+      "status": "complete",
+      "sourceReference": "6194585 GB (3/2023)",
+      "scope": "Exact-model manufacturer annual sequence expanded with original page images, conditional maintenance and controlled post-work checks. Technical guide coverage is separate from performed servicing, actual installed applicability, optional fault repair and certification.",
+      "newNumericRules": false,
+      "numericReferenceOnly": false,
       "newReadings": 0,
       "fullGuideClaim": true
     }
@@ -94810,6 +94890,736 @@
       "currentRevisionOrInstalledSerialApplicabilityProved": false,
       "newNumericRules": false,
       "numericReferenceOnly": true
+    },
+    {
+      "modelID": "viessmann-vitodens-100-w-b1ga-11-kw-b1ga",
+      "model": "Vitodens 100-W B1GA 11 kW",
+      "gcNumber": null,
+      "fuel": "Not specified",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 7,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 28,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 29,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 30,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 32,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 33,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 34,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 35,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 36,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 37,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 38,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 39,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 40,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 41,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 42,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 43,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 44,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 45,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 78,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "viessmann-vitodens-100-w-b1ga-16-kw-b1ga",
+      "model": "Vitodens 100-W B1GA 16 kW",
+      "gcNumber": null,
+      "fuel": "Not specified",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 7,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 28,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 29,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 30,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 32,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 33,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 34,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 35,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 36,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 37,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 38,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 39,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 40,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 41,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 42,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 43,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 44,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 45,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 78,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "viessmann-vitodens-100-w-b1ga-19-kw-b1ga",
+      "model": "Vitodens 100-W B1GA 19 kW",
+      "gcNumber": null,
+      "fuel": "Not specified",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 7,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 28,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 29,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 30,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 32,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 33,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 34,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 35,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 36,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 37,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 38,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 39,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 40,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 41,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 42,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 43,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 44,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 45,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 78,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "viessmann-vitodens-100-w-b1ga-25-kw-b1ga",
+      "model": "Vitodens 100-W B1GA 25 kW",
+      "gcNumber": null,
+      "fuel": "Not specified",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 7,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 28,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 29,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 30,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 32,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 33,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 34,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 35,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 36,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 37,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 38,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 39,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 40,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 41,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 42,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 43,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 44,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 45,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 78,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
+    },
+    {
+      "modelID": "viessmann-vitodens-100-w-b1ga-32-kw-b1ga",
+      "model": "Vitodens 100-W B1GA 32 kW",
+      "gcNumber": null,
+      "fuel": "Not specified",
+      "status": "reviewed-original-pages-point-of-use",
+      "imageCount": 19,
+      "images": [
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 7,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 28,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 29,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 30,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 32,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 33,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 34,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 35,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 36,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 37,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 38,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 39,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 40,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 41,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 42,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 43,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 44,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 45,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png"
+        },
+        {
+          "documentId": "viessmann-6194585-b1ga-2023",
+          "page": 78,
+          "sourceSHA256": "ad9e711938ed0177269d17d2032f7b1631a400bbe7596a2ecc055d77509adf72",
+          "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40",
+          "asset": "manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png"
+        }
+      ],
+      "currentRevisionOrInstalledSerialApplicabilityProved": false,
+      "newNumericRules": false,
+      "numericReferenceOnly": false
     }
   ],
   "liveServiceM8Connection": false,
@@ -95039,7 +95849,8 @@
     "Expands 6 exact-model annual guides from 0 to 132 tasks, with 2348 total original source-page images. 6 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1721 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
     "Expands 18 exact-model annual guides from 209 to 369 tasks, with 2382 total original source-page images. 18 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1709 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
     "Expands 2 exact-model annual guides from 20 to 48 tasks, with 2398 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
-    "Expands 2 exact-model annual guides from 4 to 56 tasks, with 2408 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
+    "Expands 2 exact-model annual guides from 4 to 56 tasks, with 2408 total original source-page images. 2 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 2 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1725 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server.",
+    "Expands 5 exact-model annual guides from 0 to 100 tasks, with 2427 total original source-page images. 5 guides have independently admitted complete technical annual coverage; any partial guide retains its explicit finite source gap. 0 guides include declared source-transcribed numeric reference text; no new structured readings, automatic verdict, stored boiler settings or physical/certificate result. Other 1722 records and boiler fields remain exact. AI client and its existing backend catalogue binding remain byte-exact; new confirmed-G20 guides are phone-only and are not added to the AI server."
   ],
   "releaseStatus": "release"
 }

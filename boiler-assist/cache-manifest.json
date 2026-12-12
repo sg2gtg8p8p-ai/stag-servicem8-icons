@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "buildId": "5bf3d09eb81938fb",
+  "buildId": "fa6d79304c385ce5",
   "preparedOn": "2026-11-24",
-  "appVersion": "2026.12.09-r113-worcester-ri-compact-ng",
+  "appVersion": "2026.12.12-r115-viessmann-b1ga-ng",
   "workerTemplateSHA256": "af2aaa56f403ff9ba1b5f091ce7ca57affb1f8be396d9d3d84db58ffca7ad0d2",
   "files": [
     {
@@ -52,8 +52,8 @@
     },
     {
       "url": "./data/details-packed.json",
-      "bytes": 17664962,
-      "sha256": "c8f8ac140046b2bd4a2496d46e55bd28a9dca7c58ef43c294936747528ccc1c4"
+      "bytes": 17722410,
+      "sha256": "ee76d31d2fb77c5ae2cbb86a6f2c96ec6f2020537d7cfd6e89ea5b272809b8ec"
     },
     {
       "url": "./data/gas-fire-details.json",
@@ -268,7 +268,7 @@
     {
       "url": "./index.html",
       "bytes": 1715319,
-      "sha256": "c1f9b4cf7122a785a142a7bce9f06406c2592608490a6d793a1000fde2662bc7"
+      "sha256": "07313bdbb5d7c70bce88d0772b7124172e030580777edbf136feecfb95ec16e4"
     },
     {
       "url": "./local-bridge.js",
@@ -2382,8 +2382,8 @@
     },
     {
       "url": "./release-info.json",
-      "bytes": 5588703,
-      "sha256": "29d33b7b10b2a8eae8b91271c751919e44901150dd31e5509a7028b37c10d237"
+      "bytes": 5629147,
+      "sha256": "ce3a320ddfe5577727ac999af264cddf92958dbdef05f287c6cf43aef1c6cc85"
     },
     {
       "url": "./vendor/PDFJS-LICENSE.txt",
@@ -2452,8 +2452,8 @@
     },
     {
       "url": "./reviewed-service-pages.js",
-      "bytes": 4720805,
-      "sha256": "9062a3da76f140cc32ea89d187359fd8204189256427322628cc02e4c029ae63"
+      "bytes": 4754775,
+      "sha256": "207b7a8b7bbe55afd9fc036309e867db87e2c45b37c26faef42c5837a4ffa7bf"
     },
     {
       "url": "./manual-pages/main-system-he-5121186-02/page-10.png",
@@ -15050,7 +15050,102 @@
       "url": "./manual-pages/worcester-ri-compact-2015/page-48.png",
       "bytes": 355959,
       "sha256": "345f51ab64cfd6a1e9e8b9339859e6a1d6d8c41f19796dd180220fb57700537c"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-7.png",
+      "bytes": 91376,
+      "sha256": "2d467e7262c389ac2aae4fdd81909cceb4b4f01ae1eb7e4f7267088b8769e254"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-28.png",
+      "bytes": 79380,
+      "sha256": "752f99a7d41c26dc59b37d85ad2842c76d713d18d91cfe46871c9e126f1ffb89"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-29.png",
+      "bytes": 200849,
+      "sha256": "6d41e6c32a5dd8c1ac51b3fe2edf98622085ad6c4fbb39de1949ca53a4837606"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-30.png",
+      "bytes": 272491,
+      "sha256": "3618c2241eb9e36635357849853ac1367674993c9fa45a8bd2ee03ff6f38e33f"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-32.png",
+      "bytes": 268056,
+      "sha256": "e8ca131d5ef16bd6a8842bf7c0c3a7f4a40a02fca9cc538af7e8f4ab9b2eb099"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-33.png",
+      "bytes": 374100,
+      "sha256": "e6a7a553a40805b9beca882746c8dda5f356feb9ea2bb0762302b97bb5ca312b"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-34.png",
+      "bytes": 318465,
+      "sha256": "4b0735320fdf4dcb99fa41cee55669576d70e2fbb284e71f4eb95e8dd0a9fd1f"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-35.png",
+      "bytes": 194634,
+      "sha256": "4dcdb5e98e2f80e4e5b24140801fa22e939ef86fc85cb96bc314d156aa2059de"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-36.png",
+      "bytes": 190194,
+      "sha256": "bb765155ef4e46a8783db09fd4749d55a906aad647e8fd9977bfd92b51b5f216"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-37.png",
+      "bytes": 210433,
+      "sha256": "793de7ac3718d8c793fb3e1ca8eac6a8490dcc8265d87e05fa619628c59e6e20"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-38.png",
+      "bytes": 169898,
+      "sha256": "f6b2184935c41fe366c0a82896f7d0fed1891461663e1e302c7cda81c22137f0"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-39.png",
+      "bytes": 354953,
+      "sha256": "652026dc791095e5c19c6441d25509306a33332d33dcc8cd06a0f6167d6aec2c"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-40.png",
+      "bytes": 269479,
+      "sha256": "dd8d584a187c04de322b2ec293a97abb1330db2d8e3310668811146358ca1f11"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-41.png",
+      "bytes": 281651,
+      "sha256": "d62c47ccebe27d1d915c2d65426a7ebbdb9aef1abcc1cbd4eae16a74b0492f32"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-42.png",
+      "bytes": 235765,
+      "sha256": "c889561b2d3a5dfaceacfa72b765adad13960829a9ecf86b2ecc1b59c3b780f9"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-43.png",
+      "bytes": 219311,
+      "sha256": "f7876b7f3f60d4ddb33c34e0222529fee33e9fc198696662317daa133792921f"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-44.png",
+      "bytes": 271230,
+      "sha256": "c15765f5bd5b36c004d6c8ba6e5f430781214f1a59ff77fbba0c71c8c294fa2e"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-45.png",
+      "bytes": 175338,
+      "sha256": "89e3a106cb53942f44a2b79e3ece4a5d4f4b55e49d9e9de587e93bcfb2510e6a"
+    },
+    {
+      "url": "./manual-pages/viessmann-100w-b1ga-6194585-2023/page-78.png",
+      "bytes": 214714,
+      "sha256": "9313dfe26806a62e8d8c940d63a54dd5af6cce84199b0913ce4f401f8526bb40"
     }
   ],
-  "totalBytes": 1089587158
+  "totalBytes": 1094111337
 }
