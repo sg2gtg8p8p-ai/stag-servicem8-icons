@@ -108,7 +108,13 @@ async function retireOldVerifiedPacks(candidateName,candidateManifest){
   for(const saved of older){if(compare(saved.version,current.version)>=0||saved.name===activeName||saved.name===candidateName)continue;if(!await unchanged())return;await caches.delete(saved.name);}
  }catch{} // Cleanup failure must never block install.
 }
-async function install(){
+// One install/repair at a time for this worker, including repeated Retry requests.
+let installInFlight=null;
+function install(){
+  if(!installInFlight)installInFlight=installPack().finally(()=>{installInFlight=null;});
+  return installInFlight;
+}
+async function installPack(){
   let raw,m,metadataFailure;
   for(let attempt=0;attempt<3;attempt++){
     try{const response=await network(url('./cache-manifest.json'));raw=await response.arrayBuffer();m=await validManifest(new Response(raw));break;}
@@ -120,7 +126,12 @@ async function install(){
   const previous=(await caches.keys()).filter(key=>key!==name&&key.startsWith(owned));
   // A failed candidate can resume, but cannot announce readiness or activate.
   // Never delete the active version, another app's cache, or user selections.
-  await cache.delete(url('./__verified_pack'));
+  // This hotfix deliberately retains the SAME immutable R115 manifest/cache.
+  // A valid existing marker must survive a failed same-pack repair. Every write
+  // below is exact-hash checked; availability still refuses a missing member.
+  let retainedMarker=false;
+  try{await validManifest(await cache.match(url('./__verified_pack')));retainedMarker=true;}catch{}
+  if(!retainedMarker)await cache.delete(url('./__verified_pack'));
   let completed=0,reused=0;
   try{
     for(const file of m.files){
@@ -135,13 +146,22 @@ async function install(){
     // Write the ready metadata only after the whole immutable pack is verified.
     await cache.put(url('./__verified_pack'),new Response(raw,{headers:{'Content-Type':'application/json'}}));
   }catch(e){
-    await cache.delete(url('./__verified_pack'));
+    if(!retainedMarker)await cache.delete(url('./__verified_pack'));
     const reason=e?.name==='QuotaExceededError'?'storage-full':e?.message==='Resource integrity failed'?'verification':'download';
     await updateNotice({type:'PACK_DOWNLOAD_FAILED',reason,completed,total:m.files.length});
     // Retain individually verified files for the next ordinary update attempt.
     // The current verified library remains separate and usable.
     throw e;
   }
+}
+// Launch checks the committed marker and exact cache membership. Each response
+// is still byte/hash verified before it is served. Full STATUS, apply, activation
+// and repaired-pack checks retain the original complete integrity verification.
+async function availability(){
+  const m=await manifest(),cache=await caches.open(await cacheName()),keys=await cache.keys();
+  const actual=new Set(keys.map(k=>k.url));
+  if(keys.length!==m.files.length+1||actual.size!==m.files.length+1||!actual.has(url('./__verified_pack'))||m.files.some(f=>!actual.has(url(f.url))))throw Error('Saved pack is incomplete');
+  return m;
 }
 async function health(){
   const m=await manifest(),cache=await caches.open(await cacheName()),keys=await cache.keys();
@@ -175,6 +195,10 @@ self.addEventListener('fetch',event=>{
   if(request.method!=='GET'||(!remoteRequest&&(u.origin!==base.origin||!u.pathname.startsWith(base.pathname))))return;
   event.respondWith((async()=>{
     try{
+      // Repair must run BEFORE reading the marker: eviction of that marker used
+      // to throw above the old repair branch, leaving Retry permanently stuck.
+      const launch=!u.search&&(u.href===url('./')||u.href===url('./index.html'));
+      if(launch){try{await availability();}catch{await install();await health();}}
       const m=await manifest();
       let wanted=u.pathname===base.pathname&&!u.search?url('./index.html'):u.href;
       const alias=!u.search&&m.files.find(f=>remoteFile(f)&&url('./'+f.logicalAsset)===wanted);
@@ -183,9 +207,6 @@ self.addEventListener('fetch',event=>{
       if(remoteRequest&&(!file||!remoteFile(file)))throw Error('Remote URL not pinned in active manifest');
       if(!file)return new Response('Not part of this offline reference pack',{status:404,headers:{'Content-Type':'text/plain'}});
       const cache=await caches.open(await cacheName());
-      if(file.url==='./index.html'){
-        try{await health();}catch{await install();await health();}
-      }
       let response=await cache.match(wanted);
       if(await valid(response,file))return response;
       // Repair only exact bytes from this revision. Never mix a newer response
