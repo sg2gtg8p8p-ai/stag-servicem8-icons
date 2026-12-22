@@ -34,6 +34,30 @@ async function validManifest(response){
 async function manifest(){
   const c=await caches.open(await cacheName());return validManifest(await c.match(url('./__verified_pack')));
 }
+// Online access has its own pinned metadata; it is never a complete-pack marker.
+// Keep it outside the pack cache so the exact membership checks stay unchanged.
+async function onlineManifest(){
+  try{return await manifest();}catch{}
+  let metadata;
+  try{metadata=await caches.open((await cacheName())+':online-metadata');
+    return await validManifest(await metadata.match(url('./cache-manifest.json')));
+  }catch{}
+  const response=await network(url('./cache-manifest.json'));
+  const raw=await response.arrayBuffer(),m=await validManifest(new Response(raw));
+  try{await metadata?.put(url('./cache-manifest.json'),new Response(raw));}catch{}
+  return m;
+}
+async function prepareOnline(){
+  const m=await onlineManifest(),file=m.files.find(f=>url(f.url)===url('./index.html'));
+  let cache,saved;
+  try{cache=await caches.open(await cacheName());saved=await cache.match(url(file.url));}catch{}
+  if(!await valid(saved,file)){
+    const response=await download(file);
+    // A storage failure must not invalidate exact verified bytes available online.
+    try{await cache?.put(url(file.url),response);}catch{}
+  }
+  return m;
+}
 async function valid(response,file){if(!response?.ok)return false;if(remoteFile(file)&&(response.status!==200||!/^image\/png(?:;|$)/i.test(response.headers.get('Content-Type')||'')))return false;const raw=await response.clone().arrayBuffer();if(remoteFile(file)&&[...new Uint8Array(raw).slice(0,8)].join(',')!=='137,80,78,71,13,10,26,10')return false;return raw.byteLength===file.bytes&&await digest(raw)===file.sha256;}
 async function network(address){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),120000);
@@ -170,8 +194,10 @@ async function health(){
   return m;
 }
 async function notify(){for(const client of await self.clients.matchAll({includeUncontrolled:true}))client.postMessage({type:'PACK_ERROR'});}
-self.addEventListener('install',event=>event.waitUntil(install()));
-self.addEventListener('activate',event=>event.waitUntil((async()=>{await health();await self.clients.claim();})()));
+// Prepare a verified launch, then let normal worker lifecycle select this revision.
+// No skipWaiting, automatic reload, or complete-offline claim is introduced.
+self.addEventListener('install',event=>event.waitUntil(prepareOnline()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{await prepareOnline();await self.clients.claim();})()));
 // No automatic activation or reload. Explicit Apply requires one app window;
 // successfully activated versions never read a different revision's cache.
 self.addEventListener('message',event=>{
@@ -198,22 +224,30 @@ self.addEventListener('fetch',event=>{
       // Repair must run BEFORE reading the marker: eviction of that marker used
       // to throw above the old repair branch, leaving Retry permanently stuck.
       const launch=!u.search&&(u.href===url('./')||u.href===url('./index.html'));
-      if(launch){try{await availability();}catch{await install();await health();}}
-      const m=await manifest();
+      let m;
+      if(launch){try{m=await availability();}catch{
+        m=await onlineManifest();
+        // Continue/resume the full pack without holding navigation behind it.
+        event.waitUntil(install().catch(()=>{}));
+      }}
+      m=m||await onlineManifest();
       let wanted=u.pathname===base.pathname&&!u.search?url('./index.html'):u.href;
       const alias=!u.search&&m.files.find(f=>remoteFile(f)&&url('./'+f.logicalAsset)===wanted);
       if(alias)wanted=alias.url;
       const file=!u.search&&m.files.find(f=>url(f.url)===wanted);
       if(remoteRequest&&(!file||!remoteFile(file)))throw Error('Remote URL not pinned in active manifest');
       if(!file)return new Response('Not part of this offline reference pack',{status:404,headers:{'Content-Type':'text/plain'}});
-      const cache=await caches.open(await cacheName());
-      let response=await cache.match(wanted);
+      let cache,response;
+      try{cache=await caches.open(await cacheName());response=await cache.match(wanted);}catch{}
       if(await valid(response,file))return response;
       // Repair only exact bytes from this revision. Never mix a newer response
       // into an older active pack or fall back to another application's cache.
       response=await network(wanted);
       if(!await valid(response,file))throw Error('Resource revision differs');
-      await cache.put(wanted,response.clone());return response;
+      // Serving requires verification; persistence is optional for online access.
+      // health()/STATUS still require every saved byte before reporting ready.
+      try{await cache?.put(wanted,response.clone());}catch{}
+      return response;
     }catch{
       await notify();
       return new Response(request.mode==='navigate'?safePage:'Saved library unavailable; reconnect and verify the pack',{status:503,headers:{'Content-Type':request.mode==='navigate'?'text/html; charset=utf-8':'text/plain; charset=utf-8','Cache-Control':'no-store'}});
